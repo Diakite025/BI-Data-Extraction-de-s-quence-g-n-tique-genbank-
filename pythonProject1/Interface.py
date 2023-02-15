@@ -112,7 +112,7 @@ class ResponsiveWindow:
 
         # desingne menu  and log frame
 
-        self.frame2.grid_rowconfigure(0, weight=2)
+        self.frame2.grid_rowconfigure(0, weight=5)
         self.frame2.grid_rowconfigure(1, weight=2)
         self.frame2.grid_columnconfigure(0, weight=1)
 
@@ -127,13 +127,30 @@ class ResponsiveWindow:
 
         self.checkboxesText = ["CDS", "Centromere", "Intron", "Mobile_element", "ncRNA", "rRNA", "Tolemere", "tRNA", "3'UTR","5'UTR"]
 
-        for i in range(10):
-            if i < 5:
-                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i])
-                self.checkbox.place(x=(100 * (i + 1+5)), y=50, anchor=CENTER)
-            else:
-                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i])
-                self.checkbox.place(x=(100 * (i + 1)), y=90, anchor=CENTER)
+        for i in range(5):
+            if i ==0:
+                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i],anchor=CENTER)
+                self.checkbox.place(relx= 0.25,rely=0.25, )
+            elif i>0 and i<4:
+                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i], anchor=CENTER)
+                self.checkbox.place(relx=0.25+0.125*i, rely=0.25,)
+
+        for i in range(5):
+                if i == 0:
+                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+4], anchor=CENTER)
+                    self.checkbox.place(relx=0.25, rely=0.4, )
+                elif i > 0 and i < 4:
+                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+4], anchor=CENTER)
+                    self.checkbox.place(relx=0.25 + 0.125 * i, rely=0.4, )
+        for i in range(3):
+                if i == 0:
+                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+8], anchor=CENTER)
+                    self.checkbox.place(relx=0.25, rely=0.55, )
+                elif i==1:
+                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+8], anchor=CENTER)
+                    self.checkbox.place(relx=0.25 + 0.125 * i, rely=0.55, )
+
+
 
         self.text = tk.Text(self.frame2, height=1, width=10)
         self.text.place(relx=0.5, rely=0.7, anchor=CENTER, )
@@ -141,8 +158,8 @@ class ResponsiveWindow:
         self.label = tk.Label(self.menuFrame, text="Choisir ici :")
 
         self.text = tk.Text(self.menuFrame, height=1, width=10)
-        self.text.place(relx=0.5, rely=0.7, anchor=CENTER, )
-        self.label.place(relx=0.4, rely=0.7, anchor=CENTER)
+        self.text.place(relx=0.5, rely=0.8, anchor=CENTER, )
+        self.label.place(relx=0.4, rely=0.8, anchor=CENTER)
 
         # log
 
