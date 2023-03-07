@@ -4,12 +4,30 @@ from PIL import Image, ImageTk
 from tkinter import ttk
 from tkinter import Button
 from tkinter import *
-
+from event import *
 
 class ResponsiveWindow:
     def __init__(self):
+
+        self.is_running = False
+
+        self.interrup=False
+
         self.root = tk.Tk()
         self.root.title("Responsive Window")
+
+        self.checkboxesText = ["CDS", "Centromere", "Intron", "Mobile_element", "ncRNA", "rRNA", "Tolemere", "tRNA",
+                               "3'UTR", "5'UTR"]
+
+        # retrieve selected region
+        self.checked_list = []
+
+        self.checkbox_list = []
+
+        self.path=""
+
+        self.text = tk.Text(font=("Arial", 12))
+
 
         screen_width = self.root.winfo_screenwidth()  # largeur l'écran en pixels
         screen_height = self.root.winfo_screenheight()  # hauteur de  l'écran en pixels
@@ -87,6 +105,7 @@ class ResponsiveWindow:
         self.tree.insert("Protists", "20", "Apicomplexans", text="Apicomplexans", image=self.folder_icon)
         self.tree.insert("Protists", "21", "Kinetoplasts", text="Kinetoplasts", image=self.folder_icon)
         self.tree.insert("Protists", "22", "Other_Protists", text="Other_Protists", image=self.folder_icon)
+
         # designe scrollbar
         self.scroll = tk.Scrollbar(self.frameTreeFolder, orient="vertical", command=self.tree.yview)
         self.scroll.pack(side='right', fill='y')
@@ -105,7 +124,7 @@ class ResponsiveWindow:
         self.onButton = Button(self.buttonFrame, text="Parsing")
         self.pb = ttk.Progressbar(self.buttonFrame, orient='horizontal', mode='indeterminate')
 
-        self.onButton.place(relx=0.5, rely=0.3, anchor=CENTER)
+        self.onButton.place(relx=0.5, rely=0.3, anchor=CENTER,)
         self.pb.grid(row=1, column=0, sticky="ew")
 
         self.frame2 = tk.Frame(self.root, bg="red")
@@ -125,31 +144,40 @@ class ResponsiveWindow:
         self.menuFrame.grid_rowconfigure(0, weight=1)
         self.menuFrame.grid_columnconfigure(0, weight=1)
 
-        self.checkboxesText = ["CDS", "Centromere", "Intron", "Mobile_element", "ncRNA", "rRNA", "Tolemere", "tRNA", "3'UTR","5'UTR"]
-
         for i in range(5):
             if i ==0:
-                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i],anchor=CENTER)
+                var = tk.BooleanVar()
+                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i],variable=var,anchor=CENTER,command=self.update_checked_list)
                 self.checkbox.place(relx= 0.25,rely=0.25, )
+                self.checkbox_list.append((self.checkboxesText[i], var, self.checkbox))
             elif i>0 and i<4:
-                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i], anchor=CENTER)
+                var = tk.BooleanVar()
+                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i],variable=var, anchor=CENTER,command=self.update_checked_list)
+                self.checkbox_list.append((self.checkboxesText[i], var, self.checkbox))
                 self.checkbox.place(relx=0.25+0.125*i, rely=0.25,)
 
         for i in range(5):
                 if i == 0:
-                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+4], anchor=CENTER)
+                    var = tk.BooleanVar()
+                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+4],variable=var, anchor=CENTER,command=self.update_checked_list)
+                    self.checkbox_list.append((self.checkboxesText[i+4], var, self.checkbox))
                     self.checkbox.place(relx=0.25, rely=0.4, )
                 elif i > 0 and i < 4:
-                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+4], anchor=CENTER)
+                    var = tk.BooleanVar()
+                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+4],variable=var, anchor=CENTER,command=self.update_checked_list)
+                    self.checkbox_list.append((self.checkboxesText[i+4], var, self.checkbox))
                     self.checkbox.place(relx=0.25 + 0.125 * i, rely=0.4, )
         for i in range(3):
                 if i == 0:
-                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+8], anchor=CENTER)
+                    var = tk.BooleanVar()
+                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+8],variable=var,anchor=CENTER,command=self.update_checked_list)
+                    self.checkbox_list.append((self.checkboxesText[i+8], var, self.checkbox))
                     self.checkbox.place(relx=0.25, rely=0.55, )
                 elif i==1:
-                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+8], anchor=CENTER)
+                    var = tk.BooleanVar()
+                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+8],variable=var, anchor=CENTER,command=self.update_checked_list)
+                    self.checkbox_list.append((self.checkboxesText[i+8], var, self.checkbox))
                     self.checkbox.place(relx=0.25 + 0.125 * i, rely=0.55, )
-
 
 
         self.text = tk.Text(self.frame2, height=1, width=10)
@@ -158,8 +186,8 @@ class ResponsiveWindow:
         self.label = tk.Label(self.menuFrame, text="Choisir ici :")
 
         self.text = tk.Text(self.menuFrame, height=1, width=10)
-        self.text.place(relx=0.5, rely=0.8, anchor=CENTER, )
-        self.label.place(relx=0.4, rely=0.8, anchor=CENTER)
+        self.text.place(relx=0.5, rely=0.8, anchor=CENTER )
+        self.label.place(relx=0.4, rely=0.8, anchor=CENTER,)
 
         # log
 
@@ -180,7 +208,80 @@ class ResponsiveWindow:
         self.logFrame.grid(row=1, column=0, sticky="nsew")
         self.frame1.grid(row=0, column=0,sticky="nsew")  # arboressence
         self.frame2.grid(row=0, column=1, sticky="nsew")
+
+        self.tree.bind("<ButtonRelease-1>", self.get_path)
+        self.onButton.bind("<Button-1>", self.verrif_before_parsing)
         self.root.mainloop()
+
+        #EVENT
+
+
+    def get_path(self, event):
+
+        leaf = ["Amphibians","Birds", "Fishes", "Flatworms", "Insects", "Mammals", "Other_Animals", "Reptiles", "Roundworms","Ascomycetes","Basidiomycetes","Other_Fungi","other","Green_Algae","Land Plants","Other_Plants","Apicomplexans","Kinetoplasts","Other_Protists"]
+
+        item = self.tree.focus()  # retrieve a  cliqued directory
+        path = self.tree.item(item)['text']
+        list_noeud = []
+
+        if path in leaf:
+            list_noeud.append(path)
+            parent = self.tree.parent(item)
+            while parent != '':
+                path = list_noeud.append(self.tree.item(parent)['text'] )
+                parent = self.tree.parent(parent)
+            print(list_noeud)
+            self.path=path
+
+        self.path=""
+
+    def update_checked_list(self):
+        self.checked_list = [name for name, var, checkbox in self.checkbox_list if var.get()]
+        print(self.checked_list)
+
+    def add_log_message(self,log_message):
+        self.text.insert(END, log_message);
+
+
+    def verrif_before_parsing(self,event):
+        #verrif si nous avons la bonne repertoire
+        if(self.path==""):
+            self.add_log_message("no directory selected !!!!!!!!! \n\n")
+
+            return -1
+        if(len(self.checked_list)==0):
+            self.add_log_message("no region selected !!!!!!!!\n\n")
+            return -1
+        self.add_log_message("..........start parsing .....\n\n ")
+
+        self.onButton.config(text="Stop")
+
+        self.is_running = True
+
+
+
+        self.onButton.bind("<Button-1>",self.stop_parsing)
+
+
+    def stop_parsing(self,event):
+
+        self.add_log_message("..........parsing stoped ..... \n\n")
+
+        self.is_running = False
+
+        self.interrup=True
+
+        self.onButton.bind("<Button-1>", self.verrif_before_parsing)
+
+        return 0
+    def parse(self):
+        pass
+
+
+
+
+
+
 
 
 if __name__ == "__main__":
