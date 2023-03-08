@@ -1148,6 +1148,9 @@ Acinetobacter baumannii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	-	C
 Acinetobacter baumannii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	-	CP117729.1	8.731	34.3718	10	-	-	-	10	-
 Acinetobacter baumannii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	-	CP117760.1	9.862	34.638	12	-	-	-	12	-
 Acinetobacter baumannii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	-	CP117765.1	72.322	33.5182	94	-	-	-	94	-
+Acinetobacter baumannii	Bacteria	Pseudomonadota	Gammaproteobacteria	p1A9844	-	CP102581.1	110.967	41.616	116	-	1	-	120	-
+Acinetobacter baumannii	Bacteria	Pseudomonadota	Gammaproteobacteria	p2A9844	-	CP102582.1	10.967	36.9199	12	-	-	-	12	-
+Acinetobacter baumannii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP079744.1	11.6	37.7845	8	-	-	-	13	-
 Acinetobacter baumannii 1656-2	Bacteria	Pseudomonadota	Gammaproteobacteria	ABKp1	NC_017163.1	CP001922	74.451	33.4663	95	-	-	-	95	-
 Acinetobacter baumannii 1656-2	Bacteria	Pseudomonadota	Gammaproteobacteria	ABKp2	NC_017164.1	CP001923	8.041	33.5033	7	-	-	-	8	1
 Acinetobacter baumannii 3909	Bacteria	Pseudomonadota	Gammaproteobacteria	p1ABST78	NZ_AEOZ01000236.1	AEOZ01000236	26.411	37.2648	29	-	-	-	33	4
@@ -1568,6 +1571,10 @@ Acinetobacter nosocomialis	Bacteria	Pseudomonadota	Gammaproteobacteria	pAC25-1	N
 Acinetobacter nosocomialis	Bacteria	Pseudomonadota	Gammaproteobacteria	pAC25-2	NZ_JACGEG010000029.1	-	4.862	39.4282	4	-	-	-	4	-
 Acinetobacter nosocomialis	Bacteria	Pseudomonadota	Gammaproteobacteria	pAC13-1	NZ_JACGEE010000027.1	-	13.476	34.7729	15	-	-	-	15	-
 Acinetobacter nosocomialis	Bacteria	Pseudomonadota	Gammaproteobacteria	pAC13-2	NZ_JACGEE010000028.1	-	4.862	39.4282	4	-	-	-	4	-
+Acinetobacter nosocomialis	Bacteria	Pseudomonadota	Gammaproteobacteria	p2S8-227-229k	-	CP076397.1	229.097	38.4095	174	-	-	-	228	-
+Acinetobacter nosocomialis	Bacteria	Pseudomonadota	Gammaproteobacteria	p2S8-227-89k	-	CP076398.1	89.154	39.1637	48	-	-	-	89	-
+Acinetobacter nosocomialis	Bacteria	Pseudomonadota	Gammaproteobacteria	p2S8-227-mcr4.3	-	CP076399.1	24.013	40.6197	19	-	-	-	23	-
+Acinetobacter nosocomialis	Bacteria	Pseudomonadota	Gammaproteobacteria	p2S8-227-11k	-	CP076400.1	10.486	35.0467	12	-	-	-	15	-
 Acinetobacter piscicola	Bacteria	Pseudomonadota	Gammaproteobacteria	pYH12207-1	NZ_CP048660.1	CP048660	184.101	40.4322	117	-	-	-	153	36
 Acinetobacter piscicola	Bacteria	Pseudomonadota	Gammaproteobacteria	pYH12207-2	NZ_CP048661.1	CP048661	148.815	39.0485	114	-	-	-	141	27
 Acinetobacter piscicola	Bacteria	Pseudomonadota	Gammaproteobacteria	pYH12207-3	NZ_CP048662.1	CP048662	19.92	37.3394	19	-	-	-	19	-
@@ -2289,6 +2296,7 @@ Aeromonas caviae	Bacteria	Pseudomonadota	Gammaproteobacteria	pKAM471_1	NZ_AP0263
 Aeromonas caviae	Bacteria	Pseudomonadota	Gammaproteobacteria	pKAM471_2	NZ_AP026372.1	AP026372	8.281	54.8726	9	-	-	-	9	-
 Aeromonas caviae	Bacteria	Pseudomonadota	Gammaproteobacteria	pKAM471_3	NZ_AP026373.1	AP026373	5.009	58.4548	8	-	-	-	9	-
 Aeromonas caviae	Bacteria	Pseudomonadota	Gammaproteobacteria	pKAM471_4	NZ_AP026374.1	AP026374	4.983	61.1479	7	-	-	-	8	-
+Aeromonas caviae	Bacteria	Pseudomonadota	Gammaproteobacteria	pCYEY0630_NDM	NZ_CP118441.1	CP118441	202.956	54.8345	192	-	-	1	202	-
 Aeromonas dhakensis	Bacteria	Pseudomonadota	Gammaproteobacteria	6.3-Rel	NZ_LR963108.1	LR963108	6.276	56.8674	9	-	-	-	9	-
 Aeromonas dhakensis	Bacteria	Pseudomonadota	Gammaproteobacteria	6.2-Stb	NZ_LR963109.1	LR963109	6.162	54.2681	8	-	-	-	9	1
 Aeromonas dhakensis	Bacteria	Pseudomonadota	Gammaproteobacteria	4.7-HicB	NZ_LR963110.1	LR963110	4.678	53.7837	6	-	-	-	6	-
@@ -2862,6 +2870,7 @@ Alicyclobacillus acidocaldarius subsp. acidocaldarius DSM 446	Bacteria	Terrabact
 Alicyclobacillus acidocaldarius subsp. acidocaldarius DSM 446	Bacteria	Terrabacteria group	Bacillota	pAACI03	NC_013208.1	CP001730	7.907	54.3443	7	-	-	-	7	-
 Alicyclobacillus acidoterrestris	Bacteria	Terrabacteria group	Bacillota	pDSM3922.1	NZ_CP080468.1	CP080468	124.737	46.6165	110	-	-	-	114	4
 Alicyclobacillus mengziensis	Bacteria	Terrabacteria group	Bacillota	unnamed	NZ_CP071183.1	CP071183	47.863	47.5545	51	-	-	-	51	-
+Alicyclobacillus sp. ALC3	Bacteria	Terrabacteria group	Bacillota	unnamed	-	CP066785.1	137.038	52.017	140	-	-	-	146	-
 Alicyclobacillus sp. SO9	Bacteria	Terrabacteria group	Bacillota	p1	NZ_CP066340.1	CP066340	90.03	45.8847	96	-	-	-	103	7
 Alicyclobacillus sp. TC	Bacteria	Terrabacteria group	Bacillota	p1	NZ_CP044435.1	CP044435	124.242	46.0746	147	-	-	-	151	4
 Aliiroseovarius crassostreae	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CM003503.1	CM003503	18.548	58.3459	22	-	-	-	24	2
@@ -4280,6 +4289,7 @@ Bacillus sp. FDAARGOS_527	Bacteria	Terrabacteria group	Bacillota	unnamed8	NZ_CP0
 Bacillus sp. H8-1	Bacteria	Terrabacteria group	Bacillota	unnamed2	NZ_CP095861.1	CP095861	155.825	33.0589	155	-	1	-	164	9
 Bacillus sp. H8-1	Bacteria	Terrabacteria group	Bacillota	unnamed1	NZ_CP095862.1	CP095862	81.028	35.8666	65	2	17	-	85	1
 Bacillus sp. H8-1	Bacteria	Terrabacteria group	Bacillota	unnamed3	NZ_CP095863.1	CP095863	18.932	39.2933	9	3	17	-	32	3
+Bacillus sp. HNR-4	Bacteria	Terrabacteria group	Bacillota	unnamed	-	CP067070.1	338.562	33.066	299	-	-	-	324	-
 Bacillus sp. JAS24-2	Bacteria	Terrabacteria group	Bacillota	pl626	NZ_CP031069.1	CP031069	626.394	32.1995	499	-	-	-	586	87
 Bacillus sp. JAS24-2	Bacteria	Terrabacteria group	Bacillota	pl278	NZ_CP031070.1	CP031070	277.779	32.6609	157	-	1	-	249	91
 Bacillus sp. JNUCC-24	Bacteria	Terrabacteria group	Bacillota	unnamed1	NZ_CP076533.1	CP076533	30.428	37.7153	31	-	-	-	31	-
@@ -5536,29 +5546,29 @@ Borrelia garinii subsp. bavariensis PBi	Bacteria	Spirochaetota	Spirochaetia	lp28
 Borrelia garinii subsp. bavariensis PBi	Bacteria	Spirochaetota	Spirochaetia	lp36	NZ_CP028883.1	CP028883	21.171	24.1132	14	-	-	-	22	8
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	lp200	NZ_CP014809.1	CP014809	184.547	31.0978	168	-	-	-	170	2
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	lp53	NZ_CP014810.1	CP014810	56.449	30.8562	52	-	-	-	59	7
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	Unnamed	NZ_CP014811.1	-	43.433	31.7754	32	-	-	-	47	15
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	Unnamed	NZ_CP014812.1	CP014813	40.932	32.295	37	-	-	-	54	17
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	Unnamed	NZ_CP014813.1	-	26.534	31.503	22	-	-	-	30	8
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014814.1	-	20.156	33.841	24	-	-	-	24	-
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	Unnamed	NZ_CP014811.1	CP014813	43.433	31.7754	32	-	-	-	47	15
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	Unnamed	NZ_CP014812.1	-	40.932	32.295	37	-	-	-	54	17
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	Unnamed	NZ_CP014813.1	CP014812	26.534	31.503	22	-	-	-	30	8
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014814.1	CP014828	20.156	33.841	24	-	-	-	24	-
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	lp28-3	NZ_CP014815.1	CP014815	15.952	30.4727	11	-	-	-	17	6
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	lp28-1	NZ_CP014816.1	CP014816	13.198	34.9144	9	-	-	-	14	5
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014817.1	CP014822	12.529	31.1996	20	-	-	-	21	1
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014817.1	-	12.529	31.1996	20	-	-	-	21	1
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014818.1	-	5.957	28.2861	8	-	-	-	8	-
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014819.1	CP014827	5.366	32.6314	7	-	-	-	7	-
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014820.1	-	5.256	28.1583	4	-	-	-	4	-
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014821.1	-	5.213	31.7476	7	-	-	-	7	-
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014819.1	-	5.366	32.6314	7	-	-	-	7	-
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014820.1	CP014824	5.256	28.1583	4	-	-	-	4	-
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014821.1	CP014831	5.213	31.7476	7	-	-	-	7	-
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014822.1	-	4.786	30.4012	7	-	-	-	7	-
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014823.1	CP014833	4.685	25.2508	2	-	-	-	2	-
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014824.1	-	4.48	26.4062	5	-	-	-	5	-
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014825.1	CP014831	4.28	29.9299	4	-	-	-	5	1
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014823.1	-	4.685	25.2508	2	-	-	-	2	-
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014824.1	CP014825	4.48	26.4062	5	-	-	-	5	-
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014825.1	-	4.28	29.9299	4	-	-	-	5	1
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014826.1	-	4.025	25.4161	4	-	-	-	4	-
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014827.1	-	3.409	25.9607	5	-	-	-	5	-
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014828.1	-	2.805	30.8021	2	-	-	-	2	-
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014829.1	-	1.881	35.6725	-	-	-	-	2	2
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014830.1	-	1.692	26.182	2	-	-	-	2	-
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014831.1	CP014826	1.482	37.0445	2	-	-	-	2	-
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014830.1	CP014833	1.692	26.182	2	-	-	-	2	-
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014831.1	-	1.482	37.0445	2	-	-	-	2	-
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014832.1	-	1.339	36.2957	1	-	-	-	1	-
-Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014833.1	CP014832	1.206	28.2753	1	-	-	-	2	1
+Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	unnamed	NZ_CP014833.1	-	1.206	28.2753	1	-	-	-	2	1
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	lpA182	NZ_CP084624.1	CP084624	182.157	31.1199	168	-	-	-	170	2
 Borrelia hermsii	Bacteria	Spirochaetota	Spirochaetia	lpB_ML2	NZ_OL311417.1	OL311417	57.05	30.6819	54	-	-	-	59	-
 Borrelia hermsii DAH	Bacteria	Spirochaetota	Spirochaetia	cp30-1	NZ_CP073137.1	CP073137	29.472	30.1235	41	-	-	-	42	1
@@ -5629,49 +5639,11 @@ Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt6-10	NZ_CP024329.1	CP
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt6-11	NZ_CP024330.1	CP024330	11.544	27.131	12	-	-	-	13	1
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt6-12	NZ_CP024331.1	CP024331	10.734	33.883	8	-	-	-	11	3
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt6-lp6	NZ_CP024332.1	CP024332	5.868	25.2386	6	-	-	-	6	-
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-lp72	NZ_CP024334.1	CP024334	72.4	27.2707	70	-	-	-	71	1
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-1	NZ_CP024335.1	CP024335	70.077	27.7894	79	-	-	-	95	16
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-lp41	NZ_CP024336.1	CP024336	41.936	28.5268	35	-	-	-	39	4
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-2	NZ_CP024337.1	CP024337	33.525	26.789	34	-	-	-	39	5
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-3	NZ_CP024338.1	CP024338	29.115	28.7652	40	-	-	-	41	1
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-4	NZ_CP024339.1	CP024339	24.623	29.972	29	-	-	-	30	1
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-5	NZ_CP024340.1	CP024340	15.869	32.0058	13	-	-	-	16	3
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-6	NZ_CP024341.1	CP024341	15.213	25.9055	14	-	-	-	17	3
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-7	NZ_CP024342.1	CP024342	14.935	34.5698	11	-	-	-	13	2
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-8	NZ_CP024343.1	CP024343	13.27	27.8674	10	-	-	-	10	-
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-9	NZ_CP024344.1	CP024344	13.018	25.1114	10	-	-	-	15	5
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-10	NZ_CP024345.1	CP024345	10.588	33.9158	7	-	-	-	10	3
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-11	NZ_CP024346.1	CP024346	9.917	34.7182	8	-	-	-	9	1
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-lp23	NZ_CP024347.1	CP024347	9.656	28.7386	6	-	-	-	8	2
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-12	NZ_CP024348.1	CP024348	8.004	25.6247	8	-	-	-	11	3
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-13	NZ_CP024349.1	CP024349	7.24	35.0138	4	-	-	-	6	2
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYkt1-lp6	NZ_CP024350.1	CP024350	5.868	25.392	6	-	-	-	6	-
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-lp72	-	CP024352.1	73.591	27.3294	72	-	-	-	74	2
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-1	-	CP024353.1	70.099	27.785	69	-	-	-	93	24
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-lp41-1	-	CP024354.1	43.865	29.2967	32	-	-	-	38	6
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-lp41-2	-	CP024355.1	40.137	28.5921	31	-	-	-	35	4
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-2	-	CP024356.1	33.522	26.8331	26	-	-	-	37	11
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-3	-	CP024357.1	30.045	28.5439	41	-	-	-	41	-
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-4	-	CP024358.1	30.026	28.7684	41	-	-	-	46	5
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-5	-	CP024359.1	29.118	31.5063	18	-	-	-	24	6
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-6	-	CP024360.1	26.601	29.7733	27	-	-	-	31	4
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-7	-	CP024361.1	24.137	31.3875	16	-	-	-	21	5
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-lp23	-	CP024362.1	21.221	29.5368	14	-	-	-	17	3
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-8	-	CP024363.1	18.431	26.45	10	-	-	-	14	4
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-9	-	CP024364.1	14.571	26.8204	8	-	-	-	16	8
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-10	-	CP024365.1	13.264	27.8574	9	-	-	-	10	1
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-11	-	CP024366.1	13.071	27.4807	15	-	-	-	20	5
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-12	-	CP024367.1	12.997	25.1058	7	-	-	-	16	9
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-13	-	CP024368.1	11.853	26.7443	8	-	-	-	13	5
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-14	-	CP024369.1	9.535	34.9135	7	-	-	-	9	2
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh16-lp6	-	CP024370.1	5.887	25.5308	6	-	-	-	6	-
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	lp72	NZ_CP021873.1	CP021873	73.089	26.8454	70	-	-	-	71	1
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	lp72	NZ_CP036558.1	CP036558	73.555	27.3292	72	-	-	-	73	1
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	lp72	NZ_CP036727.1	CP036727	73.494	27.3465	73	-	-	-	74	1
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	lp72	NZ_CP036915.1	CP036915	72.472	27.2381	70	-	-	-	71	1
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	lp72	NZ_CP037059.1	CP037059	73.682	27.3296	73	-	-	-	75	2
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	lp72	NZ_CP037216.1	CP037216	73.493	27.3251	72	-	-	-	73	1
-Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	lp72	-	CP037472.1	72.444	27.25	68	-	-	-	70	2
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh4-lp72	NZ_CP024391.1	CP024391	73.492	27.3418	71	-	-	-	72	1
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh4-lp70	NZ_CP024392.1	CP024392	70.082	27.7974	82	-	-	-	97	15
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh4-lp41	NZ_CP024393.1	CP024393	41.127	28.8667	34	-	-	-	35	1
@@ -5858,6 +5830,71 @@ Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-5-cp30-4	-	CP115547.
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-5-cp30-5	-	CP115548.1	29.849	28.6978	40	-	-	-	41	1
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-5-cp30-11	-	CP115549.1	29.498	28.9579	40	-	-	-	41	1
 Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-5-cp19	-	CP115550.1	19.128	28.6909	24	-	-	-	25	1
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-lp72	NZ_CP037472.2	CP037472	72.372	27.2675	70	-	-	-	71	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-lp70	NZ_CP117094.1	CP117094	70.118	27.7661	92	-	-	-	105	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-lp64	NZ_CP117095.1	CP117095	63.974	26.6765	80	-	-	-	95	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-cp30-4xcp19	NZ_CP117096.1	CP117096	49.086	28.9125	65	-	-	-	67	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-lp41	NZ_CP117097.1	CP117097	46.916	29.6317	39	-	-	-	40	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-t-18-lp23	NZ_CP117098.1	CP117098	37.792	31.9777	30	-	-	-	37	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-cp30-5	NZ_CP117099.1	CP117099	29.739	28.6896	40	-	-	-	41	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-cp29-1	NZ_CP117100.1	CP117100	29.592	28.8896	40	-	-	-	41	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-cp30-8	NZ_CP117101.1	CP117101	29.457	28.4177	41	-	-	-	42	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-lp24-1	NZ_CP117102.1	CP117102	27.522	31.8472	19	-	-	-	25	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-lp29-2-1	NZ_CP117103.1	CP117103	26.422	29.9145	30	-	-	-	30	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-lp18-2	NZ_CP117105.1	CP117105	18.299	26.3457	18	-	-	-	22	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-lp18-1	NZ_CP117106.1	CP117106	17.921	26.6503	19	-	-	-	20	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-lp13	NZ_CP117107.1	CP117107	13.203	27.9103	10	-	-	-	10	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYek-18-lp12	NZ_CP117108.1	CP117108	11.927	25.3962	12	-	-	-	12	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-lp72	NZ_CP037216.2	CP037216	73.477	27.3283	71	-	-	-	72	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-lp70	NZ_CP117075.1	CP117075	70.119	27.7756	90	-	-	-	104	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-lp64	NZ_CP117076.1	CP117076	63.994	26.6728	82	-	-	-	97	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-cp30-4	NZ_CP117078.1	CP117078	30.324	28.8319	41	-	-	-	42	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-cp30-6	NZ_CP117079.1	CP117079	29.993	29.0001	40	-	-	-	41	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-cp30-7	NZ_CP117080.1	CP117080	29.987	29.0593	41	-	-	-	42	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-cp30-11	NZ_CP117081.1	CP117081	29.952	28.4388	40	-	-	-	41	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-cp30-1	NZ_CP117082.1	CP117082	29.543	29.2489	41	-	-	-	42	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-cp30-8	NZ_CP117083.1	CP117083	29.457	28.4279	41	-	-	-	42	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-lp29-2-2	NZ_CP117086.1	CP117086	27.193	30.232	32	-	-	-	32	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-lp29-2-3	NZ_CP117087.1	CP117087	26.553	29.7669	30	-	-	-	30	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-lp24-1	NZ_CP117088.1	CP117088	23.935	31.2889	16	-	-	-	20	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-cp19	NZ_CP117089.1	CP117089	19.138	28.7177	24	-	-	-	25	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-lp18-2	NZ_CP117090.1	CP117090	18.299	26.3457	17	-	-	-	21	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-lp18-1	NZ_CP117091.1	CP117091	17.922	26.6321	19	-	-	-	20	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-lp13	NZ_CP117092.1	CP117092	13.202	27.9049	10	-	-	-	10	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-17-lp12	NZ_CP117093.1	CP117093	11.925	25.4004	12	-	-	-	12	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-lp72	NZ_CP024334.2	CP024334	72.372	27.2675	71	-	-	-	72	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-lp70	NZ_CP024335.2	CP024335	70.118	27.7689	91	-	-	-	104	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-lp41	NZ_CP024336.2	CP024336	41.568	28.5003	36	-	-	-	40	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-cp30-5	NZ_CP024338.2	CP024338	29.739	28.6997	40	-	-	-	41	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-lp29-2-2	NZ_CP024339.2	CP024339	28.821	29.3814	33	-	-	-	33	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-lp18-2	NZ_CP024341.2	CP024341	18.298	26.3471	18	-	-	-	22	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-lp29-1	NZ_CP024342.2	CP024342	28.9	31.6471	22	-	-	-	23	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-lp13	NZ_CP024343.2	CP024343	13.203	27.9103	10	-	-	-	10	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-lp29-2-1	NZ_CP024345.2	CP024345	28.946	31.5139	21	-	-	-	27	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-lp23	NZ_CP024346.2	CP024346	37.792	31.9777	31	-	-	-	38	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-lp64	NZ_CP024348.2	CP024348	63.972	26.6789	80	-	-	-	95	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-lp12	NZ_CP024350.2	CP024350	11.925	25.4004	12	-	-	-	12	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-cp30-4	NZ_CP117153.1	CP117153	29.957	29.065	40	-	-	-	41	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-cp30-6	NZ_CP117154.1	CP117154	29.838	28.6279	40	-	-	-	41	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-cp30-8	NZ_CP117155.1	CP117155	29.457	28.4109	41	-	-	-	42	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-cp19	NZ_CP117156.1	CP117156	19.128	28.6857	24	-	-	-	25	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pYekat-1-lp18-1	NZ_CP117157.1	CP117157	17.92	26.6462	19	-	-	-	20	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-lp72	NZ_CP024352.2	CP024352	73.524	27.3353	71	-	-	-	72	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-lp70	NZ_CP024353.2	CP024353	70.118	27.7746	93	-	-	-	106	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-cp30-3	NZ_CP024357.2	CP024357	30.053	28.8291	41	-	-	-	43	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-lp29-2-1	NZ_CP024359.2	CP024359	29.21	31.5269	20	-	-	-	26	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-lp29-2-2	NZ_CP024360.2	CP024360	26.552	29.7718	30	-	-	-	30	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-lp24-1	NZ_CP024361.2	CP024361	23.936	31.2834	16	-	-	-	20	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-lp41	NZ_CP024362.2	CP024362	43.938	29.2958	33	-	-	-	39	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-lp18-2	NZ_CP024363.2	CP024363	18.3	26.3497	18	-	-	-	22	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-lp13	NZ_CP024365.2	CP024365	13.202	27.9049	10	-	-	-	10	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-lp64	NZ_CP024366.2	CP024366	63.983	26.6868	81	-	-	-	96	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-lp18-1	NZ_CP024368.2	CP024368	17.919	26.6421	19	-	-	-	20	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-lp12	NZ_CP024370.2	CP024370	11.926	25.3983	12	-	-	-	12	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-cp30-6	NZ_CP117064.1	CP117064	29.962	28.6797	40	-	-	-	41	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-cp30-11	NZ_CP117065.1	CP117065	29.493	28.956	40	-	-	-	41	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-cp30-8	NZ_CP117066.1	CP117066	29.372	28.4761	41	-	-	-	42	-
+Borrelia miyamotoi	Bacteria	Spirochaetota	Spirochaetia	pIzh-16-cp19	NZ_CP117067.1	CP117067	19.128	28.6857	24	-	-	-	25	-
 Borrelia miyamotoi LB-2001	Bacteria	Spirochaetota	Spirochaetia	lpB	NZ_CP010328.2	CP010328	30.673	28.5854	26	-	-	-	28	2
 Borrelia parkeri	Bacteria	Spirochaetota	Spirochaetia	cp28	NZ_CP073160.1	CP073160	28.228	29.6798	42	-	-	-	43	1
 Borrelia parkeri	Bacteria	Spirochaetota	Spirochaetia	cp29	NZ_CP073161.1	CP073161	28.943	29.7481	42	-	-	-	42	-
@@ -6736,8 +6773,9 @@ Brevibacterium sp. S22	Bacteria	Terrabacteria group	Actinomycetota	pBS22	NZ_CM01
 Brevundimonas nasdae	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed1	NZ_CP080035.1	CP080035	76.784	60.1896	81	-	-	-	82	1
 Brochothrix thermosphacta	Bacteria	Terrabacteria group	Bacillota	pL21564-1	NZ_CP016840.1	CP016840	54.85	31.6919	56	-	-	-	56	-
 Brochothrix thermosphacta	Bacteria	Terrabacteria group	Bacillota	pL21572-1	NZ_CP016842.1	CP016842	17.66	33.5504	11	-	-	-	14	3
-Brucella anthropi	Bacteria	Pseudomonadota	Alphaproteobacteria	1	NZ_CP008817.1	CP008817	155.838	55.6713	143	-	-	-	160	17
+Brucella anthropi	Bacteria	Pseudomonadota	Alphaproteobacteria	1	NZ_CP008817.1	-	155.838	55.6713	143	-	-	-	160	17
 Brucella anthropi	Bacteria	Pseudomonadota	Alphaproteobacteria	2	NZ_CP008818.1	CP008818	106.739	54.1349	93	-	-	-	102	9
+Brucella anthropi	Bacteria	Pseudomonadota	Alphaproteobacteria	1	-	CP008817.1	155.838	55.6713	177	-	-	-	178	1
 Brucella anthropi	Bacteria	Pseudomonadota	Alphaproteobacteria	p1	NZ_CP064064.1	CP064064	27.634	55.2725	31	-	-	-	34	3
 Brucella anthropi	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed1	NZ_CP066051.1	CP066051	170.351	56.1576	153	-	-	-	174	21
 Brucella anthropi	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed2	NZ_CP066052.1	CP066052	61.78	54.236	56	-	-	-	60	4
@@ -7218,11 +7256,13 @@ Burkholderia sp. PAMC 26561	Bacteria	Pseudomonadota	Betaproteobacteria	unnamed2	
 Burkholderia sp. PAMC 26561	Bacteria	Pseudomonadota	Betaproteobacteria	unnamed3	NZ_CP014310.1	CP014310	601.076	57.2881	443	-	2	-	582	137
 Burkholderia sp. PAMC 26561	Bacteria	Pseudomonadota	Betaproteobacteria	unnamed4	NZ_CP014311.1	CP014311	184.64	56.1606	169	-	-	-	175	6
 Burkholderia sp. PAMC 26561	Bacteria	Pseudomonadota	Betaproteobacteria	unnamed5	NZ_CP014312.1	CP014312	49.551	56.0756	44	-	-	-	47	3
-Burkholderia sp. PAMC 28687	Bacteria	Pseudomonadota	Betaproteobacteria	1	NZ_CP014508.1	CP014508	286.935	57.0645	228	-	-	-	273	45
+Burkholderia sp. PAMC 28687	Bacteria	Pseudomonadota	Betaproteobacteria	1	NZ_CP014508.1	-	286.935	57.0645	228	-	-	-	273	45
 Burkholderia sp. PAMC 28687	Bacteria	Pseudomonadota	Betaproteobacteria	2	NZ_CP014509.1	CP014509	62.715	57.3914	53	-	-	-	59	6
-Burkholderia sp. PAMC 28687	Bacteria	Pseudomonadota	Betaproteobacteria	3	NZ_CP014510.1	CP014510	52.585	57.3338	51	-	-	-	55	4
+Burkholderia sp. PAMC 28687	Bacteria	Pseudomonadota	Betaproteobacteria	3	NZ_CP014510.1	-	52.585	57.3338	51	-	-	-	55	4
 Burkholderia sp. PAMC 28687	Bacteria	Pseudomonadota	Betaproteobacteria	4	NZ_CP014511.1	CP014511	20.973	56.4392	25	-	-	-	25	-
 Burkholderia sp. PAMC 28687	Bacteria	Pseudomonadota	Betaproteobacteria	5	NZ_CP014512.1	CP014512	6.086	56.3096	9	-	-	-	9	-
+Burkholderia sp. PAMC 28687	Bacteria	Pseudomonadota	Betaproteobacteria	1	-	CP014508.1	286.935	57.0645	252	-	-	-	277	25
+Burkholderia sp. PAMC 28687	Bacteria	Pseudomonadota	Betaproteobacteria	3	-	CP014510.1	52.585	57.3338	47	-	-	-	51	4
 Burkholderia stabilis	Bacteria	Pseudomonadota	Betaproteobacteria	IV	NZ_LR025745.1	LR025745	70.766	62.1654	84	-	1	-	86	1
 Burkholderia thailandensis	Bacteria	Pseudomonadota	Betaproteobacteria	p2002721643	NZ_CP013412.1	CP013412	157.775	62.0206	136	-	1	-	162	25
 Burkholderia thailandensis	Bacteria	Pseudomonadota	Betaproteobacteria	p1	NZ_CP068711.1	CP068711	303.664	62.8063	309	-	-	-	325	16
@@ -7301,7 +7341,7 @@ Caldicellulosiruptor bescii DSM 6725	Bacteria	Terrabacteria group	Bacillota	pATH
 Caldicellulosiruptor bescii DSM 6725	Bacteria	Terrabacteria group	Bacillota	pATHE02	NC_012037.1	CP001395	3.653	42.9236	5	-	-	-	5	-
 Caldicellulosiruptor diazotrophicus	Bacteria	Terrabacteria group	Bacillota	pYA01-1	NZ_AP024481.1	AP024481	3.514	43.4263	4	-	-	-	4	-
 Caldicellulosiruptor diazotrophicus	Bacteria	Terrabacteria group	Bacillota	pYA01-2	NZ_AP024482.1	AP024482	1.547	37.8798	3	-	-	-	3	-
-Calditerrivibrio nitroreducens DSM 19672	Bacteria	Deferribacteres	Deferribacteres	pCALNI01	NC_014749.1	CP002348	58.717	31.0506	55	-	-	-	58	3
+Calditerrivibrio nitroreducens DSM 19672	Bacteria	Deferribacterota	Deferribacteres	pCALNI01	NC_014749.1	CP002348	58.717	31.0506	55	-	-	-	58	3
 Calothrix brevissima NIES-22	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	plasmid1	NZ_AP018208.1	AP018208	157.982	41.4984	104	-	-	-	119	15
 Calothrix brevissima NIES-22	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	plasmid2	NZ_AP018209.1	AP018209	207.97	40.2688	157	-	-	-	174	17
 Calothrix brevissima NIES-22	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	plasmid3	NZ_AP018210.1	AP018210	33.326	43.1765	32	-	-	-	36	4
@@ -7631,12 +7671,12 @@ Candidatus Chlamydia corallus	Bacteria	PVC group	Chlamydiota	pG3-2742-324	NZ_CM0
 Candidatus Chlamydia sanziniae	Bacteria	PVC group	Chlamydiota	unnamed	NZ_CP014640.1	CP014640	7.504	32.2894	8	-	-	-	8	-
 Candidatus Clavichlamydia salmonicola	Bacteria	PVC group	Chlamydiota	pCLAVI	NZ_WTCQ01000016.1	-	8.04	28.0348	9	-	-	-	9	-
 Candidatus Doolittlea endobia	Bacteria	Pseudomonadota	Gammaproteobacteria	II	NZ_LN999834.1	LN999834	11.828	41.0974	2	-	1	-	6	3
-Candidatus Endomicrobium trichonymphae	Bacteria	Elusimicrobia	Endomicrobia	pRSTT1	NZ_AP017460.1	AP017460	5.518	33.3273	6	-	-	-	6	-
-Candidatus Endomicrobium trichonymphae	Bacteria	Elusimicrobia	Endomicrobia	pRSTT2	NZ_AP017461.1	AP017461	5.752	33.2058	9	-	-	-	9	-
-Candidatus Endomicrobium trichonymphae	Bacteria	Elusimicrobia	Endomicrobia	pRSTT3	NZ_AP017462.1	AP017462	5.038	32.1953	5	-	-	-	5	-
-Candidatus Endomicrobium trichonymphae	Bacteria	Elusimicrobia	Endomicrobia	pTGRD1	NC_020420.1	AP009511	11.65	34.1803	14	-	-	-	15	1
-Candidatus Endomicrobium trichonymphae	Bacteria	Elusimicrobia	Endomicrobia	pTGRD2	NC_020421.1	AP009512	5.701	35.257	4	-	-	-	4	-
-Candidatus Endomicrobium trichonymphae	Bacteria	Elusimicrobia	Endomicrobia	pTGRD3	NC_020422.1	AP009513	5.362	32.4133	5	-	-	-	5	-
+Candidatus Endomicrobium trichonymphae	Bacteria	Elusimicrobiota	Endomicrobiia	pRSTT1	NZ_AP017460.1	AP017460	5.518	33.3273	6	-	-	-	6	-
+Candidatus Endomicrobium trichonymphae	Bacteria	Elusimicrobiota	Endomicrobiia	pRSTT2	NZ_AP017461.1	AP017461	5.752	33.2058	9	-	-	-	9	-
+Candidatus Endomicrobium trichonymphae	Bacteria	Elusimicrobiota	Endomicrobiia	pRSTT3	NZ_AP017462.1	AP017462	5.038	32.1953	5	-	-	-	5	-
+Candidatus Endomicrobium trichonymphae	Bacteria	Elusimicrobiota	Endomicrobiia	pTGRD1	NC_020420.1	AP009511	11.65	34.1803	14	-	-	-	15	1
+Candidatus Endomicrobium trichonymphae	Bacteria	Elusimicrobiota	Endomicrobiia	pTGRD2	NC_020421.1	AP009512	5.701	35.257	4	-	-	-	4	-
+Candidatus Endomicrobium trichonymphae	Bacteria	Elusimicrobiota	Endomicrobiia	pTGRD3	NC_020422.1	AP009513	5.362	32.4133	5	-	-	-	5	-
 Candidatus Enterovibrio escacola	Bacteria	Pseudomonadota	Gammaproteobacteria	pMJ1	NZ_CM008325.1	CM008325	42.861	37.4723	32	-	-	-	47	15
 Candidatus Enterovibrio escacola	Bacteria	Pseudomonadota	Gammaproteobacteria	pMJ2	NZ_CM008326.1	CM008326	26.173	39.9419	26	-	-	-	26	-
 Candidatus Enterovibrio escacola	Bacteria	Pseudomonadota	Gammaproteobacteria	pMJ3	NZ_CM008327.1	CM008327	24.978	38.1656	22	-	-	-	32	10
@@ -7684,6 +7724,14 @@ Candidatus Hamiltonella defensa 5AT (Acyrthosiphon pisum)	Bacteria	Pseudomonadot
 Candidatus Hoaglandella endobia	Bacteria	Pseudomonadota	Gammaproteobacteria	II	NZ_LN999836.1	LN999836	3.244	33.1073	2	-	-	-	2	-
 Candidatus Hoaglandella endobia	Bacteria	Pseudomonadota	Gammaproteobacteria	III	NZ_LN999837.1	LN999837	5.248	41.7111	5	-	-	-	5	-
 Candidatus Ishikawaella capsulata Mpkobe	Bacteria	Pseudomonadota	Gammaproteobacteria	pAst	NZ_AP010873.1	AP010873	9.139	27.5741	8	-	-	-	8	-
+Candidatus Manganitrophus sp.	Bacteria	Other	Other	unnamed1	-	CP114556.1	3.581	44.1497	2	-	-	-	3	-
+Candidatus Manganitrophus sp.	Bacteria	Other	Other	unnamed2	-	CP114557.1	36.951	52.0635	29	-	-	-	29	-
+Candidatus Manganitrophus sp.	Bacteria	Other	Other	unnamed3	-	CP114558.1	90.699	56.2674	88	-	-	-	95	-
+Candidatus Manganitrophus sp.	Bacteria	Other	Other	unnamed4	-	CP114559.1	199.441	53.1686	171	-	-	-	178	-
+Candidatus Manganitrophus sp.	Bacteria	Other	Other	unnamed5	-	CP114560.1	34.282	54.3463	27	-	-	-	28	-
+Candidatus Manganitrophus sp.	Bacteria	Other	Other	unnamed1	-	CP114562.1	238.041	53.2328	237	-	-	-	249	-
+Candidatus Manganitrophus sp.	Bacteria	Other	Other	unnamed2	-	CP114563.1	80.778	55.2341	77	-	-	-	89	-
+Candidatus Manganitrophus sp.	Bacteria	Other	Other	unnamed	-	CP114554.1	328.837	53.574	319	-	-	-	338	-
 Candidatus Megaira endosymbiont of Mesostigma viride	Bacteria	Pseudomonadota	Alphaproteobacteria	pMegNEIS296	-	CP084577.1	83.984	34.2077	82	-	-	-	83	1
 Candidatus Mycobacterium methanotrophicum	Bacteria	Terrabacteria group	Actinomycetota	unnamed	NZ_CP097321.1	CP097321	282.73	65.5335	269	-	1	-	304	34
 Candidatus Nitrosoglobus terrae	Bacteria	Pseudomonadota	Gammaproteobacteria	pTAO100	NZ_AP014837.1	AP014837	6.436	40.9105	5	-	-	-	5	-
@@ -9362,6 +9410,7 @@ Clostridium perfringens	Bacteria	Terrabacteria group	Bacillota	unnamed2	NZ_CP118
 Clostridium perfringens	Bacteria	Terrabacteria group	Bacillota	unnamed3	NZ_CP118011.1	CP118011	54.979	26.6538	55	-	-	-	62	-
 Clostridium perfringens	Bacteria	Terrabacteria group	Bacillota	unnamed4	NZ_CP118012.1	CP118012	4.059	24.1685	4	-	-	-	4	-
 Clostridium perfringens	Bacteria	Terrabacteria group	Bacillota	unnamed5	NZ_CP118013.1	CP118013	4.102	23.9883	4	-	-	-	4	-
+Clostridium perfringens	Bacteria	Terrabacteria group	Bacillota	pQHY-2	NZ_CP118266.1	CP118266	166.452	26.1703	174	-	-	-	175	-
 Clostridium perfringens E	Bacteria	Terrabacteria group	Bacillota	pCP118-67k	-	AP025228.1	67.488	25.9631	67	-	-	-	67	-
 Clostridium perfringens E	Bacteria	Terrabacteria group	Bacillota	pCP118-34k	-	AP025229.1	33.998	28.434	32	-	-	-	32	-
 Clostridium perfringens E	Bacteria	Terrabacteria group	Bacillota	pCP118-41k	-	AP025230.1	41.395	28.3682	57	-	-	-	57	-
@@ -9457,6 +9506,9 @@ Companilactobacillus allii	Bacteria	Terrabacteria group	Bacillota	p2_WK39	NZ_CP0
 Companilactobacillus allii	Bacteria	Terrabacteria group	Bacillota	p3_WK39	NZ_CP099484.1	CP099484	28.011	40.966	28	-	-	-	32	4
 Companilactobacillus crustorum	Bacteria	Terrabacteria group	Bacillota	unnamed1	NZ_CP017997.1	CP017997	46.788	37.9093	42	-	-	-	53	11
 Companilactobacillus crustorum	Bacteria	Terrabacteria group	Bacillota	unnamed2	NZ_CP017998.1	CP017998	8.22	36.1922	6	-	-	-	10	4
+Companilactobacillus crustorum	Bacteria	Terrabacteria group	Bacillota	p1	NZ_CP103040.1	CP103040	47.924	40.7645	41	-	-	-	53	-
+Companilactobacillus crustorum	Bacteria	Terrabacteria group	Bacillota	p2	NZ_CP103041.1	CP103041	6.738	36.5242	10	-	-	-	10	-
+Companilactobacillus crustorum	Bacteria	Terrabacteria group	Bacillota	p3	NZ_CP103042.1	CP103042	16.452	36.3117	14	-	-	-	20	-
 Companilactobacillus farciminis	Bacteria	Terrabacteria group	Bacillota	unnamed 1	-	CP011953.1	6.417	34.6735	8	-	-	-	11	3
 Companilactobacillus farciminis	Bacteria	Terrabacteria group	Bacillota	unnamed 2	-	CP011954.1	35.418	34.8326	31	-	-	-	37	6
 Companilactobacillus farciminis	Bacteria	Terrabacteria group	Bacillota	unnamed	-	CP012178.1	6.462	34.9582	9	-	-	-	11	2
@@ -9823,7 +9875,7 @@ Cytobacillus sp. CY-G	Bacteria	Terrabacteria group	Bacillota	unnamed	NZ_CP089998
 Cytobacillus sp. HI03-3b	Bacteria	Terrabacteria group	Bacillota	pHI03-3b	NZ_JAKDDU010000010.1	-	0.955	48.4817	-	-	-	-	-	-
 Deefgea piscis	Bacteria	Pseudomonadota	Betaproteobacteria	unnamed1	NZ_CP054144.1	CP054144	42.722	46.7745	41	-	-	-	50	9
 Deefgea piscis	Bacteria	Pseudomonadota	Betaproteobacteria	unnamed2	NZ_CP054145.1	CP054145	15.571	45.9893	18	-	-	-	18	-
-Deferribacter desulfuricans SSM1	Bacteria	Deferribacteres	Deferribacteres	megaplasmid pDF308	NC_013940.1	AP011530	308.544	24.4636	291	-	-	-	292	1
+Deferribacter desulfuricans SSM1	Bacteria	Deferribacterota	Deferribacteres	megaplasmid pDF308	NC_013940.1	AP011530	308.544	24.4636	291	-	-	-	292	1
 Defluviicoccus vanus	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP053924.1	CP053924	70.783	64.305	63	-	-	-	68	5
 Dehalococcoides mccartyi	Bacteria	Terrabacteria group	Chloroflexota	pDhc6	NZ_CP011128.1	CP011128	5.939	40.4108	6	-	-	-	6	-
 Deinococcus actinosclerus	Bacteria	Terrabacteria group	Deinococcota	unnamed1	NZ_CP029775.1	CP029775	30.97	62.7123	26	-	-	-	26	-
@@ -9972,6 +10024,7 @@ Desulfomonile tiedjei DSM 6799	Bacteria	Pseudomonadota	delta/epsilon subdivision
 Desulforapulum autotrophicum HRM2	Bacteria	Pseudomonadota	delta/epsilon subdivisions	pHRM2a	NC_012109.1	CP001088	68.709	41.9829	60	-	-	-	65	5
 Desulfosarcina ovata subsp. sediminis	Bacteria	Pseudomonadota	delta/epsilon subdivisions	Do28_1	NZ_AP021877.1	AP021877	135.961	49.003	129	-	-	-	133	4
 Desulfosarcina ovata subsp. sediminis	Bacteria	Pseudomonadota	delta/epsilon subdivisions	Do28_2	NZ_AP021878.1	AP021878	16.418	44.0005	19	-	1	-	20	-
+Desulfosarcina sp. BuS5	Bacteria	Pseudomonadota	delta/epsilon subdivisions	unnamed1	-	CP087953.1	108.571	39.9112	104	-	-	-	104	-
 Desulfosporosinus acidiphilus SJ4	Bacteria	Terrabacteria group	Bacillota	pDESACI.01	NC_018066.1	CP003640	60.447	39.509	68	-	-	-	69	1
 Desulfosporosinus acidiphilus SJ4	Bacteria	Terrabacteria group	Bacillota	pDESACI.02	NC_018067.1	CP003641	3.897	43.3154	4	-	-	-	4	-
 Desulfotalea psychrophila LSv54	Bacteria	Pseudomonadota	delta/epsilon subdivisions	large	NC_006139.1	-	121.587	43.6066	92	-	-	-	104	12
@@ -10128,7 +10181,6 @@ Emticicia oligotrophica DSM 17448	Bacteria	FCB group	Bacteroidetes/Chlorobi grou
 Emticicia oligotrophica DSM 17448	Bacteria	FCB group	Bacteroidetes/Chlorobi group	pEMTOL05	-	CP002966.1	34.141	31.7478	23	-	-	-	25	2
 endosymbiont of Sipalinus gigas	Bacteria	Pseudomonadota	Gammaproteobacteria	pSgi1	NZ_AP018163.1	AP018163	2.117	17.572	2	-	-	-	2	-
 endosymbiont 'TC1' of Trimyema compressum	Bacteria	Terrabacteria group	Bacillota	pTC1	NZ_CP014607.1	CP014607	35.795	29.7192	38	-	-	-	38	-
-Endozoicomonas sp. Mp262	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP092490.1	CP092490	39.508	47.6511	37	-	-	-	38	1
 Ensifer adhaerens	Bacteria	Pseudomonadota	Alphaproteobacteria	pCasidaAA	NZ_CP015881.1	CP015881	1736.94	62.8011	1528	3	4	-	1572	37
 Ensifer adhaerens	Bacteria	Pseudomonadota	Alphaproteobacteria	pCasidaAB	NZ_CP015882.1	CP015882	1459.37	60.3288	1292	3	3	-	1367	69
 Ensifer adhaerens	Bacteria	Pseudomonadota	Alphaproteobacteria	AA	NZ_CP030263.1	CP030263	1790.01	62.6606	1553	3	4	-	1620	60
@@ -10315,9 +10367,9 @@ Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed5	NZ_CP0
 Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed6	NZ_CP039325.1	CP039325	3.223	56.283	4	-	-	-	4	-
 Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed7	NZ_CP039326.1	CP039326	2.212	51.085	3	-	-	-	3	-
 Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP039304.1	CP039304	90.766	50.8263	87	-	-	-	95	8
-Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP039305.1	CP039307	55.112	50.4972	56	-	-	-	66	10
-Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP039306.1	-	41.843	53.402	59	-	3	-	62	-
-Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP039307.1	CP039306	40.628	34.6116	55	-	-	-	55	-
+Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP039305.1	-	55.112	50.4972	56	-	-	-	66	10
+Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP039306.1	CP039306	41.843	53.402	59	-	3	-	62	-
+Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP039307.1	CP039307	40.628	34.6116	55	-	-	-	55	-
 Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CP039308.1	CP039308	5.134	51.5582	5	-	-	-	6	1
 Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed3	NZ_CP039309.1	CP039309	3.223	56.283	5	-	-	-	6	1
 Enterobacter cloacae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed4	NZ_CP039310.1	CP039310	2.212	51.085	3	-	-	-	3	-
@@ -11334,6 +11386,17 @@ Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed7	-	C
 Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed8	-	CP117758.1	2.496	51.4824	2	-	-	-	2	-
 Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	pOXA-48	NZ_CP117991.1	CP117991	71.966	50.7156	88	-	-	-	89	-
 Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP117992.1	CP117992	45.048	46.91	54	-	-	-	58	-
+Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP118384.1	CP118384	175.563	53.3489	176	-	-	-	192	-
+Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CP118385.1	CP118385	67.458	52.4163	71	-	-	-	76	-
+Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed3	NZ_CP118386.1	CP118386	12.166	59.5841	10	-	-	-	10	-
+Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed4	NZ_CP118387.1	CP118387	12.02	55.1165	13	-	-	-	14	-
+Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed5	NZ_CP118388.1	CP118388	4.665	51.1254	4	-	-	-	5	-
+Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed6	NZ_CP118389.1	CP118389	4.047	29.7257	3	-	-	-	3	-
+Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP118553.1	CP118553	175.47	53.3362	175	-	-	-	191	-
+Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CP118554.1	CP118554	67.458	52.4163	71	-	-	-	76	-
+Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed3	NZ_CP118555.1	CP118555	60.471	51.8199	75	-	-	-	77	-
+Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed4	NZ_CP118556.1	CP118556	4.665	51.1254	5	-	-	-	5	-
+Enterobacter hormaechei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed5	NZ_CP118557.1	CP118557	4.047	29.7257	3	-	-	-	3	-
 Enterobacter hormaechei subsp. hoffmannii	Bacteria	Pseudomonadota	Gammaproteobacteria	pDSMZ14563	NZ_CP017187.1	CP017187	131.604	52.0653	142	-	-	-	149	7
 Enterobacter hormaechei subsp. hoffmannii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed4	NZ_CP027141.1	CP027141	4.604	51.1729	4	-	-	-	5	1
 Enterobacter hormaechei subsp. hoffmannii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed3	NZ_CP027143.1	CP027143	51.949	48.1029	51	-	-	-	60	9
@@ -11433,6 +11496,8 @@ Enterobacter hormaechei subsp. xiangfangensis	Bacteria	Pseudomonadota	Gammaprote
 Enterobacter hormaechei subsp. xiangfangensis	Bacteria	Pseudomonadota	Gammaproteobacteria	pHD8642-1	NZ_CP095277.1	CP095277	107.477	51.5682	129	-	1	-	131	-
 Enterobacter hormaechei subsp. xiangfangensis	Bacteria	Pseudomonadota	Gammaproteobacteria	pHD8642-2	NZ_CP095278.1	CP095278	2.496	51.5224	3	-	-	-	3	-
 Enterobacter hormaechei subsp. xiangfangensis	Bacteria	Pseudomonadota	Gammaproteobacteria	pHD8642-NDM	NZ_CP095279.1	CP095279	64.939	49.471	68	-	-	-	77	-
+Enterobacter hormaechei subsp. xiangfangensis	Bacteria	Pseudomonadota	Gammaproteobacteria	IncHI1BpNDM-MAR	-	CP115151.1	200.03	51.0553	173	-	-	-	214	-
+Enterobacter hormaechei subsp. xiangfangensis	Bacteria	Pseudomonadota	Gammaproteobacteria	ColRNAI	-	CP115152.1	9.73	53.2169	9	-	-	-	9	-
 Enterobacter huaxiensis	Bacteria	Pseudomonadota	Gammaproteobacteria	p1_090008	NZ_CP043343.1	CP043343	135.627	49.9738	116	-	-	-	151	35
 Enterobacter kobei	Bacteria	Pseudomonadota	Gammaproteobacteria	pDSMZ13645	NZ_CP017182.1	CP017182	47.221	50.0244	41	-	-	-	48	7
 Enterobacter kobei	Bacteria	Pseudomonadota	Gammaproteobacteria	p1_045523	NZ_CP032893.1	CP032893	156.442	52.275	146	-	1	-	161	14
@@ -11515,6 +11580,9 @@ Enterobacter kobei	Bacteria	Pseudomonadota	Gammaproteobacteria	pMCR10_SCLZS19	-	
 Enterobacter kobei	Bacteria	Pseudomonadota	Gammaproteobacteria	pQnrS2_SCLZS19	-	CP110882.1	9.639	56.9976	10	-	-	-	10	-
 Enterobacter kobei	Bacteria	Pseudomonadota	Gammaproteobacteria	pCRE18_1	-	CP075346.1	94.151	51.5502	102	-	-	-	110	-
 Enterobacter kobei	Bacteria	Pseudomonadota	Gammaproteobacteria	pCRE18_2	-	CP075347.1	60.421	56.3513	68	-	-	-	77	-
+Enterobacter kobei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP118561.1	CP118561	111.328	52.639	120	-	-	-	129	-
+Enterobacter kobei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CP118562.1	CP118562	65.317	53.3001	71	-	-	-	75	-
+Enterobacter kobei	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed3	NZ_CP118563.1	CP118563	4.664	50.9648	4	-	-	-	5	-
 Enterobacter ludwigii	Bacteria	Pseudomonadota	Gammaproteobacteria	pEN-119	NZ_CP017280.1	CP017280	95.331	54.7723	73	6	10	-	96	7
 Enterobacter ludwigii	Bacteria	Pseudomonadota	Gammaproteobacteria	pEcWSU1_A	NC_016515.1	CP002887	63.653	49.2985	65	-	-	-	72	7
 Enterobacter ludwigii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed111	NZ_JADAJZ010000002.1	-	5.409	52.3017	5	-	-	-	6	1
@@ -13643,12 +13711,9 @@ Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	pK195-6b-B	-	CP11651
 Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	pR39-1-A	-	CP116518.1	122.895	35.9632	113	-	-	-	129	16
 Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	pR39-1-B	-	CP116519.1	77.238	36.2296	70	-	-	-	83	13
 Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	pK192-1-A	NZ_CP116593.1	CP116593	47.148	36.5212	48	-	-	-	52	-
-Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	p4995_1	-	CP084179.1	282.637	35.8032	268	-	-	-	301	33
-Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	p4995_2	-	CP084180.1	42.382	34.7128	43	-	-	-	49	6
-Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	p4995_3	-	CP084181.1	39.491	35.9474	45	-	-	-	51	6
-Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	p4995_6	-	CP084184.1	11.625	32.6366	12	-	-	-	12	-
-Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	p4995_7	-	CP084185.1	4.461	31.9435	4	-	-	-	4	-
-Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	p4995_8	-	CP084186.1	2.056	37.6946	4	-	-	-	4	-
+Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	pW6-2	NZ_CP118549.1	CP118549	67.732	34.8978	61	-	-	-	66	-
+Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	pW6-1	NZ_CP118550.1	CP118550	196.194	35.5072	181	-	-	-	217	-
+Enterococcus faecium	Bacteria	Terrabacteria group	Bacillota	pW6-3	NZ_CP118551.1	CP118551	25.672	35.0226	27	-	-	-	31	-
 Enterococcus faecium 17282	Bacteria	Terrabacteria group	Bacillota	scaffold24	NZ_AZAU01000073.1	AZAU01000073	6.172	35.4342	9	-	-	-	9	-
 Enterococcus faecium 17282	Bacteria	Terrabacteria group	Bacillota	scaffold29	NZ_AZAU01000107.1	AZAU01000107	3.874	39.5715	4	-	-	-	5	1
 Enterococcus faecium 17282	Bacteria	Terrabacteria group	Bacillota	scaffold30	NZ_AZAU01000108.1	AZAU01000108	3.03	34.6205	3	-	-	-	3	-
@@ -13780,6 +13845,23 @@ Enterococcus wangshanyuanii	Bacteria	Terrabacteria group	Bacillota	unnamed3	NZ_C
 Enterococcus wangshanyuanii	Bacteria	Terrabacteria group	Bacillota	unnamed4	NZ_CP021877.1	CP021877	12.475	35.6473	13	-	-	-	13	-
 Enterococcus wangshanyuanii	Bacteria	Terrabacteria group	Bacillota	unnamed5	NZ_CP021878.1	CP021878	64.252	34.9281	83	-	-	-	84	1
 Entomomonas sp. E2T0	Bacteria	Other	Other	pE2T0_1	-	CP094973.1	9.996	37.3649	8	-	-	-	8	-
+Entomospira culicis	Bacteria	Spirochaetota	Spirochaetia	p98	NZ_CP118186.1	CP118186	98.591	45.0366	94	-	-	-	94	-
+Entomospira culicis	Bacteria	Spirochaetota	Spirochaetia	p28	NZ_CP118187.1	CP118187	28.402	36.0432	25	-	-	-	26	-
+Entomospira culicis	Bacteria	Spirochaetota	Spirochaetia	p3	NZ_CP118188.1	CP118188	3.028	45.4756	3	-	-	-	3	-
+Entomospira culicis	Bacteria	Spirochaetota	Spirochaetia	p98	NZ_CP118182.1	CP118182	98.591	45.0366	94	-	-	-	94	-
+Entomospira culicis	Bacteria	Spirochaetota	Spirochaetia	p28	NZ_CP118183.1	CP118183	28.402	36.0432	26	-	-	-	27	-
+Entomospira culicis	Bacteria	Spirochaetota	Spirochaetia	p3	NZ_CP118184.1	CP118184	3.005	45.4908	3	-	-	-	3	-
+Entomospira entomophilus	Bacteria	Spirochaetota	Spirochaetia	p118	-	CP118175.1	118.941	39.9686	117	-	-	-	117	-
+Entomospira entomophilus	Bacteria	Spirochaetota	Spirochaetia	p107	-	CP118176.1	107.998	45.3999	116	-	-	-	116	-
+Entomospira entomophilus	Bacteria	Spirochaetota	Spirochaetia	p41	-	CP118177.1	41.864	43.9375	56	-	-	-	56	-
+Entomospira entomophilus	Bacteria	Spirochaetota	Spirochaetia	p22	-	CP118178.1	22.271	33.6402	19	-	-	-	19	-
+Entomospira entomophilus	Bacteria	Spirochaetota	Spirochaetia	p4	-	CP118179.1	4.384	30.4516	8	-	-	-	8	-
+Entomospira entomophilus	Bacteria	Spirochaetota	Spirochaetia	p3	-	CP118180.1	3.708	38.1338	5	-	-	-	5	-
+Entomospira nematocera	Bacteria	Spirochaetota	Spirochaetia	p110	-	CP118169.1	110.286	42.9302	112	-	-	-	112	-
+Entomospira nematocera	Bacteria	Spirochaetota	Spirochaetia	p53	-	CP118170.1	53.611	35.7296	48	-	-	-	48	-
+Entomospira nematocera	Bacteria	Spirochaetota	Spirochaetia	p38	-	CP118171.1	38.62	41.6313	45	-	-	-	45	-
+Entomospira nematocera	Bacteria	Spirochaetota	Spirochaetia	p37	-	CP118172.1	37.695	42.8678	45	-	-	-	45	-
+Entomospira nematocera	Bacteria	Spirochaetota	Spirochaetia	p21	-	CP118173.1	21.443	34.2536	16	-	-	-	16	-
 Erwinia amylovora	Bacteria	Pseudomonadota	Gammaproteobacteria	pEa-E-2	NZ_CP024971.1	CP024971	28.251	50.2389	22	-	-	-	29	7
 Erwinia amylovora	Bacteria	Pseudomonadota	Gammaproteobacteria	pEA29	NZ_JAAEXQ010000011.1	-	28.141	50.247	23	-	-	-	29	6
 Erwinia amylovora	Bacteria	Pseudomonadota	Gammaproteobacteria	pEA29	NZ_JAAEWQ010000044.1	-	28.275	50.221	22	-	-	-	29	7
@@ -20563,6 +20645,18 @@ Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CP11801
 Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP117972.1	CP117972	120.874	46.6899	133	-	4	-	143	-
 Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP117942.1	CP117942	110.007	46.7234	120	-	4	-	128	-
 Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP117961.1	CP117961	231.544	50.4077	207	-	1	-	241	-
+Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	p102026_1	-	CP087291.1	174.489	49.5716	145	-	-	-	182	-
+Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	p102026_2	-	CP087292.1	6.584	48.4812	8	-	-	-	9	-
+Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	p102026_3	-	CP087293.1	5.463	47.2085	5	-	-	-	5	-
+Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	p16_1068_1	-	CP087288.1	195.721	49.4771	159	-	-	-	206	-
+Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	p16_1058_2	-	CP087289.1	5.269	32.416	3	-	-	-	6	-
+Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	p10_578_1	-	CP087565.1	128.397	49.8547	122	-	-	-	151	-
+Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	p10_578_2	-	CP087566.1	99.606	50.3865	102	-	-	-	108	-
+Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	p10_578_3	-	CP087567.1	99.008	47.9143	105	-	2	-	116	-
+Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	pE956_1	-	CP087295.1	138.857	49.6136	117	-	-	-	148	-
+Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	pE956_2	-	CP087296.1	6.81	50.7342	6	-	-	-	6	-
+Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	pE956_3	-	CP087297.1	4.63	42.3974	7	-	-	-	7	-
+Escherichia coli	Bacteria	Pseudomonadota	Gammaproteobacteria	pA23EC	-	CP118559.1	157.47	51.8207	-	-	-	-	-	-
 Escherichia coli 042	Bacteria	Pseudomonadota	Gammaproteobacteria	pAA	NC_017627.1	FN554767	113.346	49.5483	113	-	-	-	142	29
 Escherichia coli 042	Bacteria	Pseudomonadota	Gammaproteobacteria	p1-Ec-BERN-042	NZ_CP042935.2	CP042935	51.479	46.3723	58	-	-	-	67	9
 Escherichia coli 042	Bacteria	Pseudomonadota	Gammaproteobacteria	p2-Ec-BERN-042	NZ_CP042936.2	CP042936	45.674	48.9184	45	-	-	-	56	11
@@ -20687,11 +20781,11 @@ Escherichia coli O104:H4 str. 2009EL-2071	Bacteria	Pseudomonadota	Gammaproteobac
 Escherichia coli O104:H4 str. 2011C-3493	Bacteria	Pseudomonadota	Gammaproteobacteria	pESBL-EA11	NC_018659.1	CP003290	88.544	49.7289	92	-	-	-	94	2
 Escherichia coli O104:H4 str. 2011C-3493	Bacteria	Pseudomonadota	Gammaproteobacteria	pG-EA11	NC_018660.1	CP003292	1.549	50.807	2	-	-	-	2	-
 Escherichia coli O104:H4 str. 2011C-3493	Bacteria	Pseudomonadota	Gammaproteobacteria	pAA-EA11	NC_018666.1	CP003291	74.217	47.0943	54	-	-	-	92	38
-Escherichia coli O104:H4 str. C227-11	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011332.1	CP011337	75.079	47.1597	53	-	-	-	92	39
-Escherichia coli O104:H4 str. C227-11	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011333.1	CP011335	16.948	47.7932	15	-	-	-	17	2
-Escherichia coli O104:H4 str. C227-11	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011334.1	-	2.954	39.0995	-	-	-	-	4	4
-Escherichia coli O104:H4 str. C227-11	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011335.1	CP011336	7.893	50.9946	10	-	-	-	12	2
-Escherichia coli O104:H4 str. C227-11	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011336.1	CP011338	18.052	46.6486	15	-	-	-	18	3
+Escherichia coli O104:H4 str. C227-11	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011332.1	CP011335	75.079	47.1597	53	-	-	-	92	39
+Escherichia coli O104:H4 str. C227-11	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011333.1	-	16.948	47.7932	15	-	-	-	17	2
+Escherichia coli O104:H4 str. C227-11	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011334.1	CP011337	2.954	39.0995	-	-	-	-	4	4
+Escherichia coli O104:H4 str. C227-11	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011335.1	CP011338	7.893	50.9946	10	-	-	-	12	2
+Escherichia coli O104:H4 str. C227-11	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011336.1	CP011334	18.052	46.6486	15	-	-	-	18	3
 Escherichia coli O104:H4 str. C227-11	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011337.1	-	17.818	50.4153	17	-	-	-	19	2
 Escherichia coli O104:H4 str. C227-11	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011338.1	-	14.4	47.7986	9	-	-	-	11	2
 Escherichia coli O104:H4 str. E92/11	Bacteria	Pseudomonadota	Gammaproteobacteria	pE9211p3	NZ_AHAU01000167.1	AHAU01000167	1.549	50.807	2	-	-	-	2	-
@@ -21757,8 +21851,8 @@ Fluoribacter dumoffii Tex-KL	Bacteria	Pseudomonadota	Gammaproteobacteria	pLDTK	N
 Fluviibacter phosphoraccumulans	Bacteria	Pseudomonadota	Betaproteobacteria	pSHINM1	NZ_LC523991.1	LC523991	9.965	51.0487	11	-	-	-	11	-
 Fluviibacter phosphoraccumulans	Bacteria	Pseudomonadota	Betaproteobacteria	pICHIJ1	NZ_AP022348.1	AP022348	16.356	54.6466	17	-	-	-	17	-
 Fluviibacter phosphoraccumulans	Bacteria	Pseudomonadota	Betaproteobacteria	pICHIAU1	NZ_AP022346.1	AP022346	16.356	54.6466	17	-	-	-	17	-
-Fluviispira sanaruensis	Bacteria	Pseudomonadota	Oligoflexia	79K	NZ_AP019369.1	AP019369	79.496	31.1978	77	-	-	-	78	1
-Fluviispira sanaruensis	Bacteria	Pseudomonadota	Oligoflexia	68K	NZ_AP019370.1	AP019370	68.835	30.1271	65	-	-	-	65	-
+Fluviispira sanaruensis	Bacteria	Bdellovibrionota	Oligoflexia	79K	NZ_AP019369.1	AP019369	79.496	31.1978	77	-	-	-	78	1
+Fluviispira sanaruensis	Bacteria	Bdellovibrionota	Oligoflexia	68K	NZ_AP019370.1	AP019370	68.835	30.1271	65	-	-	-	65	-
 Formicincola oecophyllae	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed1	NZ_CP038232.1	CP038232	6.5	47.1077	1	3	3	-	7	-
 Formicincola oecophyllae	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed2	NZ_CP042424.1	CP042424	9.362	38.8165	6	-	-	-	6	-
 Francisella frigiditurris	Bacteria	Pseudomonadota	Gammaproteobacteria	pFCD_1	NZ_CP009655.1	CP009655	6.175	31.7247	7	-	-	-	7	-
@@ -22328,6 +22422,8 @@ Halosiccatus urmianus	Archaea	Euryarchaeota	Stenosarchaea group	unnamed2	NZ_CP08
 Halosiccatus urmianus	Archaea	Euryarchaeota	Stenosarchaea group	unnamed3	NZ_CP084093.1	CP084093	75.827	61.3805	114	-	-	-	114	-
 Halosiccatus urmianus	Archaea	Euryarchaeota	Stenosarchaea group	unnamed4	NZ_CP084094.1	CP084094	4.491	52.7722	6	-	-	-	6	-
 Halosiccatus urmianus	Archaea	Euryarchaeota	Stenosarchaea group	unnamed5	NZ_CP084095.1	CP084095	1.649	61.795	1	-	-	-	1	-
+Halosimplex sp. XZYJT29	Archaea	Euryarchaeota	Stenosarchaea group	unnamed1	NZ_CP118159.1	CP118159	181.964	55.6478	147	-	-	-	157	-
+Halosimplex sp. XZYJT29	Archaea	Euryarchaeota	Stenosarchaea group	unnamed2	NZ_CP118160.1	CP118160	156.772	57.0835	142	-	26	-	184	-
 Halosolutus gelatinilyticus	Archaea	Euryarchaeota	Stenosarchaea group	unnamed1	NZ_CP095492.1	CP095492	562.212	62.8983	417	-	-	-	440	23
 Halosolutus gelatinilyticus	Archaea	Euryarchaeota	Stenosarchaea group	unnamed2	NZ_CP095493.1	CP095493	200.542	65.3674	174	-	-	-	176	2
 Halosolutus gelatinilyticus	Archaea	Euryarchaeota	Stenosarchaea group	unnamed3	NZ_CP095494.1	CP095494	88.308	55.9077	90	-	-	-	92	2
@@ -22509,8 +22605,8 @@ Heyndrickxia oleronia	Bacteria	Terrabacteria group	Bacillota	unnamed1	NZ_CP07972
 Heyndrickxia oleronia	Bacteria	Terrabacteria group	Bacillota	pAMalpha1	NZ_CP079722.1	CP079722	13.863	34.2206	9	-	-	-	13	-
 Heyndrickxia oleronia	Bacteria	Terrabacteria group	Bacillota	unnamed2	NZ_CP079723.1	CP079723	31.476	33.8321	40	-	-	-	40	-
 Hirschia baltica ATCC 49814	Bacteria	Pseudomonadota	Alphaproteobacteria	pHbal01	NC_012983.1	CP001679	84.492	43.5402	67	-	-	-	68	1
-Hoeflea sp. IMCC20628	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP011480.1	-	154.071	57.2541	124	-	-	-	155	31
-Hoeflea sp. IMCC20628	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP011481.1	CP011481	123.42	56.3879	110	-	-	-	120	10
+Hoeflea sp. IMCC20628	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP011480.1	CP011481	154.071	57.2541	124	-	-	-	155	31
+Hoeflea sp. IMCC20628	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP011481.1	-	123.42	56.3879	110	-	-	-	120	10
 Hoyosella subflava DQS3-9A1	Bacteria	Terrabacteria group	Actinomycetota	pAS9A-1	NC_015560.1	CP002787	17.897	63.8655	19	-	-	-	21	2
 Hoyosella subflava DQS3-9A1	Bacteria	Terrabacteria group	Actinomycetota	pAS9A-2	NC_015561.1	CP002788	106.784	61.8576	95	-	-	-	96	1
 Hydrocarboniclastica marina	Bacteria	Pseudomonadota	Gammaproteobacteria	psoil36-7	NZ_CP031094.1	CP031094	120.441	52.7744	105	-	-	-	107	2
@@ -22568,9 +22664,9 @@ Hymenobacter sp. BRD67	Bacteria	FCB group	Bacteroidetes/Chlorobi group	unnamed1	
 Hymenobacter sp. BRD67	Bacteria	FCB group	Bacteroidetes/Chlorobi group	unnamed2	NZ_CP053906.1	CP053906	93.613	58.8444	101	-	-	-	103	2
 Hymenobacter sp. BRD67	Bacteria	FCB group	Bacteroidetes/Chlorobi group	unnamed3	NZ_CP053907.1	CP053907	89.411	57.4706	92	-	-	-	98	6
 Hymenobacter sp. DG01	Bacteria	FCB group	Bacteroidetes/Chlorobi group	unnamed	NZ_CP040937.1	CP040937	306.172	58.1239	290	-	-	-	293	3
-Hymenobacter sp. DG25B	Bacteria	FCB group	Bacteroidetes/Chlorobi group	unnamed	NZ_CP010055.1	CP010057	185.052	59.1169	146	-	-	-	154	8
-Hymenobacter sp. DG25B	Bacteria	FCB group	Bacteroidetes/Chlorobi group	unnamed	NZ_CP010056.1	CP010056	169.18	58.2728	118	-	-	-	131	13
-Hymenobacter sp. DG25B	Bacteria	FCB group	Bacteroidetes/Chlorobi group	unnamed	NZ_CP010057.1	-	131.151	60.563	139	-	-	-	142	3
+Hymenobacter sp. DG25B	Bacteria	FCB group	Bacteroidetes/Chlorobi group	unnamed	NZ_CP010055.1	-	185.052	59.1169	146	-	-	-	154	8
+Hymenobacter sp. DG25B	Bacteria	FCB group	Bacteroidetes/Chlorobi group	unnamed	NZ_CP010056.1	CP010057	169.18	58.2728	118	-	-	-	131	13
+Hymenobacter sp. DG25B	Bacteria	FCB group	Bacteroidetes/Chlorobi group	unnamed	NZ_CP010057.1	CP010055	131.151	60.563	139	-	-	-	142	3
 Hymenobacter sp. HDW8	Bacteria	FCB group	Bacteroidetes/Chlorobi group	p_unnamed1	NZ_CP049908.1	CP049908	302.741	60.0484	275	-	-	-	283	8
 Hymenobacter sp. HDW8	Bacteria	FCB group	Bacteroidetes/Chlorobi group	p_unnamed2	NZ_CP049909.1	CP049909	86.511	52.3864	81	-	-	-	81	-
 Hymenobacter sp. NBH84	Bacteria	FCB group	Bacteroidetes/Chlorobi group	unnamed1	NZ_CP043645.1	CP043645	190.353	57.448	142	-	-	-	145	3
@@ -22879,6 +22975,11 @@ Klebsiella grimontii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed6	-	CP11
 Klebsiella grimontii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed7	-	CP117737.1	51.835	51.5694	57	-	-	-	57	-
 Klebsiella grimontii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed8	-	CP117738.1	6.999	51.2073	7	-	-	-	8	-
 Klebsiella grimontii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed9	-	CP117739.1	3.817	52.1614	5	-	-	-	6	-
+Klebsiella grimontii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	-	CP118190.1	314.524	52.6694	333	-	-	-	368	-
+Klebsiella grimontii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	-	CP118191.1	57.893	52.0253	65	-	-	-	69	-
+Klebsiella grimontii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed3	-	CP118192.1	16.657	48.1419	11	-	-	-	17	-
+Klebsiella grimontii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed4	-	CP118193.1	3.674	46.4344	6	-	-	-	6	-
+Klebsiella grimontii	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed5	-	CP118194.1	2.052	45.1267	3	-	-	-	3	-
 Klebsiella huaxiensis	Bacteria	Pseudomonadota	Gammaproteobacteria	p1_090001	NZ_CP036176.1	CP036176	117.221	50.9815	118	-	-	-	129	11
 Klebsiella michiganensis	Bacteria	Pseudomonadota	Gammaproteobacteria	pKOXM1A	NZ_CP008842.1	CP008842	204.468	52.0468	189	-	-	-	224	35
 Klebsiella michiganensis	Bacteria	Pseudomonadota	Gammaproteobacteria	pKOXM1B	NZ_CP008843.1	CP008843	183.015	53.0279	189	-	-	-	212	23
@@ -23308,8 +23409,7 @@ Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	B	NZ_LN824135.
 Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	C	NZ_LN824136.1	LN824136	34.604	48.5926	49	-	-	-	49	-
 Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	D	NZ_LN824137.1	LN824137	4.715	41.1029	4	-	-	-	4	-
 Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	E	NZ_LN824138.1	LN824138	84.94	52.749	88	-	-	-	103	15
-Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	1	NZ_LN824139.1	-	55.416	53.0569	56	-	-	-	57	1
-Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	1	-	LN824139.1	55.416	53.0569	59	-	-	-	59	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	1	NZ_LN824139.1	LN824139	55.416	53.0569	56	-	-	-	57	1
 Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	pCAV1193-3741	NZ_CP013321.1	CP013321	3.741	45.8968	5	-	-	-	5	-
 Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	pCAV1193-258	NZ_CP013323.1	CP013323	257.944	52.7246	263	-	-	-	287	24
 Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	pCAV1193-166	NZ_CP013324.1	CP013324	166.486	52.4398	186	-	-	-	196	10
@@ -28541,6 +28641,22 @@ Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	-	CP1
 Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	-	CP117483.1	112.29	49.0694	120	-	2	-	126	-
 Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed3	-	CP117484.1	85.339	52.3114	94	-	-	-	98	-
 Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed4	-	CP117485.1	2.789	47.1137	4	-	-	-	4	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	p652-1	-	CP097191.1	275.345	46.9364	273	-	-	-	291	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	p652-2	-	CP097192.1	192.753	52.1984	187	-	-	-	204	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	p652-3	-	CP097193.1	52.998	50.1717	45	-	-	-	53	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	p652-4	-	CP097194.1	43.761	44.5739	50	-	-	-	55	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	p652-5	-	CP097195.1	3.991	44.3498	4	-	-	-	5	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	p652-6	-	CP097196.1	3.809	44.5786	6	-	-	-	6	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	p652-7	-	CP097197.1	1.934	51.3961	1	-	-	-	1	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	-	CP116492.1	218.592	50	198	-	-	-	237	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	-	CP116493.1	100.63	54.7063	103	-	-	-	110	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed3	-	CP116494.1	85.083	54.8758	101	-	-	-	119	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP118399.1	CP118399	136.334	52.053	140	-	-	-	156	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CP118400.1	CP118400	69.147	53.1636	81	-	-	-	81	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed3	NZ_CP118401.1	CP118401	12.224	59.7022	8	-	-	-	8	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed4	NZ_CP118402.1	CP118402	6.164	56.3433	10	-	-	-	10	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed5	NZ_CP118403.1	CP118403	4.665	51.1468	4	-	-	-	5	-
+Klebsiella pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed6	NZ_CP118404.1	CP118404	1.24	46.129	1	-	-	-	1	-
 Klebsiella pneumoniae 160_1080	Bacteria	Pseudomonadota	Gammaproteobacteria	p1601080-130	NZ_JMMY01000002.1	JMMY01000002	130.548	54.0629	135	-	-	-	151	16
 Klebsiella pneumoniae 30660/NJST258_1	Bacteria	Pseudomonadota	Gammaproteobacteria	pNJST258N5	NZ_CP006924.1	CP006924	10.925	49.2265	11	-	-	-	12	1
 Klebsiella pneumoniae 30660/NJST258_1	Bacteria	Pseudomonadota	Gammaproteobacteria	pNJST258N3	NZ_CP006925.1	CP006925	36.109	51.8015	31	-	-	-	35	4
@@ -29098,6 +29214,7 @@ Klebsiella pneumoniae subsp. pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacte
 Klebsiella pneumoniae subsp. pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	p1_020130	-	CP046964.1	55.161	52.6495	52	-	-	-	53	1
 Klebsiella pneumoniae subsp. pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	p2_020130	-	CP046965.1	10.06	55.0596	12	-	-	-	13	1
 Klebsiella pneumoniae subsp. pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	p3_020130	-	CP046966.1	5.596	51.1437	8	-	-	-	10	2
+Klebsiella pneumoniae subsp. pneumoniae	Bacteria	Pseudomonadota	Gammaproteobacteria	pKPN-NE368	-	CP090062.1	189.603	53.5535	184	-	-	-	205	-
 Klebsiella pneumoniae subsp. pneumoniae HS11286	Bacteria	Pseudomonadota	Gammaproteobacteria	pKPHS1	NC_016838.1	CP003223	122.799	49.4613	141	-	-	-	141	-
 Klebsiella pneumoniae subsp. pneumoniae HS11286	Bacteria	Pseudomonadota	Gammaproteobacteria	pKPHS3	NC_016839.1	CP003225	105.974	52.4591	152	-	-	-	152	-
 Klebsiella pneumoniae subsp. pneumoniae HS11286	Bacteria	Pseudomonadota	Gammaproteobacteria	pKPHS4	NC_016840.1	CP003226	3.751	52.1728	4	-	-	-	4	-
@@ -29828,6 +29945,8 @@ Klebsiella variicola	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed3	-	CP11
 Klebsiella variicola	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed4	-	CP114358.1	33.141	61.359	29	-	-	-	29	-
 Klebsiella variicola	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed5	-	CP114359.1	3.672	46.4325	6	-	-	-	6	-
 Klebsiella variicola	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed6	-	CP114360.1	3.223	56.376	4	-	-	-	5	-
+Klebsiella variicola	Bacteria	Pseudomonadota	Gammaproteobacteria	pNDM-IMP-1	NZ_CP050681.1	CP050681	347.317	48.7736	340	-	-	-	376	-
+Klebsiella variicola	Bacteria	Pseudomonadota	Gammaproteobacteria	pNDM-IMP-2	NZ_CP050682.1	CP050682	144.371	50.2449	129	-	-	-	140	-
 Klebsiella variicola subsp. tropica	Bacteria	Pseudomonadota	Gammaproteobacteria	pBSKP1	NZ_CP113790.1	CP113790	154.584	51.2692	146	-	-	-	167	-
 Klebsiella variicola subsp. tropica	Bacteria	Pseudomonadota	Gammaproteobacteria	pBSKP2	NZ_CP113791.1	CP113791	107.402	48.4563	102	-	-	-	110	-
 Klebsiella variicola subsp. tropica	Bacteria	Pseudomonadota	Gammaproteobacteria	pBSKP3	NZ_CP113792.1	CP113792	92.624	54.3876	96	-	-	-	117	-
@@ -30765,6 +30884,9 @@ Lactiplantibacillus plantarum	Bacteria	Terrabacteria group	Bacillota	pMWLp-12B	N
 Lactiplantibacillus plantarum	Bacteria	Terrabacteria group	Bacillota	pMWLp-12C	NZ_CP116752.1	CP116752	25.131	39.0195	28	-	-	-	31	-
 Lactiplantibacillus plantarum	Bacteria	Terrabacteria group	Bacillota	pMWLp-12D	NZ_CP116753.1	CP116753	16.984	39.9435	19	-	-	-	20	-
 Lactiplantibacillus plantarum	Bacteria	Terrabacteria group	Bacillota	pMWLp-12E	NZ_CP116754.1	CP116754	8.184	37.0723	10	-	-	-	10	-
+Lactiplantibacillus plantarum	Bacteria	Terrabacteria group	Bacillota	pAV22	NZ_CP095387.1	CP095387	44.44	39.4802	43	-	-	-	45	-
+Lactiplantibacillus plantarum	Bacteria	Terrabacteria group	Bacillota	pBV22	NZ_CP095388.1	CP095388	19.02	35.7676	21	-	-	-	22	-
+Lactiplantibacillus plantarum	Bacteria	Terrabacteria group	Bacillota	pCV22	NZ_CP095389.1	CP095389	8.2	39.4268	10	-	-	-	10	-
 Lactiplantibacillus plantarum 16	Bacteria	Terrabacteria group	Bacillota	Lp16A	NC_021515.1	CP006034	7.24	33.3702	10	-	-	-	10	-
 Lactiplantibacillus plantarum 16	Bacteria	Terrabacteria group	Bacillota	Lp16C	NC_021516.1	CP006036	27.282	39.8578	31	-	-	-	33	2
 Lactiplantibacillus plantarum 16	Bacteria	Terrabacteria group	Bacillota	Lp16E	NC_021517.1	CP006038	40.147	41.358	29	-	-	-	38	9
@@ -31103,7 +31225,7 @@ Lactococcus formosensis	Bacteria	Terrabacteria group	Bacillota	p3	NZ_CP086397.1	
 Lactococcus formosensis	Bacteria	Terrabacteria group	Bacillota	p2	NZ_CP086398.1	CP086398	26.734	34.8732	26	-	-	-	28	-
 Lactococcus formosensis	Bacteria	Terrabacteria group	Bacillota	p5	NZ_CP086399.1	CP086399	3.771	35.9056	4	-	-	-	4	-
 Lactococcus formosensis	Bacteria	Terrabacteria group	Bacillota	p4	NZ_CP086400.1	CP086400	4.65	35.3763	6	-	-	-	6	-
-Lactococcus garvieae	Bacteria	Terrabacteria group	Bacillota	pNALG-1	NZ_AP017399.1	AP017399	14.414	34.7162	16	-	-	-	18	2
+Lactococcus formosensis	Bacteria	Terrabacteria group	Bacillota	pNALG-1	NZ_AP017399.1	AP017399	14.414	34.7162	16	-	-	-	18	2
 Lactococcus garvieae	Bacteria	Terrabacteria group	Bacillota	unnamed	NZ_CP065690.1	CP065690	26.514	34.7326	26	-	-	-	34	8
 Lactococcus garvieae	Bacteria	Terrabacteria group	Bacillota	unnamed	NZ_CP065636.1	CP065636	34.568	34.3063	36	-	-	-	40	4
 Lactococcus garvieae	Bacteria	Terrabacteria group	Bacillota	unnamed1	NZ_CP066088.1	CP066088	6.935	35.3425	8	-	-	-	8	-
@@ -31170,6 +31292,11 @@ Lactococcus lactis	Bacteria	Terrabacteria group	Bacillota	p6	NZ_CP102528.1	CP102
 Lactococcus lactis	Bacteria	Terrabacteria group	Bacillota	pAV60	-	CP110850.1	69.907	34.7776	66	-	-	-	76	10
 Lactococcus lactis	Bacteria	Terrabacteria group	Bacillota	pBV60	-	CP110851.1	43.717	32.6212	44	-	-	-	45	1
 Lactococcus lactis	Bacteria	Terrabacteria group	Bacillota	pCV60	-	CP110852.1	18.631	37.6738	20	-	-	-	24	4
+Lactococcus lactis	Bacteria	Terrabacteria group	Bacillota	unnamed1	NZ_CP117405.1	CP117405	107.451	33.6786	109	-	1	-	115	-
+Lactococcus lactis	Bacteria	Terrabacteria group	Bacillota	unnamed2	NZ_CP117406.1	CP117406	73.534	34.123	73	-	-	-	77	-
+Lactococcus lactis	Bacteria	Terrabacteria group	Bacillota	unnamed3	NZ_CP117407.1	CP117407	106.41	33.6895	112	-	-	-	116	-
+Lactococcus lactis	Bacteria	Terrabacteria group	Bacillota	unnamed4	NZ_CP117408.1	CP117408	86.422	36.1748	78	-	3	-	88	-
+Lactococcus lactis	Bacteria	Terrabacteria group	Bacillota	unnamed5	NZ_CP117410.1	CP117410	10.75	35.7395	14	-	-	-	14	-
 Lactococcus lactis subsp. lactis	Bacteria	Terrabacteria group	Bacillota	pA12-1	NZ_LT599050.1	LT599050	5.736	33.682	6	-	-	-	6	-
 Lactococcus lactis subsp. lactis	Bacteria	Terrabacteria group	Bacillota	pA12-2	NZ_LT599051.1	LT599051	9.105	34.8051	8	-	-	-	8	-
 Lactococcus lactis subsp. lactis	Bacteria	Terrabacteria group	Bacillota	pA12-3	NZ_LT599052.1	LT599052	42.401	33.4874	43	-	-	-	53	10
@@ -32496,6 +32623,7 @@ Lysinibacillus macroides	Bacteria	Terrabacteria group	Bacillota	unnamed2	-	CP065
 Lysinibacillus pakistanensis	Bacteria	Terrabacteria group	Bacillota	unnamed	-	CP045836.1	66.276	39.3415	112	-	-	-	112	-
 Lysinibacillus sp. ACHW1.5	Bacteria	Terrabacteria group	Bacillota	pACHW1.5	NZ_CP091778.1	CP091778	8.244	32.0961	11	-	-	-	11	-
 Lysinibacillus sp. CD3-6	Bacteria	Terrabacteria group	Bacillota	unnamed	NZ_CP085881.1	CP085881	2.485	37.3843	2	-	-	-	2	-
+Lysinibacillus sp. IRB4-01	Bacteria	Terrabacteria group	Bacillota	unnamed	-	CP113528.1	251.206	33.9614	236	-	-	-	242	-
 Lysinibacillus sp. MHQ-1	Bacteria	Terrabacteria group	Bacillota	pMHQ	-	CP110805.1	171.102	33.445	220	3	-	-	236	13
 Lysinibacillus sphaericus	Bacteria	Terrabacteria group	Bacillota	unnamed	NZ_CP014644.1	CP014644	176.083	32.9941	206	-	-	-	207	1
 Lysinibacillus sphaericus	Bacteria	Terrabacteria group	Bacillota	unnamed	NZ_CP014857.1	CP014857	173.793	33.3454	200	-	-	-	202	2
@@ -33691,9 +33819,9 @@ Neisseria gonorrhoeae	Bacteria	Pseudomonadota	Betaproteobacteria	pJD1	NZ_CP10454
 Neisseria gonorrhoeae	Bacteria	Pseudomonadota	Betaproteobacteria	pJD1	NZ_CP104547.2	CP104547	4.153	51.4809	9	-	-	-	9	-
 Neisseria gonorrhoeae	Bacteria	Pseudomonadota	Betaproteobacteria	unnamed	NZ_CP115655.1	CP115655	4.207	51.5332	10	-	-	-	10	-
 Neisseria gonorrhoeae	Bacteria	Pseudomonadota	Betaproteobacteria	pMS11VD300_01	-	CP115905.1	4.153	51.529	10	-	-	-	10	-
-Neisseria gonorrhoeae	Bacteria	Pseudomonadota	Betaproteobacteria	pConj	NZ_CP116343.1	CP116343	42.004	47.9502	48	-	-	-	48	-
-Neisseria gonorrhoeae	Bacteria	Pseudomonadota	Betaproteobacteria	pCryptic	NZ_CP116344.1	CP116344	3.27	41.5902	2	-	-	-	3	-
-Neisseria gonorrhoeae	Bacteria	Pseudomonadota	Betaproteobacteria	pbla.AU	NZ_CP116345.1	CP116345	3.27	41.5902	2	-	-	-	3	-
+Neisseria gonorrhoeae	Bacteria	Pseudomonadota	Betaproteobacteria	pConj	NZ_CP116343.1	CP116343	42.004	47.9502	47	-	-	-	47	-
+Neisseria gonorrhoeae	Bacteria	Pseudomonadota	Betaproteobacteria	pCryptic	NZ_CP116344.2	CP116344	4.207	51.5569	9	-	-	-	9	-
+Neisseria gonorrhoeae	Bacteria	Pseudomonadota	Betaproteobacteria	pbla.AU	NZ_CP116345.1	CP116345	3.27	41.5902	2	-	-	-	3	1
 Neisseria gonorrhoeae MS11	Bacteria	Pseudomonadota	Betaproteobacteria	unnamed	NC_022243.1	CP003910	4.153	51.529	10	-	-	-	10	-
 Neisseria gonorrhoeae NCCP11945	Bacteria	Pseudomonadota	Betaproteobacteria	pNGK	NC_011034.1	CP001051	4.153	51.4809	9	-	-	-	9	-
 Neisseria gonorrhoeae NG-k51.05	Bacteria	Pseudomonadota	Betaproteobacteria	pNG-k51.05	NZ_CP003975.1	CP003975	4.153	51.4809	10	-	-	-	10	-
@@ -33982,9 +34110,6 @@ Novosphingobium sp. ES2-1	Bacteria	Pseudomonadota	Alphaproteobacteria	p1	NZ_CP06
 Novosphingobium sp. ES2-1	Bacteria	Pseudomonadota	Alphaproteobacteria	p2	NZ_CP063447.1	CP063447	336.628	59.9424	286	-	-	-	305	19
 Novosphingobium sp. ES2-1	Bacteria	Pseudomonadota	Alphaproteobacteria	p3	NZ_CP063448.1	CP063448	199.902	63.328	191	-	-	-	202	11
 Novosphingobium sp. ES2-1	Bacteria	Pseudomonadota	Alphaproteobacteria	p4	NZ_CP063449.1	CP063449	234.137	62.7701	217	-	-	-	223	6
-Novosphingobium sp. GeG2	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed1	NZ_JABVZR010000002.1	-	2710.93	62.9349	2161	-	1	-	2200	38
-Novosphingobium sp. GeG2	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed2	NZ_JABVZR010000003.1	-	212.687	61.4147	189	-	-	-	195	6
-Novosphingobium sp. GeG2	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed3	NZ_JABVZR010000004.1	-	68.553	55.6139	70	-	-	-	71	1
 Novosphingobium sp. KA1	Bacteria	Pseudomonadota	Alphaproteobacteria	pCAR3	NZ_CP021249.1	CP021249	254.797	62.8869	244	-	-	-	265	21
 Novosphingobium sp. KACC 22771	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed1	-	CP117882.1	1327.04	62.7949	1101	-	-	-	1116	-
 Novosphingobium sp. P6W	Bacteria	Pseudomonadota	Alphaproteobacteria	pP6W1	NZ_CP030354.1	CP030354	720.525	60.9528	600	-	-	-	641	41
@@ -33993,6 +34118,9 @@ Novosphingobium sp. PP1Y	Bacteria	Pseudomonadota	Alphaproteobacteria	Lpl	NC_0155
 Novosphingobium sp. PP1Y	Bacteria	Pseudomonadota	Alphaproteobacteria	Spl	NC_015582.1	FR856859	48.714	60.1244	47	-	-	-	49	2
 Novosphingobium sp. PP1Y	Bacteria	Pseudomonadota	Alphaproteobacteria	Mpl	NC_015583.1	FR856861	1161.6	62.323	983	-	-	-	1012	29
 Novosphingobium sp. THN1	Bacteria	Pseudomonadota	Alphaproteobacteria	pTHN	NZ_CP028348.1	CP028348	1161.56	63.1881	989	-	1	-	1093	103
+Novosphingobium terrae	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed1	NZ_JABVZR010000002.1	-	2710.93	62.9349	2161	-	1	-	2200	38
+Novosphingobium terrae	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed2	NZ_JABVZR010000003.1	-	212.687	61.4147	189	-	-	-	195	6
+Novosphingobium terrae	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed3	NZ_JABVZR010000004.1	-	68.553	55.6139	70	-	-	-	71	1
 Oceanimonas sp. GK1	Bacteria	Pseudomonadota	Gammaproteobacteria	pOCEGK01	NC_016746.1	CP003172	8.462	54.9634	11	-	-	-	11	-
 Oceanimonas sp. GK1	Bacteria	Pseudomonadota	Gammaproteobacteria	pOCEGK02	NC_016747.1	CP003173	4.245	54.4405	4	-	-	-	4	-
 Oceanithermus profundus DSM 14977	Bacteria	Terrabacteria group	Deinococcota	pOCEPR01	NC_014753.1	CP002362	135.351	66.2389	146	-	1	-	148	1
@@ -34135,6 +34263,14 @@ Paenibacillus sp. JNUCC-32	Bacteria	Terrabacteria group	Bacillota	unnamed1	NZ_CP
 Paenibacillus sp. RUD330	Bacteria	Terrabacteria group	Bacillota	unnamed	NZ_CP048743.1	CP048743	8.285	47.5438	9	-	-	-	9	-
 Paenibacillus sp. YPD9-1	Bacteria	Terrabacteria group	Bacillota	pYPD9-1	NZ_CP090979.1	CP090979	70.482	48.3414	102	-	-	-	102	-
 Paenibacillus thiaminolyticus	Bacteria	Terrabacteria group	Bacillota	punnamedSY20	-	CP106993.1	359.554	35.8825	394	-	32	-	428	-
+Paenibacillus urinalis	Bacteria	Terrabacteria group	Bacillota	unnamed1	NZ_CP118102.1	CP118102	227.239	42.8615	206	-	-	-	211	-
+Paenibacillus urinalis	Bacteria	Terrabacteria group	Bacillota	unnamed2	NZ_CP118103.1	CP118103	62.238	40.8271	66	-	-	-	71	-
+Paenibacillus urinalis	Bacteria	Terrabacteria group	Bacillota	unnamed3	NZ_CP118104.1	CP118104	12.591	41.212	10	-	-	-	10	-
+Paenibacillus urinalis	Bacteria	Terrabacteria group	Bacillota	unnamed2	NZ_CP118105.1	CP118105	205.811	38.5174	188	-	-	-	196	-
+Paenibacillus urinalis	Bacteria	Terrabacteria group	Bacillota	unnamed1	NZ_CP118107.1	CP118107	25.177	41.1209	23	-	-	-	23	-
+Paenibacillus urinalis	Bacteria	Terrabacteria group	Bacillota	unnamed1	NZ_CP118109.1	CP118109	214.846	42.3904	241	-	2	-	243	-
+Paenibacillus urinalis	Bacteria	Terrabacteria group	Bacillota	unnamed2	NZ_CP118110.1	CP118110	190.202	38.5711	174	-	-	-	179	-
+Paenibacillus urinalis	Bacteria	Terrabacteria group	Bacillota	unnamed3	NZ_CP118111.1	CP118111	12.589	41.1391	10	-	-	-	10	-
 Paenibacillus xylanexedens	Bacteria	Terrabacteria group	Bacillota	unnamed	NZ_CP018621.1	CP018621	44.617	44.1401	51	-	-	-	51	-
 Paeniclostridium sordellii	Bacteria	Terrabacteria group	Bacillota	pCS1	NZ_LN681235.1	LN681235	106.013	25.3356	94	-	-	-	96	2
 Paeniclostridium sordellii	Bacteria	Terrabacteria group	Bacillota	pCS1	NZ_LN679999.1	LN679999	103.77	25.0342	88	-	-	-	89	1
@@ -34534,7 +34670,8 @@ Paracoccus contaminans	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP
 Paracoccus denitrificans	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed1	NZ_CP035092.1	CP035092	653.814	67.1396	588	-	-	-	614	26
 Paracoccus denitrificans	Bacteria	Pseudomonadota	Alphaproteobacteria	palasmid1	NZ_CP087988.1	CP087988	694.054	66.7367	643	-	-	-	693	50
 Paracoccus denitrificans	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP096595.1	CP096595	653.817	67.1396	587	-	-	-	613	26
-Paracoccus denitrificans PD1222	Bacteria	Pseudomonadota	Alphaproteobacteria	1	NC_008688.1	CP000491	653.815	67.1393	590	-	-	-	614	24
+Paracoccus denitrificans PD1222	Bacteria	Pseudomonadota	Alphaproteobacteria	1	NC_008688.1	-	653.815	67.1393	590	-	-	-	614	24
+Paracoccus denitrificans PD1222	Bacteria	Pseudomonadota	Alphaproteobacteria	1	-	CP000491.1	653.815	67.1393	616	-	-	-	620	4
 Paracoccus fistulariae	Bacteria	Pseudomonadota	Alphaproteobacteria	p90204	-	CP067137.1	90.204	61.0117	82	-	-	-	87	-
 Paracoccus fistulariae	Bacteria	Pseudomonadota	Alphaproteobacteria	p7465	-	CP067138.1	7.465	59.8928	12	-	-	-	12	-
 Paracoccus fistulariae	Bacteria	Pseudomonadota	Alphaproteobacteria	p5041	-	CP067139.1	5.041	58.8772	6	-	-	-	6	-
@@ -34765,6 +34902,7 @@ Pediococcus acidilactici	Bacteria	Terrabacteria group	Bacillota	pHN9-2	NZ_CP0617
 Pediococcus acidilactici	Bacteria	Terrabacteria group	Bacillota	unnamed	NZ_CP096572.1	CP096572	60.691	39.8576	51	-	-	-	64	13
 Pediococcus acidilactici	Bacteria	Terrabacteria group	Bacillota	unnamed1	-	CP117487.1	59.6	40.0168	44	-	-	-	62	-
 Pediococcus acidilactici	Bacteria	Terrabacteria group	Bacillota	unnamed2	-	CP117488.1	9.423	33.9382	13	-	-	-	13	-
+Pediococcus acidilactici	Bacteria	Terrabacteria group	Bacillota	unnamed1	NZ_CP118437.1	CP118437	55.373	40.0935	45	-	-	-	61	-
 Pediococcus claussenii	Bacteria	Terrabacteria group	Bacillota	pL253-1	NZ_CP014934.1	CP014934	37.848	44.4594	37	-	-	-	43	6
 Pediococcus claussenii	Bacteria	Terrabacteria group	Bacillota	pL253-2	NZ_CP014935.1	CP014935	23.149	43.8421	25	-	-	-	31	6
 Pediococcus claussenii	Bacteria	Terrabacteria group	Bacillota	pL254-1	NZ_CP014937.1	CP014937	37.848	44.4594	37	-	-	-	43	6
@@ -35841,6 +35979,8 @@ Priestia aryabhattai	Bacteria	Terrabacteria group	Bacillota	pB2.2	NZ_CP064099.1	
 Priestia aryabhattai	Bacteria	Terrabacteria group	Bacillota	pB2.3	NZ_CP064100.1	CP064100	66.198	32.8091	55	-	-	-	58	3
 Priestia aryabhattai	Bacteria	Terrabacteria group	Bacillota	pB2.4	NZ_CP064101.1	CP064101	84.847	34.376	88	-	-	-	91	3
 Priestia aryabhattai	Bacteria	Terrabacteria group	Bacillota	pB2.5	NZ_CP064102.1	CP064102	79.104	36.4899	62	3	17	-	83	1
+Priestia aryabhattai	Bacteria	Terrabacteria group	Bacillota	unnamed1	-	CP085486.1	101.466	34.1947	96	-	-	-	99	-
+Priestia aryabhattai	Bacteria	Terrabacteria group	Bacillota	pG5.MM8	NZ_CP118546.1	CP118546	49.852	34.3858	35	3	17	-	57	-
 Priestia endophytica	Bacteria	Terrabacteria group	Bacillota	pBEH7	NZ_CM009980.1	CM009980	12.242	35.3945	14	-	-	-	15	1
 Priestia endophytica	Bacteria	Terrabacteria group	Bacillota	pBEH8	NZ_CM009981.1	CM009981	6.1	31.8525	6	-	-	-	6	-
 Priestia filamentosa	Bacteria	Terrabacteria group	Bacillota	pHL2HP61	-	CP026636.1	24.792	35.0315	21	-	-	-	28	7
@@ -36061,6 +36201,10 @@ Priestia megaterium	Bacteria	Terrabacteria group	Bacillota	unnamed6	NZ_CP109767.
 Priestia megaterium	Bacteria	Terrabacteria group	Bacillota	p1_GEB3	-	CP117688.1	8.055	34.0286	8	-	-	-	8	-
 Priestia megaterium	Bacteria	Terrabacteria group	Bacillota	p2_GEB3	-	CP117690.1	76.844	36.6756	60	3	17	-	81	-
 Priestia megaterium	Bacteria	Terrabacteria group	Bacillota	p3_GEB3	-	CP117691.1	141.442	32.87	159	-	1	-	163	-
+Priestia megaterium	Bacteria	Terrabacteria group	Bacillota	pA	-	CP073297.1	151.962	33.7999	135	-	-	-	153	-
+Priestia megaterium	Bacteria	Terrabacteria group	Bacillota	pB	-	CP073298.1	140.392	33.9599	83	-	-	-	103	-
+Priestia megaterium	Bacteria	Terrabacteria group	Bacillota	pC	-	CP073299.1	114.322	33.8841	103	-	-	-	113	-
+Priestia megaterium	Bacteria	Terrabacteria group	Bacillota	pD	-	CP073300.1	13.529	34.2819	9	-	-	-	11	-
 Priestia megaterium NBRC 15308 = ATCC 14581	Bacteria	Terrabacteria group	Bacillota	pBMV_3	NZ_CP009915.1	CP009915	11.065	35.1017	10	-	-	-	10	-
 Priestia megaterium NBRC 15308 = ATCC 14581	Bacteria	Terrabacteria group	Bacillota	pBMV_5	NZ_CP009916.1	CP009916	3.767	35.9703	3	-	-	-	3	-
 Priestia megaterium NBRC 15308 = ATCC 14581	Bacteria	Terrabacteria group	Bacillota	pBMV_6	NZ_CP009917.1	CP009917	2.048	35.4492	1	-	-	-	1	-
@@ -36167,6 +36311,8 @@ Proteus mirabilis	Bacteria	Pseudomonadota	Gammaproteobacteria	pXH983	NZ_CP031847
 Proteus mirabilis	Bacteria	Pseudomonadota	Gammaproteobacteria	pW47-1	NZ_CP104987.1	CP104987	8.955	54.6845	10	-	-	-	10	-
 Proteus mirabilis	Bacteria	Pseudomonadota	Gammaproteobacteria	pW47-2	NZ_CP104988.1	CP104988	2.742	47.1189	3	-	-	-	3	-
 Proteus mirabilis	Bacteria	Pseudomonadota	Gammaproteobacteria	pCZP26-1	-	CP110374.1	2.683	41.7816	2	-	-	-	2	-
+Proteus mirabilis	Bacteria	Pseudomonadota	Gammaproteobacteria	pCY32-1	-	CP118228.1	8.441	61.6278	9	-	-	-	12	-
+Proteus mirabilis	Bacteria	Pseudomonadota	Gammaproteobacteria	pCY32-2	-	CP118229.1	2.683	41.7816	2	-	-	-	2	-
 Proteus mirabilis HI4320	Bacteria	Pseudomonadota	Gammaproteobacteria	pHI4320	NC_010555.1	AM942760	36.289	36.2066	47	-	-	-	47	-
 Proteus penneri	Bacteria	Pseudomonadota	Gammaproteobacteria	pS178-2.1	NZ_CP059691.1	CP059691	44.07	52.5233	46	-	-	-	49	3
 Proteus sp. NMG38-2	Bacteria	Pseudomonadota	Gammaproteobacteria	pNDM_NMG38-2	NZ_CP085482.1	CP085482	262.556	46.6552	295	-	-	-	308	13
@@ -36326,6 +36472,8 @@ Pseudoalteromonas luteoviolacea	Bacteria	Pseudomonadota	Gammaproteobacteria	plas
 Pseudoalteromonas nigrifaciens	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP011038.1	CP011038	73.731	38.7232	56	-	-	-	57	1
 Pseudoalteromonas piscicida	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP074588.1	CP074588	1319.53	42.5976	1081	3	1	-	1096	11
 Pseudoalteromonas rhizosphaerae	Bacteria	Pseudomonadota	Gammaproteobacteria	p	NZ_CP102373.1	CP102373	93.829	42.4272	118	-	-	-	119	-
+Pseudoalteromonas rhizosphaerae	Bacteria	Pseudomonadota	Gammaproteobacteria	p1	NZ_CP118497.1	CP118497	23.86	42.5314	18	-	-	-	18	-
+Pseudoalteromonas rhizosphaerae	Bacteria	Pseudomonadota	Gammaproteobacteria	p2	NZ_CP118498.1	CP118498	3.934	40.7982	4	-	-	-	4	-
 Pseudoalteromonas rubra	Bacteria	Pseudomonadota	Gammaproteobacteria	pMBL6842	NZ_CP013613.1	CP013613	69.868	53.0357	61	-	-	-	61	-
 Pseudoalteromonas shioyasakiensis	Bacteria	Pseudomonadota	Gammaproteobacteria	megaplasmid	-	CP076682.1	859.666	40.2275	639	-	-	-	730	91
 Pseudoalteromonas shioyasakiensis	Bacteria	Pseudomonadota	Gammaproteobacteria	p1	NZ_CP077771.1	CP077771	899.44	40.7017	759	-	-	-	773	14
@@ -36552,6 +36700,7 @@ Pseudomonas aeruginosa	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_C
 Pseudomonas aeruginosa	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP116716.1	CP116716	24.068	59.8056	26	-	-	-	26	-
 Pseudomonas aeruginosa	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP116719.1	CP116719	24.299	51.6811	27	-	-	-	30	-
 Pseudomonas aeruginosa	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP117975.1	CP117975	14.38	58.9291	17	-	-	-	18	-
+Pseudomonas aeruginosa	Bacteria	Pseudomonadota	Gammaproteobacteria	pHS18-89	-	CP084322.1	463.412	56.8168	519	-	-	-	539	-
 Pseudomonas aeruginosa PA96	Bacteria	Pseudomonadota	Gammaproteobacteria	pOZ176	NC_022344.1	KC543497	500.839	57.598	552	-	-	-	574	22
 Pseudomonas alcaligenes	Bacteria	Pseudomonadota	Gammaproteobacteria	pMRCP2	NZ_AP025274.1	AP025274	323.125	58.3263	373	-	-	-	378	5
 Pseudomonas amygdali	Bacteria	Pseudomonadota	Gammaproteobacteria	p1	NZ_CP084213.1	CP084213	76.741	60.024	80	-	-	-	85	5
@@ -37314,7 +37463,7 @@ Qingshengfaniella alkalisoli	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed
 Qingshengfaniella alkalisoli	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed4	NZ_CP042265.1	CP042265	516.857	58.7685	453	-	-	-	472	19
 Qipengyuania citrea	Bacteria	Pseudomonadota	Alphaproteobacteria	plas1	-	CP098495.1	270.508	61.7923	251	-	2	-	255	2
 Qipengyuania citrea	Bacteria	Pseudomonadota	Alphaproteobacteria	plas2	-	CP098496.1	80.38	61.4382	71	-	-	-	74	3
-Radiobacillus sp. 80	Bacteria	Terrabacteria group	Bacillota	unnamed	NZ_CP088021.1	CP088021	66.608	40.7939	59	3	1	-	63	-
+Radiobacillus kanasensis	Bacteria	Terrabacteria group	Bacillota	unnamed	NZ_CP088021.1	CP088021	66.608	40.7939	59	3	1	-	63	-
 Rahnella aceris	Bacteria	Pseudomonadota	Gammaproteobacteria	pPlas1	NZ_CP067058.1	CP067058	188.256	50.818	168	-	-	-	197	29
 Rahnella aceris	Bacteria	Pseudomonadota	Gammaproteobacteria	pPlas2	NZ_CP067059.1	CP067059	553.387	51.8079	502	-	-	-	516	14
 Rahnella aceris	Bacteria	Pseudomonadota	Gammaproteobacteria	pRAHAQ01	NC_015062.1	CP002506	616.549	52.0534	584	-	-	-	598	14
@@ -37334,7 +37483,7 @@ Rahnella aquatilis CIP 78.65 = ATCC 33071	Bacteria	Pseudomonadota	Gammaproteobac
 Rahnella aquatilis CIP 78.65 = ATCC 33071	Bacteria	Pseudomonadota	Gammaproteobacteria	pRahaq201	NC_016835.1	CP003245	463.906	52.286	405	-	-	-	415	10
 Rahnella aquatilis CIP 78.65 = ATCC 33071	Bacteria	Pseudomonadota	Gammaproteobacteria	pRahaq203	NC_017092.1	CP003247	8.406	44.9322	9	-	-	-	9	-
 Rahnella aquatilis HX2	Bacteria	Pseudomonadota	Gammaproteobacteria	PRA1	NC_017060.1	CP003404	570.951	52.0197	510	-	-	-	531	21
-Rahnella aquatilis HX2	Bacteria	Pseudomonadota	Gammaproteobacteria	PRA2	NC_017773.1	CP003405	75.16	48.6748	67	-	-	-	73	6
+Rahnella aquatilis HX2	Bacteria	Pseudomonadota	Gammaproteobacteria	PRA2	NC_017773.1	-	75.16	48.6748	67	-	-	-	73	6
 Rahnella aquatilis HX2	Bacteria	Pseudomonadota	Gammaproteobacteria	PRA2	NC_017807.1	CP003406	48.515	54.2245	49	-	-	-	51	2
 Rahnella inusitata	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP065025.1	CP065025	604.711	53.0083	514	-	-	-	526	12
 Rahnella inusitata	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CP065026.1	CP065026	161.566	51.4489	151	-	-	-	164	13
@@ -37728,8 +37877,8 @@ Rhizobium favelukesii	Bacteria	Pseudomonadota	Alphaproteobacteria	pLPU83c	NZ_HG9
 Rhizobium favelukesii	Bacteria	Pseudomonadota	Alphaproteobacteria	pLPU83d	NZ_HG916855.1	HG916855	1932.03	59.164	1657	-	1	-	1855	197
 Rhizobium freirei PRF 81	Bacteria	Pseudomonadota	Alphaproteobacteria	pPRF81a	NZ_AQHN01000095.1	AQHN01000095	144.79	59.0655	134	-	-	-	138	4
 Rhizobium freirei PRF 81	Bacteria	Pseudomonadota	Alphaproteobacteria	pPRF81b	NZ_AQHN01000096.1	AQHN01000096	176.07	59.0799	147	-	-	-	157	10
-Rhizobium gallicum	Bacteria	Pseudomonadota	Alphaproteobacteria	pRgalIE4872a	NZ_CP017102.1	CP017103	125.266	58.1363	101	-	-	-	116	15
-Rhizobium gallicum	Bacteria	Pseudomonadota	Alphaproteobacteria	pRgalIE4872a	NZ_CP017103.1	-	176.006	59.0258	143	-	-	-	152	9
+Rhizobium gallicum	Bacteria	Pseudomonadota	Alphaproteobacteria	pRgalIE4872a	NZ_CP017102.1	-	125.266	58.1363	101	-	-	-	116	15
+Rhizobium gallicum	Bacteria	Pseudomonadota	Alphaproteobacteria	pRgalIE4872a	NZ_CP017103.1	CP017103	176.006	59.0258	143	-	-	-	152	9
 Rhizobium gallicum	Bacteria	Pseudomonadota	Alphaproteobacteria	pRgalIE4872c	NZ_CP017104.1	CP017104	506.339	58.3301	404	-	-	-	479	75
 Rhizobium gallicum	Bacteria	Pseudomonadota	Alphaproteobacteria	pRgalIE4872d	NZ_CP017105.1	CP017105	2388.37	59.2376	2151	-	1	-	2314	162
 Rhizobium gallicum	Bacteria	Pseudomonadota	Alphaproteobacteria	pRGM101a	NZ_CP092345.1	CP092345	513.852	57.4866	404	-	-	-	522	118
@@ -38653,8 +38802,7 @@ Rippkaea orientalis PCC 8801	Bacteria	Terrabacteria group	Cyanobacteriota/Melain
 Rippkaea orientalis PCC 8801	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	pP880103	NC_011727.1	CP001290	16.601	40.4433	11	-	-	-	11	-
 Rivularia sp. PCC 7116	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	pRIV7116.01	NC_019679.1	CP003550	26.836	36.4324	25	-	-	-	25	-
 Rivularia sp. PCC 7116	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	pRIV7116.02	NC_019686.1	CP003551	3.474	35.5498	3	-	-	-	3	-
-Romboutsia ilealis	Bacteria	Terrabacteria group	Bacillota	1	NZ_LN555524.1	-	6.415	29.3063	8	-	-	-	8	-
-Romboutsia ilealis	Bacteria	Terrabacteria group	Bacillota	1	-	LN555524.1	6.415	29.3063	8	-	-	-	8	-
+Romboutsia ilealis	Bacteria	Terrabacteria group	Bacillota	1	NZ_LN555524.1	LN555524	6.415	29.3063	8	-	-	-	8	-
 Roseibium aggregatum	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed1	NZ_CP019631.1	CP019631	407.152	58.9502	362	-	-	-	363	1
 Roseibium aggregatum	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed2	NZ_CP019632.1	CP019632	94.445	55.8876	105	-	-	-	110	5
 Roseibium aggregatum	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed1	NZ_CP045623.1	CP045623	456.008	58.7957	407	-	-	-	407	-
@@ -38756,8 +38904,8 @@ Roseomonas mucosa	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed3	-	CP02506
 Roseomonas mucosa	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed4	-	CP025065.1	24.356	65.6348	38	-	-	-	38	-
 Roseomonas sp. FDAARGOS_362	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed1	NZ_CP024582.1	CP024582	382.413	67.9807	327	-	-	-	353	26
 Roseomonas sp. FDAARGOS_362	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed2	NZ_CP024583.1	CP024583	256.041	68.7077	233	-	-	-	262	29
-Roseomonas sp. FDAARGOS_362	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP024584.1	CP024585	127.617	67.0169	133	-	-	-	143	10
-Roseomonas sp. FDAARGOS_362	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP024585.1	-	9.72	63.035	10	-	-	-	11	1
+Roseomonas sp. FDAARGOS_362	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP024584.1	-	127.617	67.0169	133	-	-	-	143	10
+Roseomonas sp. FDAARGOS_362	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP024585.1	CP024585	9.72	63.035	10	-	-	-	11	1
 Roseomonas sp. FDAARGOS_362	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed4	NZ_CP024586.1	CP024586	62.676	66.4688	49	-	-	-	57	8
 Roseomonas sp. FDAARGOS_362	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed3	NZ_CP024587.1	CP024587	143.864	68.7921	138	-	-	-	155	17
 Roseomonas sp. FDAARGOS_362	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed5	NZ_CP024589.1	CP024589	11.772	65.4264	12	-	-	-	12	-
@@ -39644,6 +39792,25 @@ Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammap
 Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP022495.1	CP022495	236.555	45.4419	238	-	-	-	252	14
 Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	p30155-1	NZ_CP053049.1	CP053049	224.991	46.2027	228	-	-	-	235	7
 Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	p30155-2	NZ_CP053050.1	CP053050	54.008	44.7434	60	-	-	-	64	4
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM005_1	-	CP117306.1	3.727	54.7357	2	-	-	-	4	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM001_1	-	CP117323.1	11.944	51.0047	15	-	-	-	20	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM001_2	-	CP117324.1	5.919	51.1742	7	-	-	-	9	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM001_3	-	CP117325.1	1.035	49.7585	1	-	-	-	1	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM004_1	-	CP117308.1	6.988	47.5959	10	-	-	-	11	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM004_2	-	CP117309.1	6.047	53.7457	5	-	-	-	6	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM004_3	-	CP117310.1	5.919	51.1742	6	-	-	-	7	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM004_4	-	CP117311.1	1.316	50.7599	1	-	-	-	1	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM003_1	-	CP117313.1	6.988	47.5673	10	-	-	-	11	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM003_2	-	CP117314.1	6.047	53.7622	5	-	-	-	6	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM003_3	-	CP117315.1	5.919	51.1742	7	-	-	-	8	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM003_4	-	CP117316.1	1.316	50.7599	1	-	-	-	1	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM002_1	-	CP117318.1	87.713	50.0428	95	-	-	-	97	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM002_2	-	CP117319.1	6.988	47.5816	10	-	-	-	11	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM002_3	-	CP117320.1	6.045	53.7304	5	-	-	-	6	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM002_4	-	CP117321.1	1.316	50.7599	1	-	-	-	1	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM006_1	-	CP117302.1	6.988	47.6102	10	-	-	-	11	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM006_2	-	CP117303.1	6.046	53.738	5	-	-	-	6	-
+Salmonella enterica subsp. enterica serovar Derby	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM006_3	-	CP117304.1	1.316	50.7599	1	-	-	-	1	-
 Salmonella enterica subsp. enterica serovar Dessau	Bacteria	Pseudomonadota	Gammaproteobacteria	pKUFSE-SAL43-1	NZ_JAALJB010000002.1	-	47.686	43.1322	52	-	-	-	54	2
 Salmonella enterica subsp. enterica serovar Dessau	Bacteria	Pseudomonadota	Gammaproteobacteria	pKUFSE-SAL43-2	NZ_JAALJB010000003.1	-	17.723	50.9	18	-	-	-	19	1
 Salmonella enterica subsp. enterica serovar Dessau	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP047425.1	CP047425	17.726	50.9026	18	-	-	-	19	1
@@ -39662,6 +39829,24 @@ Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gamma
 Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pSDU2-USMARC-69807	NZ_CP032381.1	CP032381	74.562	48.6468	83	-	-	-	94	11
 Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pSDU1-USMARC-69838	NZ_CP032450.1	CP032450	114.923	49.4731	133	-	-	-	148	15
 Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pCFSAN059898	NZ_CP075114.1	CP075114	74.688	48.6169	84	-	-	-	94	10
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM079_1	-	CP117368.1	107.978	52.6681	130	-	-	-	137	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM079_2	-	CP117369.1	73.152	48.6207	81	-	-	-	94	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM043_1	-	CP117374.1	106.22	52.7104	125	-	-	-	133	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM043_2	-	CP117375.1	75.389	48.6875	84	-	-	-	95	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM104_1	-	CP117347.1	178.387	51.0301	209	-	-	-	226	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM092_1	-	CP117363.1	84.245	51.9081	103	-	-	-	107	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM092_2	-	CP117364.1	75.466	48.6921	83	-	-	-	96	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM052_1	-	CP117337.1	150.54	50.8476	179	-	-	-	196	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM094_1	-	CP117360.1	101.652	52.7958	122	-	-	-	128	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM094_2	-	CP117361.1	74.851	48.6393	82	-	-	-	95	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM105_1	-	CP117344.1	86.282	52.0178	105	-	-	-	109	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM105_2	-	CP117345.1	74.562	48.6468	83	-	-	-	94	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM099_1	-	CP117355.1	82.559	52.0379	101	-	-	-	105	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM099_2	-	CP117356.1	75.391	48.6875	84	-	-	-	97	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM111_1	-	CP117341.1	86.676	52.0444	104	-	-	-	109	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM111_2	-	CP117342.1	75.13	48.6597	84	-	-	-	96	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM100_1	-	CP117352.1	103.508	52.7003	123	-	-	-	130	-
+Salmonella enterica subsp. enterica serovar Dublin	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM100_2	-	CP117353.1	74.85	48.6426	83	-	-	-	96	-
 Salmonella enterica subsp. enterica serovar Dublin str. ATCC 39184	Bacteria	Pseudomonadota	Gammaproteobacteria	pATCC39184	NZ_CP019180.1	CP019180	74.56	48.6481	83	-	-	-	94	11
 Salmonella enterica subsp. enterica serovar Dublin str. CT_02021853	Bacteria	Pseudomonadota	Gammaproteobacteria	pCT02021853_74	NC_011204.1	CP001143	74.551	48.6338	83	-	-	-	94	11
 Salmonella enterica subsp. enterica serovar Dublin str. SD3246	Bacteria	Pseudomonadota	Gammaproteobacteria	p3246_74	NZ_CM001152.1	CM001152	74.548	48.6398	83	-	-	-	94	11
@@ -39777,6 +39962,8 @@ Salmonella enterica subsp. enterica serovar Gaminara str. SA20063285	Bacteria	Ps
 Salmonella enterica subsp. enterica serovar Gaminara str. SA20063285	Bacteria	Pseudomonadota	Gammaproteobacteria	pIncI1.3	NZ_CP030291.1	CP030291	1.526	50	2	-	-	-	2	-
 Salmonella enterica subsp. enterica serovar Give	Bacteria	Pseudomonadota	Gammaproteobacteria	pCFSAN024229	NZ_CP019175.1	CP019175	94.727	49.972	90	-	-	-	105	15
 Salmonella enterica subsp. enterica serovar Give	Bacteria	Pseudomonadota	Gammaproteobacteria	pCFSAN012622	NZ_CP075038.1	CP075038	147.099	50.965	153	-	-	-	177	24
+Salmonella enterica subsp. enterica serovar Give	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM019_1	-	CP117393.1	3.37	55.1335	4	-	-	-	5	-
+Salmonella enterica subsp. enterica serovar Give	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM007_1	-	CP117403.1	3.37	55.1335	4	-	-	-	5	-
 Salmonella enterica subsp. enterica serovar Goldcoast	Bacteria	Pseudomonadota	Gammaproteobacteria	pR18.0877_3.3k	NZ_CP037958.1	CP037958	3.373	55.0252	4	-	-	-	5	1
 Salmonella enterica subsp. enterica serovar Goldcoast	Bacteria	Pseudomonadota	Gammaproteobacteria	pR18.0877_278k	NZ_CP037959.1	CP037959	278.374	47.327	278	-	-	-	303	25
 Salmonella enterica subsp. enterica serovar Goldcoast	Bacteria	Pseudomonadota	Gammaproteobacteria	pSal-5364	NZ_CP039170.1	CP039170	278.377	47.3261	279	-	-	-	304	25
@@ -39899,6 +40086,8 @@ Salmonella enterica subsp. enterica serovar Heidelberg	Bacteria	Pseudomonadota	G
 Salmonella enterica subsp. enterica serovar Heidelberg	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed4	NZ_JAGEOP010000050.1	-	6.062	47.3111	7	-	-	-	7	-
 Salmonella enterica subsp. enterica serovar Heidelberg	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed5	NZ_JAGEOP010000051.1	-	4.052	43.0405	5	-	-	-	5	-
 Salmonella enterica subsp. enterica serovar Heidelberg	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed6	NZ_JAGEOP010000052.1	-	2.096	55.5821	1	-	-	-	1	-
+Salmonella enterica subsp. enterica serovar Heidelberg	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM101_1	-	CP117349.1	180.389	50.9327	188	-	-	-	207	-
+Salmonella enterica subsp. enterica serovar Heidelberg	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM101_2	-	CP117350.1	86.233	50.1479	93	-	-	-	96	-
 Salmonella enterica subsp. enterica serovar Heidelberg str. 41573	Bacteria	Pseudomonadota	Gammaproteobacteria	pCFSAN000441_01	NZ_AJGY01000060.1	AJGY01000060	69.296	52.1993	65	-	-	-	74	9
 Salmonella enterica subsp. enterica serovar Heidelberg str. 41573	Bacteria	Pseudomonadota	Gammaproteobacteria	pCFSAN000316_01	NZ_AJGY01000090.1	AJGY01000090	37.714	42.048	50	-	-	-	51	1
 Salmonella enterica subsp. enterica serovar Heidelberg str. 41578	Bacteria	Pseudomonadota	Gammaproteobacteria	pSEEH1578_01	NC_021811.1	CP004087	117.929	51.771	117	-	-	-	124	7
@@ -40109,6 +40298,11 @@ Salmonella enterica subsp. enterica serovar Muenster	Bacteria	Pseudomonadota	Gam
 Salmonella enterica subsp. enterica serovar Muenster	Bacteria	Pseudomonadota	Gammaproteobacteria	p34526-1	-	CP051322.1	278.418	45.9873	279	-	-	-	292	13
 Salmonella enterica subsp. enterica serovar Muenster	Bacteria	Pseudomonadota	Gammaproteobacteria	p34526-3	-	CP051323.1	4.074	49.8282	3	-	-	-	3	-
 Salmonella enterica subsp. enterica serovar Muenster	Bacteria	Pseudomonadota	Gammaproteobacteria	p34526-4	-	CP051324.1	2.496	51.4423	4	-	-	-	4	-
+Salmonella enterica subsp. enterica serovar Muenster	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM074_1	-	CP117330.1	64.283	53.9754	56	-	-	-	70	-
+Salmonella enterica subsp. enterica serovar Muenster	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM074_2	-	CP117331.1	2.699	50.389	2	-	-	-	3	-
+Salmonella enterica subsp. enterica serovar Muenster	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM055_1	-	CP117333.1	66.452	50.9225	83	-	-	-	90	-
+Salmonella enterica subsp. enterica serovar Muenster	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM055_2	-	CP117334.1	62.867	54.1031	54	-	-	-	67	-
+Salmonella enterica subsp. enterica serovar Muenster	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM055_3	-	CP117335.1	2.699	50.389	2	-	-	-	3	-
 Salmonella enterica subsp. enterica serovar Muenster str. 0315	Bacteria	Pseudomonadota	Gammaproteobacteria	pCFSAN001297_02	NZ_CP019199.1	CP019199	59.062	42.132	70	-	-	-	73	3
 Salmonella enterica subsp. enterica serovar Muenster str. 0315	Bacteria	Pseudomonadota	Gammaproteobacteria	pCFSAN001297_01	NZ_CP019200.1	CP019200	34.175	48.7432	51	-	-	-	51	-
 Salmonella enterica subsp. enterica serovar Napoli	Bacteria	Pseudomonadota	Gammaproteobacteria	pLC0541_17	-	CP030839.1	90.558	49.0768	101	-	-	-	101	-
@@ -40126,6 +40320,11 @@ Salmonella enterica subsp. enterica serovar Newport	Bacteria	Pseudomonadota	Gamm
 Salmonella enterica subsp. enterica serovar Newport	Bacteria	Pseudomonadota	Gammaproteobacteria	pR18.0287_259k	NZ_CP100690.1	CP100690	258.97	46.8579	256	-	-	-	273	17
 Salmonella enterica subsp. enterica serovar Newport	Bacteria	Pseudomonadota	Gammaproteobacteria	pR18.0234_299k	NZ_CP100745.1	CP100745	299.493	47.2362	287	-	-	-	313	26
 Salmonella enterica subsp. enterica serovar Newport	Bacteria	Pseudomonadota	Gammaproteobacteria	pR18.0234_8.1k	NZ_CP100746.1	CP100746	8.138	50.7127	6	-	-	-	6	-
+Salmonella enterica subsp. enterica serovar Newport	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM037_1	-	CP117381.1	99.202	52.4334	117	-	-	-	125	-
+Salmonella enterica subsp. enterica serovar Newport	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM038_1	-	CP117379.1	99.205	52.4318	119	-	-	-	125	-
+Salmonella enterica subsp. enterica serovar Newport	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM041_1	-	CP117377.1	99.205	52.4318	119	-	-	-	125	-
+Salmonella enterica subsp. enterica serovar Newport	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM049_1	-	CP117372.1	99.201	52.436	117	-	-	-	125	-
+Salmonella enterica subsp. enterica serovar Newport	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM089_1	-	CP117366.1	146.584	52.1496	165	-	-	-	172	-
 Salmonella enterica subsp. enterica serovar Newport str. CDC 2012K-0663	Bacteria	Pseudomonadota	Gammaproteobacteria	pSNE1-2012K-0663	NZ_CP025244.1	CP025244	4.593	50.4463	5	-	-	-	6	1
 Salmonella enterica subsp. enterica serovar Newport str. CDC 2012K-0663	Bacteria	Pseudomonadota	Gammaproteobacteria	pSNE2-2012K-0663	NZ_CP025245.1	CP025245	111.814	51.879	122	-	-	-	127	5
 Salmonella enterica subsp. enterica serovar Newport str. CDC 2012K-0938	Bacteria	Pseudomonadota	Gammaproteobacteria	pSNE1-2012K-0938	NZ_CP025247.1	CP025247	2.579	50.5622	2	-	-	-	3	1
@@ -40190,6 +40389,7 @@ Salmonella enterica subsp. enterica serovar Saintpaul	Bacteria	Pseudomonadota	Ga
 Salmonella enterica subsp. enterica serovar Saintpaul	Bacteria	Pseudomonadota	Gammaproteobacteria	p22543	-	CP053056.1	269.824	45.5378	271	-	-	-	283	12
 Salmonella enterica subsp. enterica serovar Saintpaul	Bacteria	Pseudomonadota	Gammaproteobacteria	pS25-IncHI2	NZ_CP085697.1	CP085697	237.71	46.664	239	-	-	-	251	12
 Salmonella enterica subsp. enterica serovar Saintpaul	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP085698.1	CP085698	3.373	55.2327	4	-	-	-	5	1
+Salmonella enterica subsp. enterica serovar Saintpaul	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM106_1	-	CP117328.1	114.639	50.4087	116	-	-	-	125	-
 Salmonella enterica subsp. enterica serovar Schwarzengrund	Bacteria	Pseudomonadota	Gammaproteobacteria	p2_9355	NZ_CP045445.1	CP045445	2.989	48.1432	2	-	-	-	3	1
 Salmonella enterica subsp. enterica serovar Schwarzengrund	Bacteria	Pseudomonadota	Gammaproteobacteria	p280_9355	NZ_CP045446.1	CP045446	276.821	46.4871	273	-	-	-	288	15
 Salmonella enterica subsp. enterica serovar Schwarzengrund	Bacteria	Pseudomonadota	Gammaproteobacteria	p3_12888	NZ_CP045448.1	CP045448	2.989	48.1432	2	-	-	-	3	1
@@ -40323,6 +40523,7 @@ Salmonella enterica subsp. enterica serovar Typhi	Bacteria	Pseudomonadota	Gammap
 Salmonella enterica subsp. enterica serovar Typhi	Bacteria	Pseudomonadota	Gammaproteobacteria	pR19.2839_83k	NZ_CP046430.1	CP046430	83.365	51.3981	69	-	-	-	87	18
 Salmonella enterica subsp. enterica serovar Typhi	Bacteria	Pseudomonadota	Gammaproteobacteria	pB4878_IncN	-	CP053703.1	55.277	51.7376	53	-	-	-	70	17
 Salmonella enterica subsp. enterica serovar Typhi	Bacteria	Pseudomonadota	Gammaproteobacteria	2	-	LT906491.1	215.784	47.6991	-	-	-	-	-	-
+Salmonella enterica subsp. enterica serovar Typhi	Bacteria	Pseudomonadota	Gammaproteobacteria	p84390bp	NZ_CP118538.1	CP118538	84.39	51.1565	70	-	-	-	87	-
 Salmonella enterica subsp. enterica serovar Typhi str. CT18	Bacteria	Pseudomonadota	Gammaproteobacteria	pHCM1	NC_003384.1	AL513383	218.16	47.5811	225	-	-	-	242	17
 Salmonella enterica subsp. enterica serovar Typhi str. CT18	Bacteria	Pseudomonadota	Gammaproteobacteria	pHCM2	NC_003385.1	AL513384	106.516	50.6065	126	-	1	-	128	1
 Salmonella enterica subsp. enterica serovar Typhi str. P-stx-12	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NC_016825.1	CP003279	181.431	46.4298	183	-	-	-	189	6
@@ -40588,6 +40789,10 @@ Salmonella enterica subsp. enterica serovar Typhimurium	Bacteria	Pseudomonadota	
 Salmonella enterica subsp. enterica serovar Typhimurium	Bacteria	Pseudomonadota	Gammaproteobacteria	pMCR_S46L1	NZ_CP091541.1	CP091541	149.407	45.3259	146	-	-	-	153	-
 Salmonella enterica subsp. enterica serovar Typhimurium	Bacteria	Pseudomonadota	Gammaproteobacteria	pMCR_S58L2	NZ_CP091543.1	CP091543	185.529	46.9102	179	-	-	-	194	-
 Salmonella enterica subsp. enterica serovar Typhimurium	Bacteria	Pseudomonadota	Gammaproteobacteria	pATCC14028_1	-	CP117245.1	93.832	53.1151	106	-	-	-	114	-
+Salmonella enterica subsp. enterica serovar Typhimurium	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM015_1	-	CP117399.1	54.292	51.8861	67	-	-	-	69	-
+Salmonella enterica subsp. enterica serovar Typhimurium	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM014_1	-	CP117401.1	54.292	51.8861	67	-	-	-	69	-
+Salmonella enterica subsp. enterica serovar Typhimurium	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM095_1	-	CP117339.1	146.58	52.1517	165	-	-	-	172	-
+Salmonella enterica subsp. enterica serovar Typhimurium	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM096_1	-	CP117358.1	93.864	53.1109	107	-	-	-	116	-
 Salmonella enterica subsp. enterica serovar Typhimurium str. 14028S	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NC_016855.1	CP001362	93.832	53.1151	108	-	-	-	115	7
 Salmonella enterica subsp. enterica serovar Typhimurium str. 798	Bacteria	Pseudomonadota	Gammaproteobacteria	p798_93	NC_017054.1	CP003387	93.877	53.1035	101	-	-	-	113	12
 Salmonella enterica subsp. enterica serovar Typhimurium str. CDC 2009K-1640	Bacteria	Pseudomonadota	Gammaproteobacteria	pSTY1-2009K-1640	NZ_CP014976.1	CP014976	94.019	53.1265	109	-	-	-	116	7
@@ -40649,6 +40854,13 @@ Salmonella enterica subsp. enterica serovar Uganda	Bacteria	Pseudomonadota	Gamma
 Salmonella enterica subsp. enterica serovar Uganda	Bacteria	Pseudomonadota	Gammaproteobacteria	p20723-6	NZ_CP051423.1	CP051423	2.444	46.3993	3	-	-	-	3	-
 Salmonella enterica subsp. enterica serovar Uganda	Bacteria	Pseudomonadota	Gammaproteobacteria	p20723-3	NZ_CP051424.1	CP051424	57.42	42.0515	70	-	-	-	73	3
 Salmonella enterica subsp. enterica serovar Uganda	Bacteria	Pseudomonadota	Gammaproteobacteria	p20723-1	NZ_CP051426.1	CP051426	188.725	52.0032	210	-	-	-	219	9
+Salmonella enterica subsp. enterica serovar Uganda	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM013_1	-	CP117385.1	100.527	52.3521	121	-	-	-	125	-
+Salmonella enterica subsp. enterica serovar Uganda	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM010_1	-	CP117389.1	100.526	52.3596	121	-	-	-	125	-
+Salmonella enterica subsp. enterica serovar Uganda	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM016_1	-	CP117397.1	100.527	52.3551	121	-	-	-	125	-
+Salmonella enterica subsp. enterica serovar Uganda	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM017_1	-	CP117395.1	100.527	52.3551	121	-	-	-	125	-
+Salmonella enterica subsp. enterica serovar Uganda	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM018_1	-	CP117383.1	100.649	52.3761	117	-	-	-	125	-
+Salmonella enterica subsp. enterica serovar Uganda	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM011_1	-	CP117387.1	100.517	52.3454	120	-	-	-	125	-
+Salmonella enterica subsp. enterica serovar Uganda	Bacteria	Pseudomonadota	Gammaproteobacteria	pRM008_1	-	CP117391.1	100.521	52.3582	120	-	-	-	125	-
 Salmonella enterica subsp. enterica serovar Virchow	Bacteria	Pseudomonadota	Gammaproteobacteria	pAUSMDU00010533_01	NZ_CP045946.1	CP045946	3.691	51.3411	5	-	-	-	5	-
 Salmonella enterica subsp. enterica serovar Virchow str. SL491	Bacteria	Pseudomonadota	Gammaproteobacteria	pSL491_5	NC_011214.1	CP001148	5.88	46.9388	7	-	-	-	8	1
 Salmonella enterica subsp. enterica serovar Virchow str. SL491	Bacteria	Pseudomonadota	Gammaproteobacteria	pSL491_3	NC_011215.1	CP001149	3.176	46.0957	5	-	-	-	5	-
@@ -41354,10 +41566,10 @@ Shigella flexneri	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP0978
 Shigella flexneri	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CP097839.1	CP097839	217.68	45.9087	154	-	-	-	262	-
 Shigella flexneri	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP097835.1	CP097835	75.781	52.2255	66	-	-	-	79	-
 Shigella flexneri	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CP097836.1	CP097836	217.682	45.9078	151	-	-	-	260	-
-Shigella flexneri 1a	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP012732.1	CP012736	25.194	51.7901	10	-	-	-	24	14
-Shigella flexneri 1a	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP012733.1	CP012732	41.686	48.7094	55	-	2	-	72	15
+Shigella flexneri 1a	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP012732.1	CP012733	25.194	51.7901	10	-	-	-	24	14
+Shigella flexneri 1a	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP012733.1	-	41.686	48.7094	55	-	2	-	72	15
 Shigella flexneri 1a	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP012734.1	CP012734	63.412	42.8736	69	-	-	-	76	7
-Shigella flexneri 1a	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP012736.1	CP012733	24.419	49.6417	28	-	1	-	38	9
+Shigella flexneri 1a	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP012736.1	CP012736	24.419	49.6417	28	-	1	-	38	9
 Shigella flexneri 1a	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP020343.1	CP020343	144.194	47.7246	89	-	-	-	178	89
 Shigella flexneri 1a	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CP020344.1	CP020344	78.308	54.7403	69	-	-	-	81	12
 Shigella flexneri 1a	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP020087.1	CP020087	228.834	46.109	153	-	-	-	272	119
@@ -41559,9 +41771,9 @@ Shinella zoogloeoides	Bacteria	Pseudomonadota	Alphaproteobacteria	p4	NZ_CP093532
 Shinella zoogloeoides	Bacteria	Pseudomonadota	Alphaproteobacteria	p5	NZ_CP093533.1	CP093533	25.056	62.6517	25	-	-	-	28	3
 Shinella zoogloeoides	Bacteria	Pseudomonadota	Alphaproteobacteria	p6	NZ_CP093534.1	CP093534	20.055	62.6776	23	-	-	-	25	2
 Siccibacter colletis	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP074353.1	CP074353	41.462	50.2412	52	-	-	-	54	-
-Silvanigrella aquatica	Bacteria	Pseudomonadota	Oligoflexia	pNonnen1	NZ_CP017835.1	CP017835	42.228	29.5018	45	-	-	-	47	2
-Silvanigrella aquatica	Bacteria	Pseudomonadota	Oligoflexia	pNonnen2	NZ_CP017836.1	CP017836	36.988	28.685	43	-	-	-	43	-
-Silvanigrella paludirubra	Bacteria	Pseudomonadota	Oligoflexia	unnamed	NZ_CM018765.1	CM018765	43.952	28.1853	49	-	-	-	49	-
+Silvanigrella aquatica	Bacteria	Bdellovibrionota	Oligoflexia	pNonnen1	NZ_CP017835.1	CP017835	42.228	29.5018	45	-	-	-	47	2
+Silvanigrella aquatica	Bacteria	Bdellovibrionota	Oligoflexia	pNonnen2	NZ_CP017836.1	CP017836	36.988	28.685	43	-	-	-	43	-
+Silvanigrella paludirubra	Bacteria	Bdellovibrionota	Oligoflexia	unnamed	NZ_CM018765.1	CM018765	43.952	28.1853	49	-	-	-	49	-
 Simkania negevensis Z	Bacteria	PVC group	Chlamydiota	pSn	NC_015710.1	FR872581	132.038	38.2814	124	-	-	-	124	-
 Simplicispira suum	Bacteria	Pseudomonadota	Betaproteobacteria	unnamed1	NZ_CP027670.1	CP027670	140.077	58.6049	147	-	-	-	153	6
 Simplicispira suum	Bacteria	Pseudomonadota	Betaproteobacteria	unnamed2	NZ_CP027671.1	CP027671	97.155	59.8744	90	-	-	-	106	16
@@ -41977,8 +42189,8 @@ Sphingopyxis macrogoltabida	Bacteria	Pseudomonadota	Alphaproteobacteria	2	NZ_CP0
 Sphingopyxis macrogoltabida	Bacteria	Pseudomonadota	Alphaproteobacteria	3	NZ_CP012703.1	CP012703	34.474	63.0417	41	-	-	-	41	-
 Sphingopyxis macrogoltabida	Bacteria	Pseudomonadota	Alphaproteobacteria	4	NZ_CP012704.1	CP012704	30.496	61.9163	27	-	-	-	28	1
 Sphingopyxis macrogoltabida	Bacteria	Pseudomonadota	Alphaproteobacteria	5	NZ_CP012705.1	CP012705	19.86	61.143	15	-	-	-	16	1
-Sphingopyxis macrogoltabida	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP009430.1	CP009430	422.455	62.7177	375	-	-	-	386	11
-Sphingopyxis macrogoltabida	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP009431.1	CP009431	151.24	60.9323	134	-	-	-	139	5
+Sphingopyxis macrogoltabida	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP009430.1	CP009431	422.455	62.7177	375	-	-	-	386	11
+Sphingopyxis macrogoltabida	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP009431.1	-	151.24	60.9323	134	-	-	-	139	5
 Sphingopyxis macrogoltabida	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed1	NZ_CP013345.1	CP013345	421.025	62.7177	377	-	-	-	388	11
 Sphingopyxis macrogoltabida	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed2	NZ_CP013346.1	CP013346	151.24	60.9323	134	-	-	-	139	5
 Sphingopyxis sp. 113P3	Bacteria	Pseudomonadota	Alphaproteobacteria	unnamed	NZ_CP009453.1	CP009453	243.437	64.0149	230	-	-	-	242	12
@@ -43162,6 +43374,7 @@ Staphylococcus aureus	Bacteria	Terrabacteria group	Bacillota	unnamed2	NZ_CP11793
 Staphylococcus aureus	Bacteria	Terrabacteria group	Bacillota	unnamed3	NZ_CP117938.1	CP117938	2.993	28.7003	2	-	-	-	2	-
 Staphylococcus aureus	Bacteria	Terrabacteria group	Bacillota	unnamed1	NZ_CP117980.1	CP117980	5.925	29.1646	5	-	-	-	5	-
 Staphylococcus aureus	Bacteria	Terrabacteria group	Bacillota	unnamed2	NZ_CP117981.1	CP117981	4.748	32.8138	5	-	-	-	5	-
+Staphylococcus aureus	Bacteria	Terrabacteria group	Bacillota	pSA31PB	NZ_JAHHIV020000010.1	-	20.654	28.3771	20	-	-	-	24	-
 Staphylococcus aureus 880	Bacteria	Terrabacteria group	Bacillota	pHMPREF1625_1	NZ_CM002749.1	CM002749	20.732	28.3668	20	-	-	-	24	4
 Staphylococcus aureus 880	Bacteria	Terrabacteria group	Bacillota	pHMPREF1625_2	NZ_CM002750.1	CM002750	2.366	31.0651	2	-	-	-	2	-
 Staphylococcus aureus 880	Bacteria	Terrabacteria group	Bacillota	pHMPREF1625_3	NZ_KK240934.2	KK240934	55.706	31.7578	58	-	-	-	61	3
@@ -44156,6 +44369,10 @@ Streptomyces clavuligerus	Bacteria	Terrabacteria group	Actinomycetota	pF1D28A	NZ
 Streptomyces clavuligerus	Bacteria	Terrabacteria group	Actinomycetota	pF1D18A	NZ_CP065235.1	CP065235	706.856	71.8503	570	-	-	-	590	20
 Streptomyces clavuligerus	Bacteria	Terrabacteria group	Actinomycetota	pF1D25A	-	CP065237.1	717.376	71.8245	588	-	-	-	597	9
 Streptomyces clavuligerus	Bacteria	Terrabacteria group	Actinomycetota	pF1D25B	-	CP065238.1	120.956	74.8958	48	-	-	-	57	9
+Streptomyces clavuligerus	Bacteria	Terrabacteria group	Actinomycetota	pSCL1	-	CP086230.1	11.696	71.922	8	-	-	-	12	-
+Streptomyces clavuligerus	Bacteria	Terrabacteria group	Actinomycetota	pSCL2	-	CP086231.1	149.779	70.0572	149	-	-	-	154	-
+Streptomyces clavuligerus	Bacteria	Terrabacteria group	Actinomycetota	pSCL3	-	CP086232.1	455.277	70.8316	402	-	1	-	440	-
+Streptomyces clavuligerus	Bacteria	Terrabacteria group	Actinomycetota	pSCL4	-	CP086233.1	1795.7	71.8506	1388	-	-	-	1466	-
 Streptomyces coelicolor A3(2)	Bacteria	Terrabacteria group	Actinomycetota	SCP1	-	AL589148.1	356.023	69.0593	351	-	-	-	356	5
 Streptomyces coelicolor A3(2)	Bacteria	Terrabacteria group	Actinomycetota	SCP2	-	AL645771.1	31.317	72.1174	34	-	-	-	34	-
 Streptomyces collinus Tu 365	Bacteria	Terrabacteria group	Actinomycetota	pSCO2	NC_021986.1	CP006261	19.314	69.882	34	-	-	-	34	-
@@ -44165,6 +44382,7 @@ Streptomyces davaonensis JCM 4913	Bacteria	Terrabacteria group	Actinomycetota	pS
 Streptomyces dengpaensis	Bacteria	Terrabacteria group	Actinomycetota	unnamed1	NZ_CP026653.1	CP026653	92.208	70.6078	116	-	-	-	117	1
 Streptomyces dengpaensis	Bacteria	Terrabacteria group	Actinomycetota	unnamed2	NZ_CP026654.1	CP026654	76.609	70.6562	88	-	-	-	88	-
 Streptomyces durmitorensis	Bacteria	Terrabacteria group	Actinomycetota	p1	NZ_CP097290.1	CP097290	147.211	71.2712	74	-	-	-	76	2
+Streptomyces enissocaesilis	Bacteria	Terrabacteria group	Actinomycetota	unnamed	-	CP118028.1	218.019	69.8879	186	-	-	-	205	-
 Streptomyces finlayi	Bacteria	Terrabacteria group	Actinomycetota	unnamed1	NZ_CP045703.1	CP045703	180.509	69.6968	146	-	-	-	167	21
 Streptomyces formicae	Bacteria	Terrabacteria group	Actinomycetota	unnamed	NZ_CP071873.1	CP071873	27.773	68.4262	38	-	-	-	42	4
 Streptomyces fungicidicus	Bacteria	Terrabacteria group	Actinomycetota	p1	NZ_CP023408.1	CP023408	926.728	72.7839	806	-	2	-	846	38
@@ -44205,6 +44423,7 @@ Streptomyces microflavus	Bacteria	Terrabacteria group	Actinomycetota	unnamed2	NZ
 Streptomyces mirabilis	Bacteria	Terrabacteria group	Actinomycetota	pI	NZ_CP074103.1	CP074103	517.982	70.66	500	-	2	-	523	21
 Streptomyces mobaraensis	Bacteria	Terrabacteria group	Actinomycetota	pDSM40587	NZ_CP083591.1	CP083591	29.134	72.2249	31	-	-	-	34	3
 Streptomyces mobaraensis	Bacteria	Terrabacteria group	Actinomycetota	unnamed	NZ_CP094263.1	CP094263	23.857	73.3956	28	-	-	-	30	2
+Streptomyces murinus	Bacteria	Terrabacteria group	Actinomycetota	unnamed1	-	CP094484.1	255.578	66.9756	185	-	1	-	235	-
 Streptomyces nigrescens	Bacteria	Terrabacteria group	Actinomycetota	SNP1	NZ_AP026074.1	AP026074	1073.7	70.0568	886	-	-	-	968	-
 Streptomyces nigrescens	Bacteria	Terrabacteria group	Actinomycetota	phiDSM40276	-	CP114204.1	20.884	69.6562	28	-	-	-	28	-
 Streptomyces niveus NCIMB 11891	Bacteria	Terrabacteria group	Actinomycetota	pSniv1	NZ_CM002281.1	CM002281	123.332	68.5888	101	-	-	-	112	11
@@ -44519,8 +44738,8 @@ Synechococcus elongatus PCC 6311	Bacteria	Terrabacteria group	Cyanobacteriota/Me
 Synechococcus elongatus PCC 7942 = FACHB-805	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	1	NC_007595.1	CP000101	46.366	52.8879	55	-	-	-	55	-
 Synechococcus elongatus PCC 7943	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	pANL	-	CP088962.1	46.366	52.8879	55	-	-	-	55	-
 Synechococcus elongatus PCC 7943	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	pANS	-	CP088963.1	7.842	59.4874	5	-	-	-	5	-
-Synechococcus elongatus UTEX 2973	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	unnamed	NZ_CP006472.1	CP006473	46.366	52.8879	54	-	-	-	54	-
-Synechococcus elongatus UTEX 2973	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	unnamed	NZ_CP006473.1	-	7.842	59.4746	6	-	-	-	6	-
+Synechococcus elongatus UTEX 2973	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	unnamed	NZ_CP006472.1	-	46.366	52.8879	54	-	-	-	54	-
+Synechococcus elongatus UTEX 2973	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	unnamed	NZ_CP006473.1	CP006473	7.842	59.4746	6	-	-	-	6	-
 Synechococcus elongatus UTEX 3055	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	unnamed1	NZ_CP033062.1	CP033062	89.249	51.177	94	-	-	-	97	3
 Synechococcus elongatus UTEX 3055	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	unnamed2	NZ_CP033063.1	CP033063	24.45	50.135	22	-	-	-	23	1
 Synechococcus sp. NIES-970	Bacteria	Terrabacteria group	Cyanobacteriota/Melainabacteria group	plasmid1	NZ_AP017960.1	AP017960	138.469	45.889	107	-	-	-	114	7
@@ -45049,9 +45268,10 @@ Vibrio campbellii ATCC BAA-1116	Bacteria	Pseudomonadota	Gammaproteobacteria	pVIB
 Vibrio campbellii ATCC BAA-1116	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NC_022271.1	CP006607	89.003	43.7895	90	-	-	-	98	8
 Vibrio campbellii CAIM 519 = NBRC 15631 = ATCC 25920	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP015865.1	CP015865	74.479	41.0559	72	-	-	-	80	8
 Vibrio casei	Bacteria	Pseudomonadota	Gammaproteobacteria	1	NZ_AP018682.1	-	160.294	42.0702	141	-	-	-	157	16
-Vibrio casei	Bacteria	Pseudomonadota	Gammaproteobacteria	2	NZ_AP018683.1	AP018683	16.253	43.0505	13	-	-	-	18	5
+Vibrio casei	Bacteria	Pseudomonadota	Gammaproteobacteria	2	NZ_AP018683.1	-	16.253	43.0505	13	-	-	-	18	5
 Vibrio casei	Bacteria	Pseudomonadota	Gammaproteobacteria	3	NZ_AP018684.1	AP018684	7.52	37.5798	11	-	-	-	11	-
 Vibrio casei	Bacteria	Pseudomonadota	Gammaproteobacteria	1	-	AP018682.1	160.294	42.0702	-	-	-	-	-	-
+Vibrio casei	Bacteria	Pseudomonadota	Gammaproteobacteria	2	-	AP018683.1	16.253	43.0505	-	-	-	-	-	-
 Vibrio chagasii	Bacteria	Pseudomonadota	Gammaproteobacteria	p1	NZ_AP025467.1	AP025467	187.827	40.3685	187	-	-	-	188	-
 Vibrio chagasii	Bacteria	Pseudomonadota	Gammaproteobacteria	p2	NZ_AP025468.1	AP025468	81.098	46.577	82	-	-	-	87	-
 Vibrio chagasii	Bacteria	Pseudomonadota	Gammaproteobacteria	p3	NZ_AP025469.1	AP025469	58.987	43.9538	61	-	-	-	62	-
@@ -45264,8 +45484,10 @@ Vibrio ponticus	Bacteria	Pseudomonadota	Gammaproteobacteria	pVPon1	NZ_AP019659.1
 Vibrio quintilis	Bacteria	Pseudomonadota	Gammaproteobacteria	pCECT9189-1	NZ_AP024899.1	AP024899	45.141	44.9547	43	-	-	1	45	1
 Vibrio rarus	Bacteria	Pseudomonadota	Gammaproteobacteria	pLMG23674	NZ_AP024902.1	AP024902	22.852	38.5305	20	-	-	-	21	-
 Vibrio rotiferianus	Bacteria	Pseudomonadota	Gammaproteobacteria	pAM7	NZ_AP019800.1	AP019800	243.273	41.9574	242	-	-	-	247	5
-Vibrio rumoiensis	Bacteria	Pseudomonadota	Gammaproteobacteria	1	NZ_AP018687.1	AP018687	159.324	49.4232	189	-	-	-	196	7
-Vibrio rumoiensis	Bacteria	Pseudomonadota	Gammaproteobacteria	2	NZ_AP018688.1	AP018688	109.617	42.6348	78	-	-	-	89	11
+Vibrio rumoiensis	Bacteria	Pseudomonadota	Gammaproteobacteria	1	NZ_AP018687.1	-	159.324	49.4232	189	-	-	-	196	7
+Vibrio rumoiensis	Bacteria	Pseudomonadota	Gammaproteobacteria	2	NZ_AP018688.1	-	109.617	42.6348	78	-	-	-	89	11
+Vibrio rumoiensis	Bacteria	Pseudomonadota	Gammaproteobacteria	1	-	AP018687.1	159.324	49.4232	-	-	-	-	-	-
+Vibrio rumoiensis	Bacteria	Pseudomonadota	Gammaproteobacteria	2	-	AP018688.1	109.617	42.6348	-	-	-	-	-	-
 Vibrio scophthalmi	Bacteria	Pseudomonadota	Gammaproteobacteria	pVS127	NZ_CP016309.1	CP016309	127.447	43.5193	145	-	1	-	149	3
 Vibrio scophthalmi	Bacteria	Pseudomonadota	Gammaproteobacteria	pVS53	NZ_CP016310.1	CP016310	53.982	40.8784	37	-	-	-	50	13
 Vibrio scophthalmi	Bacteria	Pseudomonadota	Gammaproteobacteria	pVS14	NZ_CP016311.1	CP016311	14.572	44.0022	19	-	-	-	19	-
@@ -45376,7 +45598,7 @@ Weissella cibaria	Bacteria	Terrabacteria group	Bacillota	pNH9449-5	NZ_CP061507.1
 Weissella cibaria	Bacteria	Terrabacteria group	Bacillota	pNH9449-6	NZ_CP061508.1	CP061508	1.526	32.1756	1	-	-	-	1	-
 Weissella confusa	Bacteria	Terrabacteria group	Bacillota	pWconfE3279-1	NZ_CP027564.1	CP027564	4.613	37.1775	6	-	-	-	6	-
 Weissella confusa	Bacteria	Terrabacteria group	Bacillota	pWconfE392-1	NZ_CP027566.1	CP027567	11.616	40.0482	9	-	-	-	12	3
-Weissella confusa	Bacteria	Terrabacteria group	Bacillota	pWconfE392-1	NZ_CP027567.1	-	1.263	34.2043	1	-	-	-	3	2
+Weissella confusa	Bacteria	Terrabacteria group	Bacillota	pWconfE392-1	NZ_CP027567.1	CP027566	1.263	34.2043	1	-	-	-	3	2
 Weissella confusa	Bacteria	Terrabacteria group	Bacillota	pWconfE392-2	NZ_CP027568.1	CP027568	4.606	37.1906	5	-	-	-	5	-
 Weissella confusa	Bacteria	Terrabacteria group	Bacillota	p1	NZ_CP049098.1	CP049098	31.622	41.3952	37	-	-	-	41	4
 Weissella confusa	Bacteria	Terrabacteria group	Bacillota	p2	NZ_CP049099.1	CP049099	17.351	39.4502	14	-	-	-	16	2
@@ -45441,6 +45663,8 @@ Xanthomonas axonopodis pv. vasculorum	Bacteria	Pseudomonadota	Gammaproteobacteri
 Xanthomonas axonopodis Xac29-1	Bacteria	Pseudomonadota	Gammaproteobacteria	pXAC64	NC_020797.1	CP004400	64.118	61.5521	60	-	-	-	67	7
 Xanthomonas axonopodis Xac29-1	Bacteria	Pseudomonadota	Gammaproteobacteria	pXAC47	NC_020798.1	CP004401	47.151	61.7802	52	-	-	-	54	2
 Xanthomonas axonopodis Xac29-1	Bacteria	Pseudomonadota	Gammaproteobacteria	pXAC33	NC_020801.1	CP004402	31.801	61.9006	34	-	-	-	40	6
+Xanthomonas campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP066964.1	47.082	57.9733	55	-	-	-	56	-
+Xanthomonas campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	-	CP066965.1	35.595	62.7307	40	-	-	-	40	-
 Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	pXcc1	-	AP019683.1	78.747	62.0671	88	-	-	-	88	-
 Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CM002538.1	CM002538	61.709	60.8598	48	-	1	-	55	6
 Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CM002539.1	CM002539	31.846	61.6278	33	-	-	-	33	-
@@ -45451,6 +45675,25 @@ Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteri
 Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP101179.1	CP101179	186.389	60.3764	168	-	2	-	184	-
 Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP101171.1	CP101171	170.11	60.3157	167	-	1	-	173	-
 Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	-	CP107718.1	40.556	61.5347	45	-	-	-	45	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP066944.1	CP066944	154.345	60.3427	151	-	1	-	161	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP066935.1	CP066935	36.786	62.1242	41	-	-	-	44	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP066971.1	55.622	61.5044	56	-	-	-	60	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP066954.1	33.53	62.1593	33	-	-	-	35	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP066938.1	CP066938	160.365	60.4484	157	-	1	-	168	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP067003.1	45.818	61.7923	48	-	-	-	49	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP066940.1	CP066940	146.503	60.2268	148	-	1	-	159	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CP066941.1	CP066941	47.266	61.704	53	-	-	-	54	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed3	NZ_CP066942.1	CP066942	2.577	61.4668	4	-	-	-	4	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP066976.1	160.731	60.419	157	-	1	-	166	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	-	CP066977.1	38.763	62.7196	44	-	-	-	46	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP066973.1	160.731	60.419	156	-	1	-	165	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	-	CP066974.1	38.763	62.7196	44	-	-	-	46	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP066967.1	45.398	61.7582	47	-	-	-	50	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP066946.1	CP066946	65.991	61.816	64	-	-	-	68	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP066989.1	52.592	61.7432	54	-	-	-	61	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP066991.1	52.591	61.7425	55	-	-	-	61	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP066998.1	36.133	62.508	41	-	-	-	42	-
+Xanthomonas campestris pv. campestris	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP066920.1	CP066920	64.86	60.5689	56	-	-	-	62	-
 Xanthomonas campestris pv. campestris str. 147	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CM002633.1	CM002633	6.945	63.1102	4	-	-	-	6	2
 Xanthomonas campestris pv. campestris str. 147	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CM002634.1	CM002634	1.305	59.8467	1	-	-	-	1	-
 Xanthomonas campestris pv. campestris str. CFBP 1124	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CM002628.1	CM002628	38.576	61.5564	41	-	-	-	46	5
@@ -45490,6 +45733,11 @@ Xanthomonas campestris pv. campestris str. CN15	Bacteria	Pseudomonadota	Gammapro
 Xanthomonas campestris pv. campestris str. CN18	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	NZ_CP017320.1	CP017320	39.642	62.4287	31	-	-	-	43	12
 Xanthomonas campestris pv. campestris str. CN18	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	NZ_CP017321.1	CP017321	19.091	58.6664	23	-	-	-	29	6
 Xanthomonas campestris pv. campestris str. CN18	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed3	NZ_CP017322.1	CP017322	69.402	61.2605	73	-	-	-	81	8
+Xanthomonas campestris pv. incanae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP066962.1	44.405	62.1124	43	-	-	-	50	-
+Xanthomonas campestris pv. incanae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP066957.1	77.746	60.2539	79	-	2	-	91	-
+Xanthomonas campestris pv. incanae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP066924.1	CP066924	37.325	62.0978	40	-	-	-	44	-
+Xanthomonas campestris pv. incanae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP066960.1	78.109	60.3016	80	-	2	-	93	-
+Xanthomonas campestris pv. incanae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP066927.1	CP066927	50.198	60.4187	53	-	-	-	53	-
 Xanthomonas campestris pv. musacearum NCPPB 4379	Bacteria	Pseudomonadota	Gammaproteobacteria	pXCM49	NZ_CP034656.1	CP034656	49.434	61.1907	58	-	-	-	58	-
 Xanthomonas campestris pv. vesicatoria str. 85-10	Bacteria	Pseudomonadota	Gammaproteobacteria	p_XCV_1	NZ_CP017191.1	CP017191	182.571	60.4926	180	-	1	-	185	4
 Xanthomonas campestris pv. vesicatoria str. 85-10	Bacteria	Pseudomonadota	Gammaproteobacteria	p_XCV_2	NZ_CP017192.1	CP017192	38.116	60.733	47	-	-	-	47	-
@@ -45745,6 +45993,7 @@ Xanthomonas citri subsp. citri Aw12879	Bacteria	Pseudomonadota	Gammaproteobacter
 Xanthomonas citri subsp. citri UI6	Bacteria	Pseudomonadota	Gammaproteobacteria	pXAC33	NZ_CP008990.1	CP008990	33.703	61.861	33	-	-	-	42	9
 Xanthomonas citri subsp. citri UI6	Bacteria	Pseudomonadota	Gammaproteobacteria	pXAC64	NZ_CP008991.1	CP008991	64.92	61.3956	61	-	-	-	69	8
 Xanthomonas cucurbitae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP033327.1	CP033327	14.239	65.1661	18	-	-	-	20	2
+Xanthomonas cucurbitae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP082216.1	14.122	65.1678	19	-	-	-	19	-
 Xanthomonas euroxanthea	Bacteria	Pseudomonadota	Gammaproteobacteria	2	NZ_LR861804.1	LR861804	45.241	60.1645	54	-	-	-	54	-
 Xanthomonas euvesicatoria	Bacteria	Pseudomonadota	Gammaproteobacteria	pLMG930.2	NZ_CP018463.1	CP018463	167.496	60.6432	168	-	1	-	174	5
 Xanthomonas euvesicatoria	Bacteria	Pseudomonadota	Gammaproteobacteria	pLMG930.1	NZ_CP018464.1	CP018464	179.49	61.2151	168	-	1	-	175	6
@@ -45800,6 +46049,9 @@ Xanthomonas hydrangeae	Bacteria	Pseudomonadota	Gammaproteobacteria	LMG31886_p46	
 Xanthomonas hydrangeae	Bacteria	Pseudomonadota	Gammaproteobacteria	LMG31885_p67	NZ_LR990742.1	LR990742	67.237	58.5541	71	-	-	-	75	4
 Xanthomonas hydrangeae	Bacteria	Pseudomonadota	Gammaproteobacteria	LMG31885_p46	NZ_LR990743.1	LR990743	46.176	60.7653	47	-	-	-	49	2
 Xanthomonas oryzae	Bacteria	Pseudomonadota	Gammaproteobacteria	pAH28	NZ_CP074077.1	CP074077	42.144	61.9519	45	-	-	-	48	3
+Xanthomonas oryzae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	-	CP086186.1	73.542	61.2888	76	-	-	-	77	-
+Xanthomonas oryzae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed1	-	CP086189.1	38.59	60.9536	46	-	-	-	47	-
+Xanthomonas oryzae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed2	-	CP086190.1	73.92	61.3596	75	-	-	-	77	-
 Xanthomonas oryzae pv. oryzae	Bacteria	Pseudomonadota	Gammaproteobacteria	pXOO43	NZ_CP019227.1	CP019227	42.975	60.1931	49	-	-	-	53	4
 Xanthomonas oryzae pv. oryzae	Bacteria	Pseudomonadota	Gammaproteobacteria	pXOOYN24	-	CP018090.1	40.857	60.5135	39	-	-	-	42	3
 Xanthomonas oryzae pv. oryzae	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	NZ_CP033195.1	CP033195	69.439	61.4237	70	-	-	-	70	-
@@ -45943,6 +46195,7 @@ Xylella fastidiosa	Bacteria	Pseudomonadota	Gammaproteobacteria	pXF51b1	NZ_JWJX01
 Xylella fastidiosa	Bacteria	Pseudomonadota	Gammaproteobacteria	pXF27b1	NZ_JWJX01000023.1	-	27.256	49.4203	36	-	-	-	36	-
 Xylella fastidiosa	Bacteria	Pseudomonadota	Gammaproteobacteria	unnamed	-	CP117824.1	41.752	49.4539	47	-	-	-	48	-
 Xylella fastidiosa	Bacteria	Pseudomonadota	Gammaproteobacteria	pXFAS01	-	CP117822.1	38.298	49.2088	41	-	-	-	42	-
+Xylella fastidiosa	Bacteria	Pseudomonadota	Gammaproteobacteria	pXF879-41	NZ_CP118540.1	CP118540	41.752	49.4467	47	-	-	-	48	-
 Xylella fastidiosa 6c	Bacteria	Pseudomonadota	Gammaproteobacteria	pXF6c	NZ_CM007617.1	CM007617	39.572	49.5451	52	-	-	-	53	1
 Xylella fastidiosa 9a5c	Bacteria	Pseudomonadota	Gammaproteobacteria	pXF1.3	NC_002489.3	AE003850	1.286	55.5988	1	-	-	-	1	-
 Xylella fastidiosa 9a5c	Bacteria	Pseudomonadota	Gammaproteobacteria	pXF51	NC_002490.1	AE003851	51.158	49.568	58	-	-	-	63	5
