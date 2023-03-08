@@ -1,6 +1,5 @@
 import tkinter as tk
 from tkinter import Frame
-from PIL import Image, ImageTk
 from tkinter import ttk
 from tkinter import Button
 from tkinter import *
