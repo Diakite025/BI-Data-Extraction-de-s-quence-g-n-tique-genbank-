@@ -5,7 +5,7 @@ from tkinter import ttk
 from tkinter import Button
 from tkinter import *
 from event import *
-from pythonProject1.utility import create_request
+from utility import create_request
 
 
 class ResponsiveWindow:
@@ -193,7 +193,7 @@ class ResponsiveWindow:
         self.path=path
     def update_checked_list(self):
         self.checked_list = [name for name, var, checkbox in self.checkbox_list if var.get()]
-        print(self.checked_list)
+
 
     def add_log_message(self,log_message):
         self.text.insert(END,"log {} :".format(self.numlog))
@@ -204,7 +204,7 @@ class ResponsiveWindow:
 
     def verrif_before_parsing(self,event):
 
-        if(self.path==""):
+        if(len(self.path)==0):
             self.add_log_message(" no directory selected  \n\n")
 
             return -1
@@ -222,10 +222,9 @@ class ResponsiveWindow:
         #on créee les request pour les nc qu'on doit recupérer
         request=create_request(self.path.pop(0))
 
+        print(self.path)
+        print(self.checked_list)
         self.parse()
-
-
-
 
         self.onButton.bind("<Button-1>",self.stop_parsing)
 
@@ -297,3 +296,4 @@ class ResponsiveWindow:
 
 if __name__ == "__main__":
     responsive_window = ResponsiveWindow()
+
