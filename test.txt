@@ -1,0 +1,3 @@
+group/sousgroup/sousosugroup/
+group2/sousgroup/sousgroup/sousgroup/
+group3/sousgroup/sousgroup/sousgroup/
