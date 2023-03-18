@@ -5,6 +5,7 @@ from tkinter import ttk
 from tkinter import Button
 from tkinter import *
 from event import *
+from pythonProject1.genbank import generate_arboresence
 from utility import create_request
 
 
@@ -229,29 +230,7 @@ class ResponsiveWindow:
         self.onButton.bind("<Button-1>",self.stop_parsing)
 
     def generate_arboressenc(self,event):
-        dic = {
-            'root': {
-                'home': {
-                    'user': {
-                        'Documents': {},
-                        'Pictures': {},
-                        'Videos': {}
-                    },
-                    'guest': {},
-                    'admin': {}
-                },
-                'bin': {},
-                'tmp': {
-                    'temp1': {},
-                    'temp2': {}
-                },
-                'var': {
-                    'log': {},
-                    'cache': {},
-                    'lib': {}
-                }
-            }
-        }
+        dic=generate_arboresence()
 
         self.populate_treeview(self.genbank, dic)
         self.isArboressence=True
