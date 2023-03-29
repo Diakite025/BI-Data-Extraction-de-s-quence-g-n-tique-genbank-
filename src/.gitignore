@@ -1,3 +1,4 @@
+.gitignore
 Parse_cpy.py
 database.py
 extra.py
