@@ -4,12 +4,39 @@ from PIL import Image, ImageTk
 from tkinter import ttk
 from tkinter import Button
 from tkinter import *
+from event import *
+from pythonProject1.genbank import generate_arboresence
+from utility import create_request
 
 
 class ResponsiveWindow:
     def __init__(self):
+        # is arbooressence generated ->  isArboressence=True
+        self.isArboressence = False
+
+        # is all conditions before parsion are verified -> is_is_start = True
+        self.is_start = False
+
+        # when we click stop  -> self.interrup=True
+        self.interrup=False
+
+
+        self.numlog=1
         self.root = tk.Tk()
         self.root.title("Responsive Window")
+
+        self.checkboxesText = ["CDS", "Centromere", "Intron", "Mobile_element", "ncRNA", "rRNA", "Tolemere", "tRNA",
+                               "3'UTR", "5'UTR"]
+
+        # retrieve selected region
+        self.checked_list = []
+
+        self.checkbox_list = []
+
+        self.path=""
+
+        self.text = tk.Text(font=("Arial", 12))
+
 
         screen_width = self.root.winfo_screenwidth()  # largeur l'écran en pixels
         screen_height = self.root.winfo_screenheight()  # hauteur de  l'écran en pixels
@@ -43,50 +70,9 @@ class ResponsiveWindow:
         self.folder_icon = tk.PhotoImage(file="folder.png")
 
         # Créer la racine de l'arborescence
-        self.tree.insert("", "0", "root", text="GenBank", image=self.folder_icon)
+        self.genbank=self.tree.insert("", "0", "root", text="GenBank", image=self.folder_icon)
 
-        # Créer les dossiers sous la racine
-        self.tree.insert("root", "1", "Eukaryota", text="Eukaryota", image=self.folder_icon)
 
-        # Créer les sous-dossiers sous d Eukaryota
-        self.tree.insert("Eukaryota", "2", "Animals", text="Animals", image=self.folder_icon)
-        self.tree.insert("Eukaryota", "3", "Fungi", text="Fungi", image=self.folder_icon)
-        self.tree.insert("Eukaryota", "4", "Other", text="Other", image=self.folder_icon)
-        self.tree.insert("Eukaryota", "5", "Plants", text="Plants", image=self.folder_icon)
-        self.tree.insert("Eukaryota", "6", "Protists", text=" Protists", image=self.folder_icon)
-
-        # Créer les sous-dossiers sous d'Animals
-        self.tree.insert("Animals", "7", "Amphibians", text="Amphibians", image=self.folder_icon)
-        self.tree.insert("Animals", "8", "Birds", text="Birds", image=self.folder_icon)
-        self.tree.insert("Animals", "9", "Fishes", text="Fishes", image=self.folder_icon)
-        self.tree.insert("Animals", "10", "Flatworms", text="Flatworms", image=self.folder_icon)
-        self.tree.insert("Animals", "11", "Insects", text="Insects", image=self.folder_icon)
-        self.tree.insert("Animals", "12", "Mammals", text="Mammals", image=self.folder_icon)
-        self.tree.insert("Animals", "10", "Other_Animals", text="Other_Animals", image=self.folder_icon)
-        self.tree.insert("Animals", "11", "Reptiles", text="Reptiles", image=self.folder_icon)
-        self.tree.insert("Animals", "12", "Roundworms", text="Roundworms", image=self.folder_icon)
-
-        # Créer les sous-dossiers sous de Fungi
-
-        self.tree.insert("Fungi", "13", "Ascomycetes", text="Ascomycetes", image=self.folder_icon)
-        self.tree.insert("Fungi", "14", "Basidiomycetes", text="Basidiomycetes", image=self.folder_icon)
-        self.tree.insert("Fungi", "15", "Other_Fungi", text="Other_Fungi", image=self.folder_icon)
-
-        # Créer les sous-dossiers sous de Other
-
-        self.tree.insert("Other", "16","other", text="other", image=self.folder_icon)
-
-        # Créer les sous-dossiers sous de Plants
-
-        self.tree.insert("Plants", "17", "Green_Algae", text="Green_Algae", image=self.folder_icon)
-        self.tree.insert("Plants", "18", "Land Plants", text="Land Plants", image=self.folder_icon)
-        self.tree.insert("Plants", "19", "Other_Plants", text="Other_Plants", image=self.folder_icon)
-
-        # Créer les sous-dossiers sous de
-
-        self.tree.insert("Protists", "20", "Apicomplexans", text="Apicomplexans", image=self.folder_icon)
-        self.tree.insert("Protists", "21", "Kinetoplasts", text="Kinetoplasts", image=self.folder_icon)
-        self.tree.insert("Protists", "22", "Other_Protists", text="Other_Protists", image=self.folder_icon)
         # designe scrollbar
         self.scroll = tk.Scrollbar(self.frameTreeFolder, orient="vertical", command=self.tree.yview)
         self.scroll.pack(side='right', fill='y')
@@ -102,10 +88,10 @@ class ResponsiveWindow:
         self.buttonFrame.grid_rowconfigure(0, weight=1)
         self.buttonFrame.grid_columnconfigure(0, weight=1)
 
-        self.onButton = Button(self.buttonFrame, text="Parsing")
+        self.onButton = Button(self.buttonFrame, text="generate arborescence")
         self.pb = ttk.Progressbar(self.buttonFrame, orient='horizontal', mode='indeterminate')
 
-        self.onButton.place(relx=0.5, rely=0.3, anchor=CENTER)
+        self.onButton.place(relx=0.5, rely=0.3, anchor=CENTER,)
         self.pb.grid(row=1, column=0, sticky="ew")
 
         self.frame2 = tk.Frame(self.root, bg="red")
@@ -125,31 +111,40 @@ class ResponsiveWindow:
         self.menuFrame.grid_rowconfigure(0, weight=1)
         self.menuFrame.grid_columnconfigure(0, weight=1)
 
-        self.checkboxesText = ["CDS", "Centromere", "Intron", "Mobile_element", "ncRNA", "rRNA", "Tolemere", "tRNA", "3'UTR","5'UTR"]
-
         for i in range(5):
             if i ==0:
-                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i],anchor=CENTER)
+                var = tk.BooleanVar()
+                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i],variable=var,anchor=CENTER,command=self.update_checked_list)
                 self.checkbox.place(relx= 0.25,rely=0.25, )
+                self.checkbox_list.append((self.checkboxesText[i], var, self.checkbox))
             elif i>0 and i<4:
-                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i], anchor=CENTER)
+                var = tk.BooleanVar()
+                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i],variable=var, anchor=CENTER,command=self.update_checked_list)
+                self.checkbox_list.append((self.checkboxesText[i], var, self.checkbox))
                 self.checkbox.place(relx=0.25+0.125*i, rely=0.25,)
 
         for i in range(5):
                 if i == 0:
-                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+4], anchor=CENTER)
+                    var = tk.BooleanVar()
+                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+4],variable=var, anchor=CENTER,command=self.update_checked_list)
+                    self.checkbox_list.append((self.checkboxesText[i+4], var, self.checkbox))
                     self.checkbox.place(relx=0.25, rely=0.4, )
                 elif i > 0 and i < 4:
-                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+4], anchor=CENTER)
+                    var = tk.BooleanVar()
+                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+4],variable=var, anchor=CENTER,command=self.update_checked_list)
+                    self.checkbox_list.append((self.checkboxesText[i+4], var, self.checkbox))
                     self.checkbox.place(relx=0.25 + 0.125 * i, rely=0.4, )
         for i in range(3):
                 if i == 0:
-                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+8], anchor=CENTER)
+                    var = tk.BooleanVar()
+                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+8],variable=var,anchor=CENTER,command=self.update_checked_list)
+                    self.checkbox_list.append((self.checkboxesText[i+8], var, self.checkbox))
                     self.checkbox.place(relx=0.25, rely=0.55, )
                 elif i==1:
-                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+8], anchor=CENTER)
+                    var = tk.BooleanVar()
+                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+8],variable=var, anchor=CENTER,command=self.update_checked_list)
+                    self.checkbox_list.append((self.checkboxesText[i+8], var, self.checkbox))
                     self.checkbox.place(relx=0.25 + 0.125 * i, rely=0.55, )
-
 
 
         self.text = tk.Text(self.frame2, height=1, width=10)
@@ -158,8 +153,8 @@ class ResponsiveWindow:
         self.label = tk.Label(self.menuFrame, text="Choisir ici :")
 
         self.text = tk.Text(self.menuFrame, height=1, width=10)
-        self.text.place(relx=0.5, rely=0.8, anchor=CENTER, )
-        self.label.place(relx=0.4, rely=0.8, anchor=CENTER)
+        self.text.place(relx=0.5, rely=0.8, anchor=CENTER )
+        self.label.place(relx=0.4, rely=0.8, anchor=CENTER,)
 
         # log
 
@@ -180,8 +175,104 @@ class ResponsiveWindow:
         self.logFrame.grid(row=1, column=0, sticky="nsew")
         self.frame1.grid(row=0, column=0,sticky="nsew")  # arboressence
         self.frame2.grid(row=0, column=1, sticky="nsew")
+
+        self.tree.bind("<ButtonRelease-1>", self.get_path)
+        self.onButton.bind("<Button-1>", self.generate_arboressenc)
         self.root.mainloop()
+
+        #EVENT
+
+
+    def get_path(self, event):
+        item_id = self.tree.selection()[0]
+        path = []  # initialisation de la liste contenant le chemin
+        while item_id:  # tant qu'on n'a pas atteint la racine du Treeview
+            text = self.tree.item(item_id, "text")  # récupération du texte du noeud
+            path.append(text)  # ajout du noeud à la liste du chemin
+            item_id = self.tree.parent(item_id)  # passage au noeud parent
+        path.reverse()  # inversion de l'ordre pour avoir le chemin complet
+        self.path=path
+    def update_checked_list(self):
+        self.checked_list = [name for name, var, checkbox in self.checkbox_list if var.get()]
+
+
+    def add_log_message(self,log_message):
+        self.text.insert(END,"log {} :".format(self.numlog))
+        self.text.insert(END, log_message);
+        self.numlog=self.numlog+1
+
+
+
+    def verrif_before_parsing(self,event):
+
+        if(len(self.path)==0):
+            self.add_log_message(" no directory selected  \n\n")
+
+            return -1
+        if(len(self.checked_list)==0):
+            self.add_log_message(" no region selected \n\n")
+            return -1
+
+        self.add_log_message(" start parsing \n\n ")
+
+        self.is_start = True
+
+        self.onButton.config(text="Stop")
+
+
+        #on créee les request pour les nc qu'on doit recupérer
+        request=create_request(self.path.pop(0))
+
+        print(self.path)
+        print(self.checked_list)
+        self.parse()
+
+        self.onButton.bind("<Button-1>",self.stop_parsing)
+
+    def generate_arboressenc(self,event):
+        dic=generate_arboresence()
+
+        self.populate_treeview(self.genbank, dic)
+        self.isArboressence=True
+        self.add_log_message("genbank arboressence generated\n\n")
+        self.onButton.config(text="start parsing")
+        self.onButton.bind("<Button-1>", self.verrif_before_parsing)
+
+
+
+    def stop_parsing(self,event):
+
+        self.add_log_message(" parsing stopped\n\n")
+
+        self.is_start =True
+
+        self.interrup=True
+
+        self.onButton.bind("<Button-1>", self.verrif_before_parsing)
+
+
+        return 0
+    def parse(self):
+        pass
+
+    def populate_treeview(self,parent,dic):
+            for key, value in dic.items():
+                if isinstance(value, dict):
+                    node_id = self.tree.insert(parent, 'end', text=key,image=self.folder_icon)
+                    self.populate_treeview(node_id, value)
+                else:
+                    self.tree.insert(parent, 'end', text=key,image=self.folder_icon)
+            self.isArboressence = True
+            self.tree.pack()
+
+
+
+
+
+
+
 
 
 if __name__ == "__main__":
     responsive_window = ResponsiveWindow()
+
