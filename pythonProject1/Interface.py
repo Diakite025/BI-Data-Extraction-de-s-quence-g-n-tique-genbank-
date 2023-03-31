@@ -5,7 +5,7 @@ from tkinter import ttk
 from tkinter import Button
 from tkinter import *
 from event import *
-from pythonProject1.genbank import generate_arboresence
+from genbank import generate_arboresence
 from utility import create_request
 
 
