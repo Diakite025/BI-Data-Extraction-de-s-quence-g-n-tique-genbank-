@@ -184,6 +184,8 @@ class ResponsiveWindow:
 
 
     def get_path(self, event):
+
+        """
         item_id = self.tree.selection()[0]
         path = []  # initialisation de la liste contenant le chemin
         while item_id:  # tant qu'on n'a pas atteint la racine du Treeview
@@ -192,6 +194,16 @@ class ResponsiveWindow:
             item_id = self.tree.parent(item_id)  # passage au noeud parent
         path.reverse()  # inversion de l'ordre pour avoir le chemin complet
         self.path=path
+        """
+        item_id = self.tree.focus()
+        item_text = self.tree.item(item_id, "text")
+        children = self.tree.get_children(item_id)
+        leaf_nodes = []
+        for child in children:
+            if not self.tree.get_children(child):
+                leaf_text = self.tree.item(child, "text")
+                leaf_nodes.append(leaf_text)
+        self.path = leaf_nodes
     def update_checked_list(self):
         self.checked_list = [name for name, var, checkbox in self.checkbox_list if var.get()]
 
@@ -253,6 +265,7 @@ class ResponsiveWindow:
 
         return 0
     def parse(self):
+        print(self.path)
         pass
 
     def populate_treeview(self,parent,dic):
