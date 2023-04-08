@@ -5,9 +5,13 @@ from tkinter import ttk
 from tkinter import Button
 from tkinter import *
 from event import *
-from genbank import generate_arboresence
+from genbank import generate_arboresence, create_local_tree
 from utility import create_request
-import text_parsing
+
+import parsing
+
+import os
+
 
 
 class ResponsiveWindow:
@@ -239,14 +243,16 @@ class ResponsiveWindow:
         print(self.path)
         print(self.checked_list)
 
-        text_parsing.download(self.path)
+        parsing.download(self.path)
         self.parse()
 
         self.onButton.bind("<Button-1>",self.stop_parsing)
 
     def generate_arboressenc(self,event):
         dic=generate_arboresence()
-
+        
+        create_local_tree(dic)
+        
         self.populate_treeview(self.genbank, dic)
         self.isArboressence=True
         self.add_log_message("genbank arboressence generated\n\n")
