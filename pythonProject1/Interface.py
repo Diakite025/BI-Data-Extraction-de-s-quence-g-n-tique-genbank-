@@ -7,6 +7,7 @@ from tkinter import *
 from event import *
 from genbank import generate_arboresence
 from utility import create_request
+import text_parsing
 
 
 class ResponsiveWindow:
@@ -237,6 +238,8 @@ class ResponsiveWindow:
 
         print(self.path)
         print(self.checked_list)
+
+        text_parsing.download(self.path)
         self.parse()
 
         self.onButton.bind("<Button-1>",self.stop_parsing)
