@@ -5,8 +5,9 @@ from tkinter import ttk
 from tkinter import Button
 from tkinter import *
 from event import *
-from genbank import generate_arboresence
+from genbank import generate_arboresence, create_local_tree
 from utility import create_request
+import os
 
 
 class ResponsiveWindow:
@@ -243,7 +244,9 @@ class ResponsiveWindow:
 
     def generate_arboressenc(self,event):
         dic=generate_arboresence()
-
+        
+        create_local_tree(dic)
+        
         self.populate_treeview(self.genbank, dic)
         self.isArboressence=True
         self.add_log_message("genbank arboressence generated\n\n")
