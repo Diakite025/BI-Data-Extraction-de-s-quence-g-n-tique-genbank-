@@ -5,7 +5,6 @@ import pandas as pd
 import requests
 from Bio import Entrez, SeqIO
 
-
 # quand je clique sur parsing :
 # create request frome input
 # connect to the dataBase
@@ -54,15 +53,17 @@ def generate_arboresence():
 
 import os
 
-def create_local_tree(tree_dict):
-    # create the main "Result" folder
-    os.makedirs("Result", exist_ok=True)
+def create_local_tree(tree_dict, parent_dir="Result"):
+    # create the parent directory
+    os.makedirs(parent_dir, exist_ok=True)
 
     # iterate over each folder in the dictionary
     for folder, subfolders in tree_dict.items():
-        # create the main folder inside "Result"
-        os.makedirs(os.path.join("Result", folder), exist_ok=True)
+        # create the folder inside the parent directory
+        folder_path = os.path.join(parent_dir, folder)
+        os.makedirs(folder_path, exist_ok=True)
 
-        # create the subfolders inside the main folder
-        for subfolder in subfolders:
-            os.makedirs(os.path.join("Result", folder, subfolder), exist_ok=True)
+        # if there are subfolders, call the function recursively
+        if subfolders:
+            create_local_tree(subfolders, parent_dir=folder_path)
+
