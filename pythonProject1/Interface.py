@@ -258,15 +258,12 @@ class ResponsiveWindow:
     def stop_parsing(self,event):
 
         self.add_log_message(" parsing stopped\n\n")
-
         self.is_start =True
-
         self.interrup=True
-
         self.onButton.bind("<Button-1>", self.verrif_before_parsing)
-
-
         return 0
+    
+    
     def parse(self):
         print(self.path)
         pass
