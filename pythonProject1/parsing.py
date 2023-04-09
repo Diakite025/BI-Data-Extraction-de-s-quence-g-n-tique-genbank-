@@ -6,12 +6,21 @@ from Bio.Seq import complement,Seq
 
 from Bio.Seq import reverse_complement
 
+import os
+
 
 def download(especes):
     for espece in especes:
+        # Créer le chemin vers le répertoire de l'espèce
+        path_to_species_dir = find_path("Result", espece)
 
-        # Spécifier votre adresse email pour vous connecter à GenBank
-        Entrez.email = "matylayesouare@gmail.com"
+        # Vérifier si le répertoire de l'espèce est vide
+        if os.path.exists(path_to_species_dir) and os.path.isdir(path_to_species_dir) and os.listdir(path_to_species_dir):
+            print(f"Le répertoire {path_to_species_dir} pour l'espèce {espece} contient déjà des fichiers, on passe à l'espèce suivante.\n")
+            continue
+
+        # adresse email pour se connecter à GenBank
+        Entrez.email = "diakitemariam025@gmail.com"
 
         # Créer la chaîne de recherche
         searchterm = espece + "[Organism] AND (NC_*[Accession])"
@@ -31,20 +40,50 @@ def download(especes):
             record = SeqIO.read(StringIO(handle.read()), "genbank")
             handle.close()
             # Extraire les séquences CDS complètes de l'enregistrement et stocker dans un dictionnaire
-            sequences = extract_complete_cds(record)
-            # Ajouter le dictionnaire des séquences CDS à la liste des enregistrements
-            records.append(sequences)
-
-            # Écrire les séquences CDS dans un fichier texte
+            sequences = extract_cds_sequences(record)
+            # Écrire les séquences CDS dans un fichier texte dans le répertoire de l'espèce correspondante
             for cds_name, cds_seq in sequences.items():
                 cds_header = f"CDS_{espece}{record.id}:{cds_name}"
                 filename = f"CDS_{espece}{record.id}.txt"
-                with open(filename, "a") as f:
+                path_to_file = os.path.join(path_to_species_dir, filename)
+                with open(path_to_file, "a") as f:
                     f.write(f">{cds_header}\n{cds_seq}\n")
-            print( f"{record.id}\n")
+            print(f"{record.id}\n")
         print(f"{len(records)}\n")
 
     print("FINNNNNNNNNN")
+
+
+
+
+def extract_cds_sequences(record):
+    sequences = {}
+    for feature in record.features:
+        if feature.type == "CDS":
+            if feature.location_operator == "join":
+                parts_str = ",".join([str(part.start+1) + ".." + str(part.end) for part in feature.location.parts])
+                cds_seq = feature.extract(record).seq
+                if len(cds_seq) % 3 == 0:
+                    if feature.location.strand == -1:
+                        bounds = f"complement(join({parts_str}))"
+                        cds_seq = cds_seq.reverse_complement()
+                    else:
+                        bounds = f"join({parts_str})"
+                    sequences[bounds] = cds_seq
+            else:
+                start = feature.location.start + 1
+                end = feature.location.end
+                strand = feature.location.strand
+                cds_seq = feature.extract(record).seq
+                if len(cds_seq) % 3 == 0:
+                    if strand == -1:
+                        bounds = f"complement({start}..{end})"
+                        cds_seq = cds_seq.reverse_complement()
+                    else:
+                        bounds = f"{start}..{end}"
+                    sequences[bounds] = cds_seq
+    return sequences
+
 
 def extract_complete_cds(record):
     sequences = {}
@@ -98,5 +137,16 @@ def extract_complete_cds(record):
                         sequences[bounds] = cds_seq
     return sequences
 
-esp=['Candidatus Eremiobacterota']
+
+import os
+
+def find_path(root, name):
+    for dirpath, dirnames, filenames in os.walk(root):
+        if name in dirnames:
+            return os.path.join(dirpath, name)
+
+path = find_path('Result', 'Fishes')
+print(path)
+
+esp=['Fishes','Birds','Insects']
 record=download(esp)
