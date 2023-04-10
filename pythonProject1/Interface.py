@@ -8,6 +8,15 @@ from event import *
 from pythonProject1.genbank import generate_arboresence
 from utility import create_request,get_leaf_nodes
 
+from genbank import generate_arboresence, create_local_tree
+from utility import create_request
+
+
+import parsing
+
+import os
+
+
 
 class ResponsiveWindow:
     def __init__(self):
@@ -224,13 +233,17 @@ class ResponsiveWindow:
         print(self.path)
         print("checked_list")
         print(self.checked_list)
+
+        parsing.download(self.path)
         self.parse()
 
         self.onButton.bind("<Button-1>",self.stop_parsing)
 
     def generate_arboressenc(self,event):
         dic=generate_arboresence()
-
+        
+        create_local_tree(dic)
+        
         self.populate_treeview(self.genbank, dic)
         self.isArboressence=True
         self.add_log_message("genbank arboressence generated\n\n")
@@ -242,15 +255,12 @@ class ResponsiveWindow:
     def stop_parsing(self,event):
 
         self.add_log_message(" parsing stopped\n\n")
-
         self.is_start =True
-
         self.interrup=True
-
         self.onButton.bind("<Button-1>", self.verrif_before_parsing)
-
-
         return 0
+    
+    
     def parse(self):
         print(self.path)
         pass
