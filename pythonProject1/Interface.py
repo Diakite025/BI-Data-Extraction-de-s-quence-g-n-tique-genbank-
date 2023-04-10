@@ -6,7 +6,7 @@ from tkinter import Button
 from tkinter import *
 from event import *
 from pythonProject1.genbank import generate_arboresence
-from utility import create_request
+from utility import create_request,get_leaf_nodes
 
 
 class ResponsiveWindow:
@@ -185,25 +185,11 @@ class ResponsiveWindow:
 
     def get_path(self, event):
 
-        """
-        item_id = self.tree.selection()[0]
-        path = []  # initialisation de la liste contenant le chemin
-        while item_id:  # tant qu'on n'a pas atteint la racine du Treeview
-            text = self.tree.item(item_id, "text")  # récupération du texte du noeud
-            path.append(text)  # ajout du noeud à la liste du chemin
-            item_id = self.tree.parent(item_id)  # passage au noeud parent
-        path.reverse()  # inversion de l'ordre pour avoir le chemin complet
-        self.path=path
-        """
-        item_id = self.tree.focus()
-        item_text = self.tree.item(item_id, "text")
-        children = self.tree.get_children(item_id)
-        leaf_nodes = []
-        for child in children:
-            if not self.tree.get_children(child):
-                leaf_text = self.tree.item(child, "text")
-                leaf_nodes.append(leaf_text)
-        self.path = leaf_nodes
+
+        node= self.tree.focus()
+
+        self.path = get_leaf_nodes(self.tree, node)
+
     def update_checked_list(self):
         self.checked_list = [name for name, var, checkbox in self.checkbox_list if var.get()]
 
@@ -234,8 +220,9 @@ class ResponsiveWindow:
 
         #on créee les request pour les nc qu'on doit recupérer
         request=create_request(self.path.pop(0))
-
+        print("path")
         print(self.path)
+        print("checked_list")
         print(self.checked_list)
         self.parse()
 
