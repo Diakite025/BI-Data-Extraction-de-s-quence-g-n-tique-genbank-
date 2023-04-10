@@ -2,7 +2,6 @@ from Bio import Entrez, SeqIO
 from io import StringIO
 from Bio.Seq import complement,Seq
 
-
 import os
 
 
@@ -10,7 +9,6 @@ def download(especes):
     for espece in especes:
         # Créer le chemin vers le répertoire de l'espèce
         path_to_species_dir = find_path("Result", espece)
-
         # Vérifier si le répertoire de l'espèce est vide
         if os.path.exists(path_to_species_dir) and os.path.isdir(path_to_species_dir) and os.listdir(path_to_species_dir):
             print(f"Le répertoire {path_to_species_dir} pour l'espèce {espece} contient déjà des fichiers, on passe à l'espèce suivante.\n")
@@ -82,11 +80,40 @@ def extract_cds_sequences(record):
     return sequences
 
 
+import os
+
 def find_path(root, name):
     for dirpath, dirnames, filenames in os.walk(root):
         if name in dirnames:
             return os.path.join(dirpath, name)
 
 
-esp=['Fishes','Birds','Insects']
+
+from Bio import Entrez
+
+def search_and_print_nc_numbers(especes):
+    for  espece in especes:
+        # adresse email pour se connecter à GenBank
+        Entrez.email = "votre_email@gmail.com"
+
+        # Créer la chaîne de recherche
+        searchterm = "Bathyarchaeota[Organism] AND (NC_*[Accession])"
+
+
+        # Effectuer la recherche dans la base de données NCBI
+        handle = Entrez.esearch(db="nucleotide", term=searchterm, retmax=10 ** 9)
+        record = Entrez.read(handle)
+
+        # Récupérer les identifiants des fichiers NC trouvés et afficher leurs numéros
+        id_list = record["IdList"]
+        for i, record_id in enumerate(id_list):
+            print(f"NC_{espece}{i+1}. {record_id}")
+
+        handle.close()
+    print("voici tous les NC")
+
+
+esp=['Thermoproteota', 'Candidatus Bathyarchaeota', 'Candidatus Marsarchaeota', 'Candidatus Verstraetearchaeota', 'Candidatus Culexarchaeota', 'Candidatus Geothermarchaeota', 'Candidatus Korarchaeota', 'Candidatus Nezhaarchaeota', 'Candidatus Brockarchaeota', 'Candidatus Geoarchaeota', 'unclassified TACK group']
+
+search_and_print_nc_numbers(esp)
 download(esp)
