@@ -115,5 +115,5 @@ def search_and_print_nc_numbers(especes):
 
 esp=['Thermoproteota', 'Candidatus Bathyarchaeota', 'Candidatus Marsarchaeota', 'Candidatus Verstraetearchaeota', 'Candidatus Culexarchaeota', 'Candidatus Geothermarchaeota', 'Candidatus Korarchaeota', 'Candidatus Nezhaarchaeota', 'Candidatus Brockarchaeota', 'Candidatus Geoarchaeota', 'unclassified TACK group']
 
-search_and_print_nc_numbers(esp)
-download(esp)
+
+#download(esp)
