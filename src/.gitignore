@@ -3,4 +3,5 @@ Parse_cpy.py
 database.py
 extra.py
 here*.txt
-test/Homo Sapians
+test/Homo Sapiens/*
+parsing.py
