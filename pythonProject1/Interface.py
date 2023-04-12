@@ -273,6 +273,9 @@ class ResponsiveWindow:
 
 
         #on créee les request pour les nc qu'on doit recupérer
+
+        request=create_request(self.path)
+
         print("path")
         print(self.path)
         print("checked_list")
