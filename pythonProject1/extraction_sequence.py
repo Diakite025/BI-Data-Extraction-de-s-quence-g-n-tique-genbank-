@@ -89,31 +89,6 @@ def find_path(root, name):
 
 
 
-from Bio import Entrez
-
-def search_and_print_nc_numbers(especes):
-    for  espece in especes:
-        # adresse email pour se connecter à GenBank
-        Entrez.email = "votre_email@gmail.com"
-
-        # Créer la chaîne de recherche
-        searchterm = "Bathyarchaeota[Organism] AND (NC_*[Accession])"
-
-
-        # Effectuer la recherche dans la base de données NCBI
-        handle = Entrez.esearch(db="nucleotide", term=searchterm, retmax=10 ** 9)
-        record = Entrez.read(handle)
-
-        # Récupérer les identifiants des fichiers NC trouvés et afficher leurs numéros
-        id_list = record["IdList"]
-        for i, record_id in enumerate(id_list):
-            print(f"NC_{espece}{i+1}. {record_id}")
-
-        handle.close()
-    print("voici tous les NC")
-
-
 esp=['Thermoproteota', 'Candidatus Bathyarchaeota', 'Candidatus Marsarchaeota', 'Candidatus Verstraetearchaeota', 'Candidatus Culexarchaeota', 'Candidatus Geothermarchaeota', 'Candidatus Korarchaeota', 'Candidatus Nezhaarchaeota', 'Candidatus Brockarchaeota', 'Candidatus Geoarchaeota', 'unclassified TACK group']
 
-search_and_print_nc_numbers(esp)
-download(esp)
+#download(esp)

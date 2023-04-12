@@ -5,14 +5,16 @@ from tkinter import ttk
 from tkinter import Button
 from tkinter import *
 from event import *
-from pythonProject1.genbank import generate_arboresence
+from genbank import generate_arboresence
 from utility import create_request,get_leaf_nodes
 
 from genbank import generate_arboresence, create_local_tree
 from utility import create_request
 
-
-import parsing
+from Bio import Entrez, SeqIO
+from io import StringIO
+from Bio.Seq import complement,Seq
+from extraction_sequence import find_path,extract_cds_sequences
 
 import os
 
@@ -208,7 +210,50 @@ class ResponsiveWindow:
         self.text.insert(END, log_message);
         self.numlog=self.numlog+1
 
+    def parsing(self,especes):
+        for espece in especes:
+            # Créer le chemin vers le répertoire de l'espèce
+            path_to_species_dir = find_path("Result", espece)
+            # Vérifier si le répertoire de l'espèce est vide
+            if os.path.exists(path_to_species_dir) and os.path.isdir(path_to_species_dir) and os.listdir(
+                    path_to_species_dir):
+                print(
+                    f"Le répertoire {path_to_species_dir} pour l'espèce {espece} contient déjà des fichiers, on passe à l'espèce suivante.\n")
+                continue
 
+            # adresse email pour se connecter à GenBank
+            Entrez.email = "diakitemariam025@gmail.com"
+
+            # Créer la chaîne de recherche
+            searchterm = espece + "[Organism] AND (NC_*[Accession])"
+
+            # Effectuer la recherche dans la base de données NCBI
+            handle = Entrez.esearch(db="nucleotide", term=searchterm, retmax=10 ** 9)
+            record = Entrez.read(handle)
+
+            # Récupérer les identifiants des fichiers NC trouvés
+            id_list = record["IdList"]
+            handle.close()
+
+            # Pour chaque identifiant, récupérer les données et stocker en RAM avec StringIO
+
+            for i, record_id in enumerate(id_list):
+                handle = Entrez.efetch(db="nucleotide", id=record_id, rettype="gbwithparts", retmode="text")
+                record = SeqIO.read(StringIO(handle.read()), "genbank")
+                handle.close()
+                # Extraire les séquences CDS complètes de l'enregistrement et stocker dans un dictionnaire
+                sequences = extract_cds_sequences(record)
+                # Écrire les séquences CDS dans un fichier texte dans le répertoire de l'espèce correspondante
+                for cds_name, cds_seq in sequences.items():
+                    cds_header = f"CDS_{espece}{record.id}:{cds_name}"
+                    filename = f"CDS_{espece}{record.id}.txt"
+                    path_to_file = os.path.join(path_to_species_dir, filename)
+                    with open(path_to_file, "a") as f:
+                        f.write(f">{cds_header}\n{cds_seq}\n")
+                print(f"{record.id}\n")
+            print(f"L'espece {espece} contient {i+1} NC\n")
+
+        print("FIN PARSING")
 
     def verrif_before_parsing(self,event):
 
@@ -228,13 +273,12 @@ class ResponsiveWindow:
 
 
         #on créee les request pour les nc qu'on doit recupérer
-        request=create_request(self.path.pop(0))
         print("path")
         print(self.path)
         print("checked_list")
         print(self.checked_list)
 
-        parsing.download(self.path)
+        self.parsing(self.path)
         self.parse()
 
         self.onButton.bind("<Button-1>",self.stop_parsing)
@@ -262,7 +306,7 @@ class ResponsiveWindow:
     
     
     def parse(self):
-        print(self.path)
+        #print(self.path)
         pass
 
     def populate_treeview(self,parent,dic):
