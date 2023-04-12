@@ -218,7 +218,7 @@ class ResponsiveWindow:
             if os.path.exists(path_to_species_dir) and os.path.isdir(path_to_species_dir) and os.listdir(
                     path_to_species_dir):
                 print(
-                    f"Le répertoire {path_to_species_dir} pour l'espèce {espece} contient déjà des fichiers, on passe à l'espèce suivante.\n")
+                    f"L'espèce {espece} est déjà parser.\n")
                 continue
 
             # adresse email pour se connecter à GenBank
@@ -234,13 +234,14 @@ class ResponsiveWindow:
             # Récupérer les identifiants des fichiers NC trouvés
             id_list = record["IdList"]
             handle.close()
-
+            nb_NC=0
             # Pour chaque identifiant, récupérer les données et stocker en RAM avec StringIO
 
             for i, record_id in enumerate(id_list):
                 handle = Entrez.efetch(db="nucleotide", id=record_id, rettype="gbwithparts", retmode="text")
                 record = SeqIO.read(StringIO(handle.read()), "genbank")
                 handle.close()
+                nb_NC+=1
                 # Extraire les séquences CDS complètes de l'enregistrement et stocker dans un dictionnaire
                 sequences = extract_cds_sequences(record)
                 # Écrire les séquences CDS dans un fichier texte dans le répertoire de l'espèce correspondante
@@ -251,7 +252,7 @@ class ResponsiveWindow:
                     with open(path_to_file, "a") as f:
                         f.write(f">{cds_header}\n{cds_seq}\n")
                 print(f"{record.id}\n")
-            print(f"L'espece {espece} contient {i+1} NC\n")
+            print(f"L'espece {espece} contient {nb_NC} NC\n")
 
         print("FIN PARSING")
 

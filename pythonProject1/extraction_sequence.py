@@ -91,8 +91,4 @@ def find_path(root, name):
 
 esp=['Thermoproteota', 'Candidatus Bathyarchaeota', 'Candidatus Marsarchaeota', 'Candidatus Verstraetearchaeota', 'Candidatus Culexarchaeota', 'Candidatus Geothermarchaeota', 'Candidatus Korarchaeota', 'Candidatus Nezhaarchaeota', 'Candidatus Brockarchaeota', 'Candidatus Geoarchaeota', 'unclassified TACK group']
 
-<<<<<<< HEAD:pythonProject1/extraction_sequence.py
-=======
-
->>>>>>> a43801cb2ad597a8597c56d343ab1c0dc5ac5645:pythonProject1/parsing.py
 #download(esp)
