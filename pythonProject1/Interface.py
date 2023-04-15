@@ -6,18 +6,17 @@ from tkinter import Button
 from tkinter import *
 from event import *
 from genbank import generate_arboresence
-from utility import create_request,get_leaf_nodes
+from utility import create_request, get_leaf_nodes
 
 from genbank import generate_arboresence, create_local_tree
 from utility import create_request
 
 from Bio import Entrez, SeqIO
 from io import StringIO
-from Bio.Seq import complement,Seq
-from extraction_sequence import find_path,extract_cds_sequences
+from Bio.Seq import complement, Seq
+from extraction_sequence import find_path, extract_cds_sequences
 
 import os
-
 
 
 class ResponsiveWindow:
@@ -29,12 +28,11 @@ class ResponsiveWindow:
         self.is_start = False
 
         # when we click stop  -> self.interrup=True
-        self.interrup=False
+        self.interrup = False
 
-
-        self.numlog=1
+        self.numlog = 1
         self.root = tk.Tk()
-        self.root.title("Responsive Window")
+        self.root.title("Genbank Parser")
 
         self.checkboxesText = ["CDS", "Centromere", "Intron", "Mobile_element", "ncRNA", "rRNA", "Tolemere", "tRNA",
                                "3'UTR", "5'UTR"]
@@ -44,10 +42,11 @@ class ResponsiveWindow:
 
         self.checkbox_list = []
 
-        self.path=""
+        self.path = ""
+
+        self.information = {}
 
         self.text = tk.Text(font=("Arial", 12))
-
 
         screen_width = self.root.winfo_screenwidth()  # largeur l'écran en pixels
         screen_height = self.root.winfo_screenheight()  # hauteur de  l'écran en pixels
@@ -64,7 +63,7 @@ class ResponsiveWindow:
         self.frame1.grid_rowconfigure(1, weight=1)
         self.frame1.grid_columnconfigure(0, weight=1)
 
-        self.buttonFrame = tk.Frame(self.frame1,bg="white")
+        self.buttonFrame = tk.Frame(self.frame1, bg="white")
         self.frameTreeFolder = tk.Frame(self.frame1)
 
         # designe frameTreeFolde
@@ -81,8 +80,7 @@ class ResponsiveWindow:
         self.folder_icon = tk.PhotoImage(file="folder.png")
 
         # Créer la racine de l'arborescence
-        self.genbank=self.tree.insert("", "0", "root", text="GenBank", image=self.folder_icon)
-
+        self.genbank = self.tree.insert("", "0", "root", text="GenBank", image=self.folder_icon)
 
         # designe scrollbar
         self.scroll = tk.Scrollbar(self.frameTreeFolder, orient="vertical", command=self.tree.yview)
@@ -92,7 +90,7 @@ class ResponsiveWindow:
 
         self.buttonFrame.grid(row=1, column=0, sticky="nsew")
         self.frameTreeFolder.grid(row=0, column=0,
-                             sticky="nsew", )  # arboressence
+                                  sticky="nsew", )  # arboressence
 
         # bouton et scrollbar horizontale
 
@@ -102,7 +100,7 @@ class ResponsiveWindow:
         self.onButton = Button(self.buttonFrame, text="generate arborescence")
         self.pb = ttk.Progressbar(self.buttonFrame, orient='horizontal', mode='indeterminate')
 
-        self.onButton.place(relx=0.5, rely=0.3, anchor=CENTER,)
+        self.onButton.place(relx=0.5, rely=0.3, anchor=CENTER, )
         self.pb.grid(row=1, column=0, sticky="ew")
 
         self.frame2 = tk.Frame(self.root, bg="red")
@@ -113,50 +111,55 @@ class ResponsiveWindow:
         self.frame2.grid_rowconfigure(1, weight=2)
         self.frame2.grid_columnconfigure(0, weight=1)
 
-        self.menuFrame = tk.Frame(self.frame2,bg="white")
-        self.labelMenu = tk.Label(self.menuFrame, text="Menu", font=("Arial", 12) )
+        self.menuFrame = tk.Frame(self.frame2, bg="white")
+        self.labelMenu = tk.Label(self.menuFrame, text="Menu", font=("Arial", 12))
         self.labelMenu.pack(padx=4, pady=2)
 
-        self.labelLog = tk.Label(self.frameTreeFolder, text="folder", font=("Arial", 12),bg="red",fg="red")
+        self.labelLog = tk.Label(self.frameTreeFolder, text="folder", font=("Arial", 12), bg="red", fg="red")
 
         self.menuFrame.grid_rowconfigure(0, weight=1)
         self.menuFrame.grid_columnconfigure(0, weight=1)
 
         for i in range(5):
-            if i ==0:
+            if i == 0:
                 var = tk.BooleanVar()
-                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i],variable=var,anchor=CENTER,command=self.update_checked_list)
-                self.checkbox.place(relx= 0.25,rely=0.25, )
+                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i], variable=var, anchor=CENTER,
+                                               command=self.update_checked_list)
+                self.checkbox.place(relx=0.25, rely=0.25, )
                 self.checkbox_list.append((self.checkboxesText[i], var, self.checkbox))
-            elif i>0 and i<4:
+            elif i > 0 and i < 4:
                 var = tk.BooleanVar()
-                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i],variable=var, anchor=CENTER,command=self.update_checked_list)
+                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i], variable=var, anchor=CENTER,
+                                               command=self.update_checked_list)
                 self.checkbox_list.append((self.checkboxesText[i], var, self.checkbox))
-                self.checkbox.place(relx=0.25+0.125*i, rely=0.25,)
+                self.checkbox.place(relx=0.25 + 0.125 * i, rely=0.25, )
 
         for i in range(5):
-                if i == 0:
-                    var = tk.BooleanVar()
-                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+4],variable=var, anchor=CENTER,command=self.update_checked_list)
-                    self.checkbox_list.append((self.checkboxesText[i+4], var, self.checkbox))
-                    self.checkbox.place(relx=0.25, rely=0.4, )
-                elif i > 0 and i < 4:
-                    var = tk.BooleanVar()
-                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+4],variable=var, anchor=CENTER,command=self.update_checked_list)
-                    self.checkbox_list.append((self.checkboxesText[i+4], var, self.checkbox))
-                    self.checkbox.place(relx=0.25 + 0.125 * i, rely=0.4, )
+            if i == 0:
+                var = tk.BooleanVar()
+                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i + 4], variable=var,
+                                               anchor=CENTER, command=self.update_checked_list)
+                self.checkbox_list.append((self.checkboxesText[i + 4], var, self.checkbox))
+                self.checkbox.place(relx=0.25, rely=0.4, )
+            elif i > 0 and i < 4:
+                var = tk.BooleanVar()
+                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i + 4], variable=var,
+                                               anchor=CENTER, command=self.update_checked_list)
+                self.checkbox_list.append((self.checkboxesText[i + 4], var, self.checkbox))
+                self.checkbox.place(relx=0.25 + 0.125 * i, rely=0.4, )
         for i in range(3):
-                if i == 0:
-                    var = tk.BooleanVar()
-                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+8],variable=var,anchor=CENTER,command=self.update_checked_list)
-                    self.checkbox_list.append((self.checkboxesText[i+8], var, self.checkbox))
-                    self.checkbox.place(relx=0.25, rely=0.55, )
-                elif i==1:
-                    var = tk.BooleanVar()
-                    self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i+8],variable=var, anchor=CENTER,command=self.update_checked_list)
-                    self.checkbox_list.append((self.checkboxesText[i+8], var, self.checkbox))
-                    self.checkbox.place(relx=0.25 + 0.125 * i, rely=0.55, )
-
+            if i == 0:
+                var = tk.BooleanVar()
+                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i + 8], variable=var,
+                                               anchor=CENTER, command=self.update_checked_list)
+                self.checkbox_list.append((self.checkboxesText[i + 8], var, self.checkbox))
+                self.checkbox.place(relx=0.25, rely=0.55, )
+            elif i == 1:
+                var = tk.BooleanVar()
+                self.checkbox = tk.Checkbutton(self.menuFrame, text=self.checkboxesText[i + 8], variable=var,
+                                               anchor=CENTER, command=self.update_checked_list)
+                self.checkbox_list.append((self.checkboxesText[i + 8], var, self.checkbox))
+                self.checkbox.place(relx=0.25 + 0.125 * i, rely=0.55, )
 
         self.text = tk.Text(self.frame2, height=1, width=10)
         self.text.place(relx=0.5, rely=0.7, anchor=CENTER, )
@@ -164,8 +167,8 @@ class ResponsiveWindow:
         self.label = tk.Label(self.menuFrame, text="Choisir ici :")
 
         self.text = tk.Text(self.menuFrame, height=1, width=10)
-        self.text.place(relx=0.5, rely=0.8, anchor=CENTER )
-        self.label.place(relx=0.4, rely=0.8, anchor=CENTER,)
+        self.text.place(relx=0.5, rely=0.8, anchor=CENTER)
+        self.label.place(relx=0.4, rely=0.8, anchor=CENTER, )
 
         # log
 
@@ -184,42 +187,35 @@ class ResponsiveWindow:
         self.text.pack(fill="both", expand="True")
         self.menuFrame.grid(row=0, column=0, sticky="nsew")
         self.logFrame.grid(row=1, column=0, sticky="nsew")
-        self.frame1.grid(row=0, column=0,sticky="nsew")  # arboressence
+        self.frame1.grid(row=0, column=0, sticky="nsew")  # arboressence
         self.frame2.grid(row=0, column=1, sticky="nsew")
 
         self.tree.bind("<ButtonRelease-1>", self.get_path)
         self.onButton.bind("<Button-1>", self.generate_arboressenc)
         self.root.mainloop()
 
-        #EVENT
-
+        # EVENT
 
     def get_path(self, event):
 
-
-        node= self.tree.focus()
+        node = self.tree.focus()
 
         self.path = get_leaf_nodes(self.tree, node)
 
     def update_checked_list(self):
         self.checked_list = [name for name, var, checkbox in self.checkbox_list if var.get()]
 
-
-    def add_log_message(self,log_message):
-        self.text.insert(END,"log {} :".format(self.numlog))
+    def add_log_message(self, log_message):
+        self.text.insert(END, "\nlog {} :".format(self.numlog))
         self.text.insert(END, log_message);
-        self.numlog=self.numlog+1
+        self.numlog = self.numlog + 1
 
     def parsing(self,especes):
+        pile=especes.copy()
         for espece in especes:
+
             # Créer le chemin vers le répertoire de l'espèce
             path_to_species_dir = find_path("Result", espece)
-            # Vérifier si le répertoire de l'espèce est vide
-            if os.path.exists(path_to_species_dir) and os.path.isdir(path_to_species_dir) and os.listdir(
-                    path_to_species_dir):
-                print(
-                    f"L'espèce {espece} est déjà parser.\n")
-                continue
 
             # adresse email pour se connecter à GenBank
             Entrez.email = "diakitemariam025@gmail.com"
@@ -233,15 +229,27 @@ class ResponsiveWindow:
 
             # Récupérer les identifiants des fichiers NC trouvés
             id_list = record["IdList"]
+            nc_list=record["IdList"]
             handle.close()
-            nb_NC=0
+            nb_NC = 0
+
             # Pour chaque identifiant, récupérer les données et stocker en RAM avec StringIO
 
+            self.add_log_message(f" ------PARSING DE L'ESPECE <<{espece}>> ------------\n\n")
+            #print(especes)
             for i, record_id in enumerate(id_list):
+                if self.interrup:
+                    self.add_log_message("Parsing arrêté par l'utilisateur.\n")
+                    # stotre la liste des NC
+                    self.information["id_list"] = nc_list
+                    self.information["especes"] = pile
+                    self.information["path"] = path_to_species_dir
+                    self.root.update()
+                    return
                 handle = Entrez.efetch(db="nucleotide", id=record_id, rettype="gbwithparts", retmode="text")
                 record = SeqIO.read(StringIO(handle.read()), "genbank")
                 handle.close()
-                nb_NC+=1
+                nb_NC += 1
                 # Extraire les séquences CDS complètes de l'enregistrement et stocker dans un dictionnaire
                 sequences = extract_cds_sequences(record)
                 # Écrire les séquences CDS dans un fichier texte dans le répertoire de l'espèce correspondante
@@ -251,86 +259,71 @@ class ResponsiveWindow:
                     path_to_file = os.path.join(path_to_species_dir, filename)
                     with open(path_to_file, "a") as f:
                         f.write(f">{cds_header}\n{cds_seq}\n")
-                print(f"{record.id}\n")
-            print(f"L'espece {espece} contient {nb_NC} NC\n")
+                self.add_log_message(f"le fichier de numéro  {record.id} est parsé\n")
+                nc_list.pop(0)
+                self.root.update()
+            pile.pop(0)
+            self.add_log_message(f"L'espece {espece} contient {nb_NC} NC\n")
+            self.root.update()
 
-        print("FIN PARSING")
 
-    def verrif_before_parsing(self,event):
+        self.add_log_message("---------------FIN PARSING-----------------")
+        self.root.update()
 
-        if(len(self.path)==0):
-            self.add_log_message(" no directory selected  \n\n")
+    def verrif_before_parsing(self, event):
+
+        if (len(self.path) == 0):
+            self.add_log_message(" Pas de dossier selectioné \n\n")
 
             return -1
-        if(len(self.checked_list)==0):
-            self.add_log_message(" no region selected \n\n")
+        if (len(self.checked_list) == 0):
+            self.add_log_message(" Pas de région séléctionnée  \n\n")
             return -1
 
-        self.add_log_message(" start parsing \n\n ")
+        self.add_log_message("-------- DEMARRAGE DU PARSING ------------  \n\n ")
 
         self.is_start = True
 
         self.onButton.config(text="Stop")
+        self.root.update()
 
+        self.onButton.bind("<Button-1>", self.stop_parsing)
 
-        #on créee les request pour les nc qu'on doit recupérer
+        self.root.update()
 
-        request=create_request(self.path)
+        self.parsing(self.path.copy())
 
-        print("path")
-        print(self.path)
-        print("checked_list")
-        print(self.checked_list)
+    def generate_arboressenc(self, event):
+        dic = generate_arboresence()
 
-        self.parsing(self.path)
-        self.parse()
-
-        self.onButton.bind("<Button-1>",self.stop_parsing)
-
-    def generate_arboressenc(self,event):
-        dic=generate_arboresence()
-        
         create_local_tree(dic)
-        
+
         self.populate_treeview(self.genbank, dic)
-        self.isArboressence=True
-        self.add_log_message("genbank arboressence generated\n\n")
+        self.isArboressence = True
+        self.add_log_message("--------------ARBORESENCCE  DE   GENBANK  GENEREE--------------- \n\n")
         self.onButton.config(text="start parsing")
         self.onButton.bind("<Button-1>", self.verrif_before_parsing)
 
+    def stop_parsing(self, event):
+        self.interrup = True
+        self.onButton.config(text="Restart Pasring")
+        self.onButton.bind("<Button-1>", self.restart_parsing)
 
-
-    def stop_parsing(self,event):
-
-        self.add_log_message(" parsing stopped\n\n")
-        self.is_start =True
-        self.interrup=True
-        self.onButton.bind("<Button-1>", self.verrif_before_parsing)
         return 0
-    
-    
-    def parse(self):
-        #print(self.path)
-        pass
+    def restart_parsing(self,event):
+        self.interrup=False
+        self.parsing(self.information["especes"])
 
-    def populate_treeview(self,parent,dic):
-            for key, value in dic.items():
-                if isinstance(value, dict):
-                    node_id = self.tree.insert(parent, 'end', text=key,image=self.folder_icon)
-                    self.populate_treeview(node_id, value)
-                else:
-                    self.tree.insert(parent, 'end', text=key,image=self.folder_icon)
-            self.isArboressence = True
-            self.tree.pack()
-
-
-
-
-
-
-
+    def populate_treeview(self, parent, dic):
+        for key, value in dic.items():
+            if isinstance(value, dict):
+                node_id = self.tree.insert(parent, 'end', text=key, image=self.folder_icon)
+                self.populate_treeview(node_id, value)
+            else:
+                self.tree.insert(parent, 'end', text=key, image=self.folder_icon)
+        self.isArboressence = True
+        self.tree.pack()
 
 
 if __name__ == "__main__":
     responsive_window = ResponsiveWindow()
-

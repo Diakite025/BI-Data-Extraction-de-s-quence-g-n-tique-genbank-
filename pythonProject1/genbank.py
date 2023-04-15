@@ -67,3 +67,4 @@ def create_local_tree(tree_dict, parent_dir="Result"):
         if subfolders:
             create_local_tree(subfolders, parent_dir=folder_path)
 
+
