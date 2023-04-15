@@ -6,7 +6,7 @@ from parse import parse
 directory_path = 'C:\\Users\\Mohamed\\OneDrive - etu.unistra.fr\\Bureau\SDIA\\algotithme_du_texte\\big-data-en-bioinformatique'
 
 # Arguments to pass to parsing function
-parse_args = []
+parse_args = ["NC_051041.1", ["cds"],"test/Homo Sapiens/"]
 
 
 
@@ -14,7 +14,7 @@ parse_args = []
 parser = DirectoryParser(directory_path, parse, 5)
 parser.stop()
 parser.continue_parsing()
-parser.stop()
+
 
 
 # Start parsing
