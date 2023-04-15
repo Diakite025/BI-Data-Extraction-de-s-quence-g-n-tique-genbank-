@@ -312,6 +312,9 @@ class ResponsiveWindow:
         return 0
     def restart_parsing(self,event):
         self.interrup=False
+        self.onButton.config(text="Stop")
+        self.root.update()
+        self.onButton.bind("<Button-1>", self.stop_parsing)
         self.parsing(self.information["especes"])
 
     def populate_treeview(self, parent, dic):
