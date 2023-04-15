@@ -1,19 +1,17 @@
 import time
 from directory_parser import DirectoryParser
+from parse import parse
 
 # Directory to parse
-directory_path = 'C:\\Users\\Mohamed\\OneDrive - etu.unistra.fr\\Bureau\SDIA\\algotithme_du_texte\\michel'
+directory_path = 'C:\\Users\\Mohamed\\OneDrive - etu.unistra.fr\\Bureau\SDIA\\algotithme_du_texte\\big-data-en-bioinformatique'
 
 # Arguments to pass to parsing function
 parse_args = []
 
-# Define parsing function
-def parse_function(content, parse_args):
-    time.sleep(1)
-    print("done")
+
 
 # Create parser object
-parser = DirectoryParser(directory_path, parse_function, 5)
+parser = DirectoryParser(directory_path, parse, 5)
 parser.stop()
 parser.continue_parsing()
 parser.stop()

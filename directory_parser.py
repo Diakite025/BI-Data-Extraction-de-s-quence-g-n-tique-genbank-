@@ -16,7 +16,7 @@ class DirectoryParser:
         self.is_parsing = False
 
 
-    def parse(self, parse_args):
+    def parse(self, parse_args ):
         self.is_parsing = True
         parsed_files = []
         
