@@ -45,6 +45,9 @@ class ResponsiveWindow:
         self.path = ""
 
         self.information = {}
+        self.information["id_list"] = []
+        self.information["especes"] = []
+        self.information["path"] = []
 
         self.text = tk.Text(font=("Arial", 12))
 
@@ -210,33 +213,45 @@ class ResponsiveWindow:
         self.text.insert(END, log_message);
         self.numlog = self.numlog + 1
 
-    def parsing(self,especes):
-        pile=especes.copy()
+    def parsing(self,especesG):
+        pile=especesG.copy()
+        especes=especesG.copy()
+        if len(self.information["especes"])!=0:
+            especes=self.information["especes"]
+
         for espece in especes:
 
-            # Créer le chemin vers le répertoire de l'espèce
+            id_list = []
+            nc_list = []
+
+            #Créer le chemin vers le répertoire de l'espèce
             path_to_species_dir = find_path("Result", espece)
+            if  self.is_start==True and len(self.information["especes"])!=0:
+                id_list=self.information["id_list"]
+            else :
+                # adresse email pour se connecter à GenBank
+                Entrez.email = "diakitemariam025@gmail.com"
 
-            # adresse email pour se connecter à GenBank
-            Entrez.email = "diakitemariam025@gmail.com"
+                #Créer la chaîne de recherche
+                searchterm = espece + "[Organism] AND (NC_*[Accession])"
 
-            # Créer la chaîne de recherche
-            searchterm = espece + "[Organism] AND (NC_*[Accession])"
+                # Effectuer la recherche dans la base de données NCBI
+                handle = Entrez.esearch(db="nucleotide", term=searchterm, retmax=10 ** 9)
+                record = Entrez.read(handle)
 
-            # Effectuer la recherche dans la base de données NCBI
-            handle = Entrez.esearch(db="nucleotide", term=searchterm, retmax=10 ** 9)
-            record = Entrez.read(handle)
+                # Récupérer les identifiants des fichiers NC trouvés
+                id_list = record["IdList"]
 
-            # Récupérer les identifiants des fichiers NC trouvés
-            id_list = record["IdList"]
-            nc_list=record["IdList"]
-            handle.close()
+                nc_list= record["IdList"]
+
+                handle.close()
             nb_NC = 0
+
 
             # Pour chaque identifiant, récupérer les données et stocker en RAM avec StringIO
 
             self.add_log_message(f" ------PARSING DE L'ESPECE <<{espece}>> ------------\n\n")
-            #print(especes)
+            self.pb["maximum"] = len(id_list)
             for i, record_id in enumerate(id_list):
                 if self.interrup:
                     self.add_log_message("Parsing arrêté par l'utilisateur.\n")
@@ -244,8 +259,12 @@ class ResponsiveWindow:
                     self.information["id_list"] = nc_list
                     self.information["especes"] = pile
                     self.information["path"] = path_to_species_dir
+                    self.pb.stop()
+                    self.pb["value"] = 0
+                    self.pb.update()
                     self.root.update()
                     return
+
                 handle = Entrez.efetch(db="nucleotide", id=record_id, rettype="gbwithparts", retmode="text")
                 record = SeqIO.read(StringIO(handle.read()), "genbank")
                 handle.close()
@@ -254,14 +273,29 @@ class ResponsiveWindow:
                 sequences = extract_cds_sequences(record)
                 # Écrire les séquences CDS dans un fichier texte dans le répertoire de l'espèce correspondante
                 for cds_name, cds_seq in sequences.items():
+                    if self.interrup:
+                        self.add_log_message("Parsing arrêté par l'utilisateur.\n")
+                        # stotre la liste des NC
+                        self.information["id_list"] = nc_list
+                        self.information["especes"] = pile
+                        self.information["path"] = path_to_species_dir
+                        self.pb.stop()
+                        self.pb["value"] = 0
+                        self.pb.update()
+                        self.root.update()
+                        return
                     cds_header = f"CDS_{espece}{record.id}:{cds_name}"
                     filename = f"CDS_{espece}{record.id}.txt"
                     path_to_file = os.path.join(path_to_species_dir, filename)
                     with open(path_to_file, "a") as f:
                         f.write(f">{cds_header}\n{cds_seq}\n")
                 self.add_log_message(f"le fichier de numéro  {record.id} est parsé\n")
-                nc_list.pop(0)
+                if (len(nc_list)!=0):
+                    nc_list.pop(0)
+                self.pb.step(1)
+                self.pb.update()
                 self.root.update()
+            self.pb.pack_forget()
             pile.pop(0)
             self.add_log_message(f"L'espece {espece} contient {nb_NC} NC\n")
             self.root.update()
