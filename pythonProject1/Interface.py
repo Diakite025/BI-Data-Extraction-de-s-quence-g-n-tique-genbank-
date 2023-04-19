@@ -230,11 +230,11 @@ class ResponsiveWindow:
                 id_list=self.information["id_list"]
             else :
                 # adresse email pour se connecter à GenBank
-                Entrez.email = "diakitemariam025@gmail.com"
 
                 #Créer la chaîne de recherche
-                searchterm = espece + "[Organism] AND (NC_*[Accession])"
+                searchterm = espece + "[Organism] AND NC_000000:NC_999999[Accession]"
 
+                Entrez.email = "diakitemariam025@gmail.com"
                 # Effectuer la recherche dans la base de données NCBI
                 handle = Entrez.esearch(db="nucleotide", term=searchterm, retmax=10 ** 9)
                 record = Entrez.read(handle)
@@ -242,7 +242,7 @@ class ResponsiveWindow:
                 # Récupérer les identifiants des fichiers NC trouvés
                 id_list = record["IdList"]
 
-                nc_list= record["IdList"]
+                nc_list= record["IdList"].copy()
 
                 handle.close()
             nb_NC = 0
@@ -252,6 +252,7 @@ class ResponsiveWindow:
 
             self.add_log_message(f" ------PARSING DE L'ESPECE <<{espece}>> ------------\n\n")
             self.pb["maximum"] = len(id_list)
+            print(len(id_list))
             for i, record_id in enumerate(id_list):
                 if self.interrup:
                     self.add_log_message("Parsing arrêté par l'utilisateur.\n")
