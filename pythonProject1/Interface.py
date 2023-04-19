@@ -101,7 +101,7 @@ class ResponsiveWindow:
         self.buttonFrame.grid_columnconfigure(0, weight=1)
 
         self.onButton = Button(self.buttonFrame, text="generate arborescence")
-        self.pb = ttk.Progressbar(self.buttonFrame, orient='horizontal', mode='indeterminate')
+        self.pb = ttk.Progressbar(self.buttonFrame, orient='horizontal', mode='determinate')
 
         self.onButton.place(relx=0.5, rely=0.3, anchor=CENTER, )
         self.pb.grid(row=1, column=0, sticky="ew")
@@ -302,6 +302,9 @@ class ResponsiveWindow:
 
 
         self.add_log_message("---------------FIN PARSING-----------------")
+        self.is_start=False
+        self.onButton.config(text="start parsing")
+        self.onButton.bind("<Button-1>", self.verrif_before_parsing)
         self.root.update()
 
     def verrif_before_parsing(self, event):
@@ -352,12 +355,14 @@ class ResponsiveWindow:
         self.parsing(self.information["especes"])
 
     def populate_treeview(self, parent, dic):
+
         for key, value in dic.items():
             if isinstance(value, dict):
                 node_id = self.tree.insert(parent, 'end', text=key, image=self.folder_icon)
                 self.populate_treeview(node_id, value)
             else:
                 self.tree.insert(parent, 'end', text=key, image=self.folder_icon)
+
         self.isArboressence = True
         self.tree.pack()
 

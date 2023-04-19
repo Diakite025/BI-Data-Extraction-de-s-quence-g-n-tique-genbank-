@@ -36,6 +36,7 @@ def generate_arboresence():
     df_overview = pd.read_csv(io.StringIO(response.text), delimiter='\t')
     kingdom = df_overview["Kingdom"].value_counts().index.tolist()
     dic_kingdom = {}
+
     i = 0
     for k in kingdom:
         dic_group = {}
@@ -46,9 +47,29 @@ def generate_arboresence():
             subgroup = df_overview[df_overview["Group"] ==
                                    g]["SubGroup"].value_counts().index.tolist()
             for s in subgroup:
+
                 dic_subgroup[s] = {}
             dic_group[g] = dic_subgroup
         dic_kingdom[k] = dic_group
+    df = df_overview[df_overview['SubGroup'] == 'Mammals']
+    new_df = df.loc[:, ['#Organism/Name']]
+
+    new_df[['column1', 'column2']] = new_df['#Organism/Name'].str.split(' ', 1, expand=True)
+    new_df = new_df.drop('#Organism/Name', axis=1)
+
+    mammals = new_df["column1"].value_counts().index.tolist()
+    dic_mammals = {}
+    for m in mammals:
+        dic_submammals = {}
+        sub_submammals = new_df[new_df["column1"] ==
+                                m]["column2"].value_counts().index.tolist()
+        for s in sub_submammals:
+            dic_submammals[s] = {}
+        dic_mammals[m] = dic_submammals
+
+    dic_kingdom["Eukaryota"]["Animals"]["Mammals"] = dic_mammals
+
+
     return dic_kingdom
 
 import os
