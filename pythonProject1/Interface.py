@@ -1,3 +1,4 @@
+import re
 import tkinter as tk
 from tkinter import Frame
 from PIL import Image, ImageTk
@@ -13,7 +14,7 @@ from utility import create_request
 
 from Bio import Entrez, SeqIO
 from io import StringIO
-from Bio.Seq import complement, Seq
+from Bio.Seq import complement, Seq, reverse_complement
 from extraction_sequence import find_path, extract_cds_sequences
 
 import os
@@ -213,25 +214,25 @@ class ResponsiveWindow:
         self.text.insert(END, log_message);
         self.numlog = self.numlog + 1
 
-    def parsing(self,especesG):
-        pile=especesG.copy()
-        especes=especesG.copy()
-        if len(self.information["especes"])!=0:
-            especes=self.information["especes"]
+    def parsing(self, especesG):
+        pile = especesG.copy()
+        especes = especesG.copy()
+        if len(self.information["especes"]) != 0:
+            especes = self.information["especes"]
 
         for espece in especes:
 
             id_list = []
             nc_list = []
 
-            #Créer le chemin vers le répertoire de l'espèce
+            # Créer le chemin vers le répertoire de l'espèce
             path_to_species_dir = find_path("Result", espece)
-            if  self.is_start==True and len(self.information["especes"])!=0:
-                id_list=self.information["id_list"]
-            else :
+            if self.is_start == True and len(self.information["especes"]) != 0:
+                id_list = self.information["id_list"]
+            else:
                 # adresse email pour se connecter à GenBank
 
-                #Créer la chaîne de recherche
+                # Créer la chaîne de recherche
                 searchterm = espece + "[Organism] AND NC_000000:NC_999999[Accession]"
 
                 Entrez.email = "diakitemariam025@gmail.com"
@@ -242,11 +243,10 @@ class ResponsiveWindow:
                 # Récupérer les identifiants des fichiers NC trouvés
                 id_list = record["IdList"]
 
-                nc_list= record["IdList"].copy()
+                nc_list = record["IdList"].copy()
 
                 handle.close()
             nb_NC = 0
-
 
             # Pour chaque identifiant, récupérer les données et stocker en RAM avec StringIO
 
@@ -271,27 +271,116 @@ class ResponsiveWindow:
                 handle.close()
                 nb_NC += 1
                 # Extraire les séquences CDS complètes de l'enregistrement et stocker dans un dictionnaire
-                sequences = extract_cds_sequences(record)
-                # Écrire les séquences CDS dans un fichier texte dans le répertoire de l'espèce correspondante
-                for cds_name, cds_seq in sequences.items():
-                    if self.interrup:
-                        self.add_log_message("Parsing arrêté par l'utilisateur.\n")
-                        # stotre la liste des NC
-                        self.information["id_list"] = nc_list
-                        self.information["especes"] = pile
-                        self.information["path"] = path_to_species_dir
-                        self.pb.stop()
-                        self.pb["value"] = 0
-                        self.pb.update()
-                        self.root.update()
-                        return
-                    cds_header = f"CDS_{espece}{record.id}:{cds_name}"
-                    filename = f"CDS_{espece}{record.id}.txt"
-                    path_to_file = os.path.join(path_to_species_dir, filename)
-                    with open(path_to_file, "a") as f:
-                        f.write(f">{cds_header}\n{cds_seq}\n")
+                sequences = {}
+
+                for feature in record.features:
+                    if feature.type == "CDS":
+                        if feature.location_operator == "join":
+                            seq_parts = []
+                            exon_num = 1
+                            parts_str = ""
+                            cds_seq = ""
+                            for part in feature.location.parts:
+
+                                start = part.start
+                                end = part.end
+                                if re.match("^[0-9]+$", str(start)) and re.match("^[0-9]+$", str(end)):
+                                    parts_str += str(part.start + 1) + ".." + str(part.end) + ","
+                                    strand = part.strand
+                                    seq_part = str(record.seq[start:end])
+
+                                    # Ajouter la séquence de l'exon à la liste de résultats
+                                    if strand == -1:
+                                        seq_part = reverse_complement(seq_part)
+
+                                    cds_seq += seq_part
+                                    seq_parts.append(seq_part)
+
+                            if len(cds_seq) % 3 == 0 and len(cds_seq) != 0:
+                                # Ajouter la séquence CDS complète à la liste de résultats
+                                if feature.location.strand == -1:
+                                    bounds = f"complement(join({parts_str[:-1]})) Join Complet"
+                                    seq_parts = seq_parts[::-1]
+                                    cds_seq = ''.join(seq_parts)
+                                else:
+                                    bounds = f"join({parts_str[:-1]}) Join Complet"
+
+                                if self.interrup:
+                                    self.add_log_message("Parsing arrêté par l'utilisateur.\n")
+                                    # stotre la liste des NC
+                                    self.information["id_list"] = nc_list
+                                    self.information["especes"] = pile
+                                    self.information["path"] = path_to_species_dir
+                                    self.pb.stop()
+                                    self.pb["value"] = 0
+                                    self.pb.update()
+                                    self.root.update()
+                                    return
+
+                                cds_header = f"CDS_{espece}{record.id}:{bounds}"
+                                filename = f"CDS_{espece}{record.id}.txt"
+                                path_to_file = os.path.join(path_to_species_dir, filename)
+                                with open(path_to_file, "a") as f:
+                                    f.write(f">{cds_header}\n{cds_seq}\n")
+
+                                for seq_part in seq_parts:
+
+                                    if self.interrup:
+                                        self.add_log_message("Parsing arrêté par l'utilisateur.\n")
+                                        # stotre la liste des NC
+                                        self.information["id_list"] = nc_list
+                                        self.information["especes"] = pile
+                                        self.information["path"] = path_to_species_dir
+                                        self.pb.stop()
+                                        self.pb["value"] = 0
+                                        self.pb.update()
+                                        self.root.update()
+                                        return
+
+                                    bounds = f"join({parts_str[:-1]}) Exon{exon_num}"
+                                    cds_header = f"CDS_{espece}{record.id}:{bounds}"
+                                    filename = f"CDS_{espece}{record.id}.txt"
+                                    path_to_file = os.path.join(path_to_species_dir, filename)
+                                    with open(path_to_file, "a") as f:
+                                        f.write(f">{cds_header}\n{seq_part}\n")
+                                    exon_num += 1
+
+                        else:
+                            start = feature.location.start + 1
+                            end = feature.location.end
+                            strand = feature.location.strand
+                            cds_seq = feature.extract(record).seq
+
+                            if len(cds_seq) % 3 == 0 and start < end and start >= 1 and end <= len(record):
+
+                                if re.match("^[0-9]+$", str(start)) and re.match("^[0-9]+$", str(end)):
+                                    if strand == -1:
+                                        bounds = f"complement({start}..{end})"
+
+                                        cds_seq = reverse_complement(cds_seq)
+                                    else:
+                                        bounds = f"{start}..{end}"
+
+                                    if self.interrup:
+                                        self.add_log_message("Parsing arrêté par l'utilisateur.\n")
+                                        # stotre la liste des NC
+                                        self.information["id_list"] = nc_list
+                                        self.information["especes"] = pile
+                                        self.information["path"] = path_to_species_dir
+                                        self.pb.stop()
+                                        self.pb["value"] = 0
+                                        self.pb.update()
+                                        self.root.update()
+                                        return
+
+                                    sequences[bounds] = cds_seq
+                                    cds_header = f"CDS_{espece}{record.id}:{bounds}"
+                                    filename = f"CDS_{espece}{record.id}.txt"
+                                    path_to_file = os.path.join(path_to_species_dir, filename)
+                                    with open(path_to_file, "a") as f:
+                                        f.write(f">{cds_header}\n{cds_seq}\n")
                 self.add_log_message(f"le fichier de numéro  {record.id} est parsé\n")
-                if (len(nc_list)!=0):
+                if (len(nc_list) != 0):
                     nc_list.pop(0)
                 self.pb.step(1)
                 self.pb.update()
@@ -301,9 +390,8 @@ class ResponsiveWindow:
             self.add_log_message(f"L'espece {espece} contient {nb_NC} NC\n")
             self.root.update()
 
-
         self.add_log_message("---------------FIN PARSING-----------------")
-        self.is_start=False
+        self.is_start = False
         self.onButton.config(text="start parsing")
         self.onButton.bind("<Button-1>", self.verrif_before_parsing)
         self.root.update()
