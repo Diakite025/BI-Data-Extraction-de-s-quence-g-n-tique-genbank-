@@ -1,19 +1,15 @@
 import tkinter as tk
-from tkinter import Frame
-from PIL import Image, ImageTk
 from tkinter import ttk
 from tkinter import Button
 from tkinter import *
 from event import *
 from genbank import generate_arboresence
-from utility import create_request, get_leaf_nodes
+from utility import get_leaf_nodes
 
 from genbank import generate_arboresence, create_local_tree
-from utility import create_request
 
 from Bio import Entrez, SeqIO
 from io import StringIO
-from Bio.Seq import complement, Seq
 from extraction_sequence import find_path, extract_cds_sequences
 
 import os

@@ -1,6 +1,5 @@
 from Bio import Entrez, SeqIO
 from io import StringIO
-from Bio.Seq import complement,Seq
 
 import os
 

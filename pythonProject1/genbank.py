@@ -3,7 +3,7 @@ import io
 
 import pandas as pd
 import requests
-from Bio import Entrez, SeqIO
+from Bio import Entrez
 
 # quand je clique sur parsing :
 # create request frome input
