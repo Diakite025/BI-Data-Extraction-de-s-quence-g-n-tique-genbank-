@@ -1,23 +1,103 @@
 import re
 import tkinter as tk
-from tkinter import Frame
-from PIL import Image, ImageTk
-from tkinter import ttk
-from tkinter import Button
-from tkinter import *
-from event import *
-from genbank import generate_arboresence
-from utility import create_request, get_leaf_nodes
 
-from genbank import generate_arboresence, create_local_tree
-from utility import create_request
+from tkinter import ttk
+
+from tkinter import *
+
+import os
+import io
+
+import pandas as pd
+import requests
+from Bio import Entrez, SeqIO
+
+
+
 
 from Bio import Entrez, SeqIO
 from io import StringIO
-from Bio.Seq import complement, Seq, reverse_complement
-from extraction_sequence import find_path, extract_cds_sequences
+from Bio.Seq import  reverse_complement
+
 
 import os
+def get_leaf_nodes(tree, node):
+    children = tree.get_children(node)
+    leaf_nodes = []
+
+    if not children:
+        parent_text = tree.item(node, "text")
+        leaf_nodes.append(parent_text)
+
+
+        return leaf_nodes;
+
+
+    for child in children:
+        if not tree.get_children(child):
+            leaf_text = tree.item(child, "text")
+            leaf_nodes.append(leaf_text)
+        else:
+            leaf_nodes += get_leaf_nodes(tree, child)
+
+    return leaf_nodes
+
+def generate_arboresence():
+    url_overview = "https://ftp.ncbi.nlm.nih.gov/genomes/GENOME_REPORTS/overview.txt"
+    response = requests.get(url_overview)
+    df_overview = pd.read_csv(io.StringIO(response.text), delimiter='\t')
+    kingdom =  kingdom = sorted(df_overview["Kingdom"].value_counts().index.tolist())
+    dic_kingdom = {}
+
+    for k in kingdom:
+        dic_group = {}
+        group = sorted(df_overview[df_overview["Kingdom"] ==
+                            k]["Group"].value_counts().index.tolist())
+        for g in group:
+            dic_subgroup = {}
+            subgroup = sorted(df_overview[df_overview["Group"] ==
+                                   g]["SubGroup"].value_counts().index.tolist())
+
+            for s in subgroup:
+
+                dic_organisme = {}
+                sub_organisme = sorted(df_overview[df_overview["SubGroup"] ==
+                                            s]["#Organism/Name"].value_counts().index.tolist())
+
+                for o in sub_organisme:
+                    dic_organisme[o] = {}
+
+                dic_subgroup[s] = dic_organisme
+
+            dic_group[g] = dic_subgroup
+        dic_kingdom[k] = dic_group
+
+
+
+    return dic_kingdom
+
+
+def find_path(root, name):
+    for dirpath, dirnames, filenames in os.walk(root):
+        if name in dirnames:
+            return os.path.join(dirpath, name)
+
+
+
+def create_local_tree(tree_dict, parent_dir="Result"):
+    # create the parent directory
+    os.makedirs(parent_dir, exist_ok=True)
+
+    # iterate over each folder in the dictionary
+    for folder, subfolders in tree_dict.items():
+        # create the folder inside the parent directory
+        folder_path = os.path.join(parent_dir, folder)
+        os.makedirs(folder_path, exist_ok=True)
+
+        # if there are subfolders, call the function recursively
+        if subfolders:
+            create_local_tree(subfolders, parent_dir=folder_path)
+
 
 
 class ResponsiveWindow:
