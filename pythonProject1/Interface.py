@@ -76,7 +76,7 @@ class ResponsiveWindow:
 
         self.tree = ttk.Treeview(self.frameTreeFolder)
         self.tree.pack(side="left", fill="both", expand=True)
-        self.folder_icon = tk.PhotoImage(file="folder.png")
+        self.folder_icon = tk.PhotoImage(file="pythonProject1/folder.png")
 
         # Créer la racine de l'arborescence
         self.genbank = self.tree.insert("", "0", "root", text="GenBank", image=self.folder_icon)

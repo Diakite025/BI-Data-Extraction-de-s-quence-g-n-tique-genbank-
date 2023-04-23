@@ -1,0 +1,5 @@
+bio==1.5.8
+biopython==1.81
+pandas==1.4.0
+requests==2.26.0
+tk==0.1.0
