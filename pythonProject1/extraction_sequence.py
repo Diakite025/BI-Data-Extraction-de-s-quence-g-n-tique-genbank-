@@ -14,7 +14,7 @@ def download(especes):
             continue
 
         # adresse email pour se connecter à GenBank
-        Entrez.email = "diakitemariam025@gmail.com"
+        Entrez.email = ""
 
         # Créer la chaîne de recherche
         searchterm = espece + "[Organism] AND (NC_*[Accession])"
