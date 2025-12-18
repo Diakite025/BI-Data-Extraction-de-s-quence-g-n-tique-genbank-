@@ -19,7 +19,7 @@ def create_request(path):
 
 
 def search_in_database(term):
-    Entrez.email = "intissar.chikri@etu.unistra.fr"
+    Entrez.email = ""
     handle = Entrez.esearch(db="nucleotide", term=term)
     record_ids = Entrez.read(handle)["IdList"]
     handle.close()
